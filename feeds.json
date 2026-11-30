@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T13:38:30Z",
+ "updated": "2026-11-30T15:54:03Z",
  "status": {
   "I·CONnect": {
    "ok": true,
-   "items": 0
+   "items": 10
   },
   "IACL-IADC Blog": {
    "ok": false,
@@ -68,6 +68,178 @@
  },
  "articles": [
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "What’s New: Week of November 30",
+   "summary": "— Olumide Opeyemi Toyinbo, Barrister and Solicitor of the Supreme Court of Nigeria In this weekly feature, I-CONnect publishes a curated reading list of developments in public law. “Developments” may... The post What’s New: Week of November 30 appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/whats-new-week-of-november-30/",
+   "date": "2026-11-30",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "The (Still) Missing Chapter",
+   "summary": "For the third time, the Rule of Law Clinic prepared the missing chapter on the EU’s own adherence to rule of law standards. While the CJEU has upheld and reinforced measures on anti-corruption, media freedom and transparency, and has linked internal market rules to the Article 2 TEU values, the EU’s rule of law…",
+   "link": "https://verfassungsblog.de/the-still-missing-chapter/",
+   "date": "2026-11-30",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Constitutional Law Association",
+   "region": "uk",
+   "title": "Jamie McGowan: The Right to Stand Bill: Will it cure legislative incompetence?",
+   "summary": "On 12 November 2025, Tim Eagle MSP announced that he would introduce a Private Member’s Bill at the Scottish Parliament, colloquially known as the ‘Right to Stand’ Bill. The proposed bill attacks subsections 16(2A) and (2B) of the Scotland Act 1998, as amended, which now permit foreign nationals on temporary visas to…",
+   "link": "https://ukconstitutionallaw.org/2026/11/30/jamie-mcgowan-the-right-to-stand-bill-will-it-cure-legislative-incompetence/",
+   "date": "2026-11-30",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "Human Rights at Sea (Part II): What States Practise — Lessons from Spain and Türkiye",
+   "summary": "The various names which can be given to the situation when a state vessel encounters a migrant boat include rescue, interception, prevention and return. A single person can go through all of these stages within a matter of minutes even though the boat does not move very much. The categories are genuine and each one […]",
+   "link": "https://ohrh.law.ox.ac.uk/human-rights-at-sea-part-ii-what-states-practise-lessons-from-spain-and-turkiye/",
+   "date": "2026-11-30",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "Human Rights at Sea (Part I): What the Law Demands in the Mediterranean",
+   "summary": "The Mediterranean is often referred to as Europe’s southern border. The metaphor is politically strong— maps have edges, States have frontiers— but legally incomplete. A border asks who may enter. The sea begins with a more basic question: who must be saved? Confusing their order is the central difficulty of…",
+   "link": "https://ohrh.law.ox.ac.uk/human-rights-at-sea-part-i-what-the-law-demands-in-the-mediterranean/",
+   "date": "2026-11-30",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Eight Ways the President Can Secure U.S. AI Companies",
+   "summary": "Washington must treat the security of U.S. frontier AI labs as a national security responsibility, not a private business decision. The post Eight Ways the President Can Secure U.S. AI Companies appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/164336/secure-us-ai-companies-eight-ways/?utm_source=rss&utm_medium=rss&utm_campaign=secure-us-ai-companies-eight-ways",
+   "date": "2026-11-30",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "El Salvador and Guatemala: A Study in Contrasts as Presidential Elections Approach",
+   "summary": "The electoral environments in El Salvador and Guatemala, as votes approach next year, are marked by strikingly different security situations and levels of competitiveness. The post El Salvador and Guatemala: A Study in Contrasts as Presidential Elections Approach appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/165959/el-salvador-guatemala-presidential-elections-contrasts/?utm_source=rss&utm_medium=rss&utm_campaign=el-salvador-guatemala-presidential-elections-contrasts",
+   "date": "2026-11-30",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "The Answer to America’s Data Center Problem Lies in Global Partnerships",
+   "summary": "American tech companies and elected officials must rebuild domestic trust in AI to maintain the country's competitive edge over China. The post The Answer to America’s Data Center Problem Lies in Global Partnerships appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/165127/america-data-center-ai-global-partnerships/?utm_source=rss&utm_medium=rss&utm_campaign=america-data-center-ai-global-partnerships",
+   "date": "2026-11-30",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Justice Has Prevailed in the ICJ Myanmar Case. What Happens Now?",
+   "summary": "The ruling is a critical step towards justice and accountability for the Rohingya people -- but it is a starting point, not an endpoint. The post Justice Has Prevailed in the ICJ Myanmar Case. What Happens Now? appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/165417/justice-has-prevailed-in-the-icj-myanmar-case-what-happens-now/?utm_source=rss&utm_medium=rss&utm_campaign=justice-has-prevailed-in-the-icj-myanmar-case-what-happens-now",
+   "date": "2026-11-30",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Early Edition: November 30, 2026",
+   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the weekend. Here’s today’s news: RUSSIA-UKRAINE WAR Drone attacks on Saturday killed at least 10 Ukrainian civilians, while Russia downed over 1,000 Ukrainian drones. Ukraine’s State Emergency Service…",
+   "link": "https://www.justsecurity.org/166170/166170/?utm_source=rss&utm_medium=rss&utm_campaign=166170",
+   "date": "2026-11-30",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Italy’s Experience with Regulatory Simplification",
+   "summary": "In a lecture at the University of Pennsylvania, Minister Casellati outlined her country’s approach to regulatory streamlining. The post Italy’s Experience with Regulatory Simplification first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/11/30/casellati-italys-experience-with-regulatory-simplification/",
+   "date": "2026-11-30",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Constitutional Yet Exceptional? Evaluating the Polyvocal Decisions in Indian Abortion Jurisprudence",
+   "summary": "—Swarna Latha R, Doctoral Research Scholar, Faculty of Legal Studies, South Asian University, New Delhi, India The recognition of reproductive autonomy as an important facet of Article 21 of the... The post Constitutional Yet Exceptional? Evaluating the Polyvocal Decisions in Indian Abortion Jurisprudence appeared…",
+   "link": "https://www.iconnectblog.com/constitutional-yet-exceptional-evaluating-the-polyvocal-decisions-in-indian-abortion-jurisprudence/",
+   "date": "2026-11-29",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike",
+   "summary": "The strongest conclusion is that the attack on Russia's Merkury violated the law of neutrality, as would an attack anywhere in Libya’s internal waters or territorial sea. The post Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&utm_medium=rss&utm_campaign=russia-warship-libya-neutral-port-ukraine",
+   "date": "2026-11-29",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Abrogation of a Constitution: A New Typology Based on the Evolution of Constitutional Change in Africa",
+   "summary": "—Martin Ian Kamanda, PhD. Public Health Candidate and Radiology Manager (The Nairobi Hospital-Kenya) Introduction In the chronology of constitutional change, the existence of abrogation of a constitution remains under-theorized in... The post Abrogation of a Constitution: A New Typology Based on the Evolution of…",
+   "link": "https://www.iconnectblog.com/abrogation-of-a-constitution-a-new-typology-based-on-the-evolution-of-constitutional-change-in-africa/",
+   "date": "2026-11-28",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "Next Steps for the Navy",
@@ -76,6 +248,20 @@
    "date": "2026-11-28",
    "topics": [
     "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Regulate the Reliance, Not the Tool: The Constitutional Case Against Banning Hallucinating AI in India",
+   "summary": "—Sanya Darakhshan Kishwar, Assistant Professor, Jindal Global Law School, O.P. Jindal Global University, Sonipat, India; Taskin Akhtar, Student, National University of Study and Research in Law, Ranchi, India Introduction With... The post Regulate the Reliance, Not the Tool: The Constitutional Case Against Banning…",
+   "link": "https://www.iconnectblog.com/regulate-the-reliance-not-the-tool-the-constitutional-case-against-banning-hallucinating-ai-in-india/",
+   "date": "2026-11-27",
+   "topics": [
+    "constitutional",
+    "ai"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -160,6 +346,21 @@
    "link": "https://www.theregreview.org/2026/11/27/hsieh-unregulated-money-in-video-games/",
    "date": "2026-11-27",
    "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Algorithmic Constitutionalism: Reimagining Constitutional Authority in the Age of Artificial Intelligence",
+   "summary": "—Forhad Hossain, Lecturer, University of Asia Pacific, Bangladesh Public authorities increasingly use automation software in governance. Welfare agencies use Artificial Intelligence (AI) to flag risky claimants, tax authorities use it... The post Algorithmic Constitutionalism: Reimagining Constitutional Authority in…",
+   "link": "https://www.iconnectblog.com/algorithmic-constitutionalism-reimagining-constitutional-authority-in-the-age-of-artificial-intelligence/",
+   "date": "2026-11-26",
+   "topics": [
+    "constitutional",
+    "administrative",
+    "ai"
+   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -350,41 +551,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Six Questions to Ask about COP 31",
-   "summary": "An expert answers six crucial questions about this year's United Nations Climate Change Conference in Antalya, Turkey. The post Six Questions to Ask about COP 31 appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/165836/six-questions-cop-31/?utm_source=rss&utm_medium=rss&utm_campaign=six-questions-cop-31",
-   "date": "2026-11-25",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Why the Insurrection Act’s Broadest Trigger Should Be Read Narrowly",
-   "summary": "A look at the Insurrection Act's drafting history suggests that the law places substantial limits on presidential authority. The post Why the Insurrection Act’s Broadest Trigger Should Be Read Narrowly appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/163241/insurrection-act-broadest-trigger-read-narrowly/?utm_source=rss&utm_medium=rss&utm_campaign=insurrection-act-broadest-trigger-read-narrowly",
-   "date": "2026-11-25",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: November 25, 2026",
-   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR Iran’s Islamic Revolutionary Guard Corps today said two oil tankers struck naval mines, and exploded and caught fire in the Strait of Hormuz. The IRGC’s…",
-   "link": "https://www.justsecurity.org/165910/early-edition-november-25-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-november-25-2026",
-   "date": "2026-11-25",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "The Role of Medicare Advantage in Reducing Medicare Spending",
@@ -396,11 +562,11 @@
    "summary_fa": ""
   },
   {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "The Only Reasonable Inference",
-   "summary": "Genocidal intent must be the only reasonable inference – but not the only intent. In The Gambia v. Myanmar, the judges of the International Court of Justice agreed on this distinction and disagreed on which inferences the evidence permitted. The existence of other intentions, such as forced displacement or collective…",
-   "link": "https://verfassungsblog.de/only-reasonable-inference-gambia-v-myanmar/",
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "A Mayor in Dialogue with the ICC? Rethinking the Cartography of Legal Authority",
+   "summary": "–Kiana Daryabeigi, PhD candidate, University of Geneva, Faculty of Law On 21 November 2024, Pre-Trial Chamber I of the International Criminal Court (ICC) issued an arrest warrant against Israeli Prime... The post A Mayor in Dialogue with the ICC? Rethinking the Cartography of Legal Authority appeared first on…",
+   "link": "https://www.iconnectblog.com/a-mayor-in-dialogue-with-the-icc-rethinking-the-cartography-of-legal-authority/",
    "date": "2026-11-24",
    "topics": [],
    "title_fa": "",
@@ -433,50 +599,23 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Europe’s Courts Become Last Resort for Protecting Those Who Help Migrants",
-   "summary": "For volunteers in the European Union prosecuted for providing humanitarian aid to migrants amid widespread immigration crackdowns, courts have proved the strongest safeguard. The post Europe’s Courts Become Last Resort for Protecting Those Who Help Migrants appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/165674/europe-courts-protect-aid-to-migrants/?utm_source=rss&utm_medium=rss&utm_campaign=europe-courts-protect-aid-to-migrants",
-   "date": "2026-11-24",
-   "topics": [
-    "labor",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Could This Be the End of Bivens?",
-   "summary": "It’s going to be up to Congress to restore the federal government’s accountability for unconstitutional misconduct by federal officials. The post Could This Be the End of Bivens? appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/165502/bivens-supreme-court-government-accountability/?utm_source=rss&utm_medium=rss&utm_campaign=bivens-supreme-court-government-accountability",
-   "date": "2026-11-24",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Canada and U.S. Defense Strategy: The Case for Keeping an Indispensable Ally Close",
-   "summary": "Canada and the United States have mutual security interests and a critical partnership that should be deepened, not marginalized. The post Canada and U.S. Defense Strategy: The Case for Keeping an Indispensable Ally Close appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/165644/canada-us-defense-strategy-indispensable-ally/?utm_source=rss&utm_medium=rss&utm_campaign=canada-us-defense-strategy-indispensable-ally",
-   "date": "2026-11-24",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "The Market Cannot Absorb America’s Flood Risk",
    "summary": "Proposed reforms to the National Flood Insurance Program will only further concentrate risks. The post The Market Cannot Absorb America’s Flood Risk first appeared on The Regulatory Review .",
    "link": "https://www.theregreview.org/2026/11/24/briggs-kolb-young-the-market-cannot-absorb-americas-flood-risk/",
    "date": "2026-11-24",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "What’s New: Week of November 23",
+   "summary": "— Mikołaj Wolanin, PhD student, University of Warsaw (Poland) In this weekly feature, I-CONnect publishes a curated reading list of developments in public law. “Developments” may include a selection of... The post What’s New: Week of November 23 appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/whats-new-week-of-november-23/",
+   "date": "2026-11-23",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -523,12 +662,36 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Syria’s Next Test: Why Lasting Peace Cannot Be Built on Frozen Wartime Bargains",
+   "summary": "—Dr. Mehmet Sercan Ercan, Assistant Professor of Public Law, Istanbul University, International Institute of Genocide and Crimes Against Humanity In deeply divided societies, the hardest constitutional question is not what... The post Syria’s Next Test: Why Lasting Peace Cannot Be Built on Frozen Wartime Bargains…",
+   "link": "https://www.iconnectblog.com/syrias-next-test-why-lasting-peace-cannot-be-built-on-frozen-wartime-bargains/",
+   "date": "2026-11-22",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "How Zoning Determines Who Lives Where",
    "summary": "Sara C. Bronin examines how zoning and land use restrictions influence the growth and health of our communities. The post How Zoning Determines Who Lives Where first appeared on The Regulatory Review .",
    "link": "https://www.theregreview.org/2026/11/22/spotlight-how-zoning-determines-who-lives-where/",
    "date": "2026-11-22",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Governance Beyond the Judicial Council Model: The Nordic Court Services Learning from the Illiberal Backlash Against Judicial Self-Governance",
+   "summary": "–Aleksandra Dzięgielewska, Max Weber Fellow, Department of Law, European University Institute This blog post draws on the conclusions from a broader comparative study on the effectiveness of the Nordic Court... The post Governance Beyond the Judicial Council Model: The Nordic Court Services Learning from the Illiberal…",
+   "link": "https://www.iconnectblog.com/governance-beyond-the-judicial-council-model-the-nordic-court-services-learning-from-the-illiberal-backlash-against-judicial-self-governance/",
+   "date": "2026-11-21",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -555,6 +718,19 @@
    "date": "2026-11-21",
    "topics": [
     "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "The Challenges of Enacting a Durable Constitutional Amendment in Bangladesh",
+   "summary": "–Azhar Uddin Bhuiyan, Lecturer at the Department of Law, University of Dhaka, Bangladesh On 4 November 1972, Bangladesh’s Constituent Assembly promulgated the Constitution, which has been amended seventeen times over... The post The Challenges of Enacting a Durable Constitutional Amendment in Bangladesh appeared first…",
+   "link": "https://www.iconnectblog.com/the-challenges-of-enacting-a-durable-constitutional-amendment-in-bangladesh/",
+   "date": "2026-11-20",
+   "topics": [
+    "constitutional"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -623,31 +799,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Improving Agreements Between Agencies",
-   "summary": "ACUS recommends best practices for developing, maintaining, and publicly disclosing agreements between agencies with related regulatory responsibilities. The post Improving Agreements Between Agencies first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/11/19/caldwell-improving-agreements-between-agencies/",
-   "date": "2026-11-19",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "Prevention Over Punishment: Fiji’s Post-Colonial Penal Legacy Harmonised to Uphold the Constitutional Right to Health and Accelerate the HIV Outbreak Response",
-   "summary": "The realisation of public health mandates entails the dismantling of inherited penal frameworks that compromise fundamental human rights. Fiji is currently experiencing a severe HIV outbreak driven by an exponential rise in injecting methamphetamine use, where evidence-based harm reduction is an urgent priority. The…",
-   "link": "https://ohrh.law.ox.ac.uk/prevention-over-punishment-fijis-post-colonial-penal-legacy-harmonised-to-uphold-the-constitutional-right-to-health-and-accelerate-the-hiv-outbreak-response/",
-   "date": "2026-11-18",
-   "topics": [
-    "constitutional",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "Evidence in the proceedings of the European Court of Human Rights with Anne Heinisch",
@@ -657,17 +808,6 @@
    "topics": [
     "rights"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "Caribbean High Court Declares Colonial-Era Criminal Abortion Law A Violation of Women’s Rights",
-   "summary": "In July 2026, the High Court in Dominica delivered a long overdue victory for women and girls in the Commonwealth Caribbean. In AB and Geoffrey Lafond v the Commonwealth of Dominica, the court found the country’s colonial-era abortion laws violated women’s and girl’s rights to security of the person, liberty,…",
-   "link": "https://ohrh.law.ox.ac.uk/caribbean-high-court-declares-colonial-era-criminal-abortion-law-a-violation-of-womens-rights/",
-   "date": "2026-11-17",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -949,19 +1089,6 @@
    "summary_fa": ""
   },
   {
-   "source": "UK Constitutional Law Association",
-   "region": "uk",
-   "title": "Announcement: Lecture by Lord Justice Singh",
-   "summary": "The Faculty of Advocates’ Human Rights and Rule of Law Committee is delighted to be hosting an upcoming lecture by Lord Justice Singh, a member of the Court of Appeal of England and Wales. The lecture will take place on Thursday 19 November 2026 at 5.30pm in Laigh Hall, Parliament House. In this special lecture – […]",
-   "link": "https://ukconstitutionallaw.org/2026/10/23/announcement-lecture-by-lord-justice-singh/",
-   "date": "2026-10-23",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "Why Federalist #70 is Wrong",
@@ -1032,127 +1159,48 @@
    ],
    "title_fa": "",
    "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Weekly Round-up: Labour Party conference, ‘one in, one out’ and competing extradition requests",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
-   "link": "https://ukhumanrightsblog.com/2026/10/03/weekly-round-up-labour-party-conference-one-in-one-out-and-competing-extradition-requests/",
-   "date": "2026-10-03",
-   "topics": [
-    "labor",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Guest Post – Supreme Court: child sentencing legislation compatible with ECHR",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog The UK Human…",
-   "link": "https://ukhumanrightsblog.com/2026/09/23/guest-post-supreme-court-child-sentencing-legislation-compatible-with-echr/",
-   "date": "2026-09-23",
-   "topics": [
-    "constitutional",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Redacted Rights: When does Article 10 ECHR confer a right to information?",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog A…",
-   "link": "https://ukhumanrightsblog.com/2026/09/21/redacted-rights-when-does-article-10-echr-confer-a-right-to-information/",
-   "date": "2026-09-21",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Law Pod UK latest episode: AI in healthcare",
-   "summary": "On the 10th of September, the National Commission into the Regulation of AI in Healthcare published its blueprint for regulating AI in the health service. It runs to 119 pages and 44 recommendations. This follows the equally hefty Jurisdiction Task Force legal statement on liability for AI harms, which I discussed…",
-   "link": "https://ukhumanrightsblog.com/2026/09/21/law-pod-uk-latest-episode-ai-in-healthcare/",
-   "date": "2026-09-21",
-   "topics": [
-    "administrative",
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "The Weekly Round Up: 80th Anniversary of David Maxwell Fyfe’s Nuremberg Speech, EU Return Hubs, Terrorist Connections, and Retrospective Denial of Parole",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
-   "link": "https://ukhumanrightsblog.com/2026/09/09/the-weekly-round-up-80th-anniversary-of-david-maxwell-fyfes-nuremberg-speech-eu-return-hubs-terrorist-connections-and-retrospective-denial-of-parole/",
-   "date": "2026-09-09",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Falcons: turning and turning in the widening gyre – nuisance and sensitivity",
-   "summary": "Thomas v. Nicholas [2026] EWCA Civ 947 This unusual neighbour dispute may clarify in time the law of nuisance upon which the Court of Appeal was divided. The CA took the unusual step of granting permission to appeal to the Supreme Court on a 2-1 decision. The Nicholas brothers, who breed falcons for the Middle […] The…",
-   "link": "https://ukhumanrightsblog.com/2026/09/01/falcons-turning-and-turning-in-the-widening-gyre-nuisance-and-sensitivity/",
-   "date": "2026-09-01",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Leaky sandboxes and bursting reservoirs",
-   "summary": "Strange are the ways in which AI can escape and do harm; equally strange are the curious mechanisms whereby water can escape and do harm. Water Let’s start in the 19th century with water, and one of the most famous cases of all time, Rylands v. Fletcher. Fletcher owned a mine, Rylands (of The John […] The post Leaky…",
-   "link": "https://ukhumanrightsblog.com/2026/08/28/leaky-sandboxes-and-bursting-reservoirs/",
-   "date": "2026-08-28",
-   "topics": [
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "When can the Home Secretary revive an argument she withdrew below?",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog Secretary of…",
-   "link": "https://ukhumanrightsblog.com/2026/08/21/when-can-the-home-secretary-revive-an-argument-she-withdrew-below/",
-   "date": "2026-08-21",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Notice & Comment",
-   "region": "us",
-   "title": "Untethered: How the Roberts Court is Rethinking the Law-Policy Relationship by Bennett Johnson and Daniel G. Aaron",
-   "summary": "The traditional conception of the judicial role in the U.S. government is to decide “cases” and “controversies” by “say[ing] what the law is.” Yet, an enduring question is to what extent consideration of policy may inform that task. Some might quickly dispose of this issue, as legal scholars have framed policy as a…",
-   "link": "https://www.yalejreg.com/untethered-how-the-roberts-court-is-rethinking-the-law-policy-relationship-by-bennett-johnson-and-daniel-g-aaron/",
-   "date": "2026-04-23",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
   }
  ],
  "laws": [
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Sentencing Act 2026 (Commencement No. 7) Regulations 2026",
+   "summary": "These Regulations bring into force section 35 of the Sentencing Act 2026 on 12th February 2027. Section 35 amends the Criminal Justice Act 2003 to allow for the removal of an eligible offender from prison for the purpose of immediate deportation from the United Kingdom so that the removal can happen any time after…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1249/made/data.htm",
+   "date": "2026-11-30",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Air Navigation (Restriction of Flying) (Helicopter Flight) (No. 12) Regulations 2026",
+   "summary": "These Regulations impose restrictions on flying in the vicinity of Norfolk, Cambridgeshire, Bedfordshire, Hertfordshire and Buckinghamshire by the reason of an intended helicopter flight which is due to take place there on 1st December 2026.",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1253/made/data.htm",
+   "date": "2026-11-30",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Private Rented Sector Database Regulations 2026",
+   "summary": "These Regulations set out the requirements for the Private Rented Sector Database which is established by Chapter 3 of Part 2 of the Renters’ Rights Act 2025 (c. 26) (“the 2025 Act”).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1246/made/data.htm",
+   "date": "2026-11-30",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "US Federal Register",
    "region": "us",
@@ -1330,8 +1378,8 @@
    "source": "legislation.gov.uk (new)",
    "region": "uk",
    "title": "The Persistent Organic Pollutants (Amendment) Regulations 2026",
-   "summary": "",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1257/made",
+   "summary": "These Regulations are made in exercise of the power conferred by Article 15(1) of Regulation (EU) 2019/1021 of the European Parliament and of the Council of 20 June 2019 on persistent organic pollutants (recast) (“the POPs Regulation”).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1257/made/data.htm",
    "date": "2026-11-27",
    "topics": [
     "administrative"
@@ -1379,32 +1427,6 @@
    "summary_fa": ""
   },
   {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Legislation (Wales) Act 2019 (Amendment of Schedule 1) Regulations 2026 / Rheoliadau Deddf Deddfwriaeth (Cymru) 2019 (Diwygio Atodlen 1) 2026",
-   "summary": "These Regulations amend Schedule 1 to the Legislation (Wales) Act 2019, which makes provision about the meaning of certain words and expressions when they appear in Acts of Senedd Cymru and Welsh subordinate instruments. The words and expressions are to be interpreted in accordance with Schedule 1 except so far as…",
-   "link": "http://www.legislation.gov.uk/wsi/2026/143/made/welsh/data.htm",
-   "date": "2026-11-27",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The English Devolution and Community Empowerment Act 2026 (Commencement No. 6 and Transitional Provisions and Saving) Regulations 2026",
-   "summary": "These Regulations are the sixth commencement regulations made under the English Devolution and Community Empowerment Act 2026 (c. 23) (“the 2026 Act”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1242/made/data.htm",
-   "date": "2026-11-27",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "US Federal Register",
    "region": "us",
    "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
@@ -1412,32 +1434,6 @@
    "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
    "date": "2026-11-27",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026",
-   "summary": "These Regulations amend the Bankruptcy (Scotland) Act 2016 (“the 2016 Act”), the Debt Arrangement and Attachment (Scotland) Act 2002 (“the 2002 Act”) and the Bankruptcy (Scotland) Regulations 2016 (“the 2016 Regulations”).",
-   "link": "http://www.legislation.gov.uk/ssi/2026/356/made/data.htm",
-   "date": "2026-11-26",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Greater London Authority (Consolidated Council Tax Requirement Procedure) Regulations 2026",
-   "summary": "In relation to each financial year, the Greater London Authority (“the Authority”) is required to make the calculations required by section 85 of the Greater London Authority Act 1999 (“the 1999 Act”), including the calculation of its consolidated council tax requirement.",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1239/made/data.htm",
-   "date": "2026-11-26",
-   "topics": [
-    "administrative"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
