@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:05:17Z",
+ "updated": "2026-12-04T05:25:41Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -10,8 +10,8 @@
    "error": "404 Client Error: Not Found for url: https://blog-iacl-aidc.org/feed/"
   },
   "EJIL: Talk!": {
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "Verfassungsblog": {
    "ok": true,
@@ -68,6 +68,194 @@
  },
  "articles": [
   {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Limiting Investor Ownership of Agricultural Land",
+   "summary": "Scholars suggest regulatory reforms to make rural land more affordable. The post Limiting Investor Ownership of Agricultural Land first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/04/martland-limiting-investor-ownership-of-agricultural-land/",
+   "date": "2026-12-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Week in Review",
+   "summary": "President Trump signs law streamlining energy project approvals, DEA expands telemedicine prescribing, and more… The post Week in Review first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/04/week-in-review-440/",
+   "date": "2026-12-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "How Administrative Power Erodes Academic Freedom in Indonesia",
+   "summary": "–Muhammad Yoppy Adhi Hernawan, Constitutional Law Lecturer, Faculty of Law, Universitas Padjadjaran Academic freedom can erode through the ordinary decisions that keep a university running. In The Administrative Erosion of... The post How Administrative Power Erodes Academic Freedom in Indonesia appeared first on…",
+   "link": "https://www.iconnectblog.com/how-administrative-power-erodes-academic-freedom-in-indonesia/",
+   "date": "2026-12-03",
+   "topics": [
+    "constitutional",
+    "administrative",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Vertrauen auf Zeit",
+   "summary": "Seit wenigen Wochen gehören dem Gremium, das in Sachsen-Anhalt den Verfassungsschutz kontrolliert, zwei Abgeordnete der AfD an. Juristisch ist an ihrer Wahl wenig auszusetzen, doch beaufsichtigen nun Politiker eines Landesverbands die Behörde, die diesen als gesichert extremistisch einstuft. Dabei kann die AfD nun…",
+   "link": "https://verfassungsblog.de/verfassungsschutz-kontrolle/",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Das Problem heißt Erika",
+   "summary": "Heinos Neuinterpretation des Wehrmachtsliedes „Erika“ verkörpert eine klassische rechte „Dogwhistle“. Dass YouTube das Musikvideo binnen Minuten sperrte, dürfte rechtswidrig gewesen sein, da der Liedtext, anders als seine historische Konnotation, unbedenklich ist. Der vom Künstler vorgebrachte Vorwurf der…",
+   "link": "https://verfassungsblog.de/erika-heino-dogwhistle/",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Intervention ohne Zielstaat",
+   "summary": "Die Aufnahme des Internationalen Strafgerichtshofs (IStGH) in die US-Sanktionsliste (SDN-Liste) hat den seit Anfang 2025 schwelenden Konflikt um die Strafverfolgungskompetenzen des Gerichtshofs auf eine neue Eskalationsstufe gehoben. Symbolträchtig fällt dieser Schritt auf den 9. Oktober 2026 und damit den Tag, an dem…",
+   "link": "https://verfassungsblog.de/intervention-ohne-zielstaat/",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "Infrastructure Failure, Climate Risk and Constitutional Accountability in Bangladesh",
+   "summary": "Bangladesh’s hard infrastructure faces severe threats from climate change, a vulnerability demonstrated during Cyclone Amphan in May 2020. The cyclone destroyed 200,000 homes, 1,100 kilometres of roads, 150 kilometres of coastal embankments, and disrupted 22 million electricity connections, resulting in an estimated…",
+   "link": "https://ohrh.law.ox.ac.uk/infrastructure-failure-climate-risk-and-constitutional-accountability-in-bangladesh/",
+   "date": "2026-12-03",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Litigation Tracker: Legal Challenges to Trump Administration Actions",
+   "summary": "A public resource tracking all the legal challenges to the Trump administration's executive orders and actions. The post Litigation Tracker: Legal Challenges to Trump Administration Actions appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/?utm_source=rss&utm_medium=rss&utm_campaign=tracker-litigation-legal-challenges-trump-administration",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "The Obligation to Prevent Genocide: Logic and the Law at the ICJ",
+   "summary": "The Court's judgment recognizes that the obligation to prevent genocide may be breached when there is a serious risk of one being committed. The post The Obligation to Prevent Genocide: Logic and the Law at the ICJ appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166607/obligation-prevent-genocide-icj/?utm_source=rss&utm_medium=rss&utm_campaign=obligation-prevent-genocide-icj",
+   "date": "2026-12-03",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "AI Needs an Accountability Architecture",
+   "summary": "AI is outpacing the institutions meant to govern it. Seven steps to build an accountability architecture for frontier AI, from national authorities to audits. The post AI Needs an Accountability Architecture appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&utm_medium=rss&utm_campaign=ai-needs-accountability-architecture",
+   "date": "2026-12-03",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account",
+   "summary": "As a new Congress prepares to convene early next year, members should look to history for how they can maximize the chances of durable reform. The post Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/165992/lessons-congressional-investigations-trump-administration-accountable/?utm_source=rss&utm_medium=rss&utm_campaign=lessons-congressional-investigations-trump-administration-accountable",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Early Edition: December 3, 2026",
+   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR Iran’s Islamic Revolutionary Guard Corps’ Navy today said an oil tanker exploded and caught fire after hitting a sea mine while attempting to leave the…",
+   "link": "https://www.justsecurity.org/166729/early-edition-december-3-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-3-2026",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Filling the Accountability Gap in AI Governance Series",
+   "summary": "As the risks of artificial intelligence continue to mount, the expert analysis in this series engages the fundamental question of what ought to happen when AI risks manifest into real harm. The post Filling the Accountability Gap in AI Governance Series appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/157827/accountable-artificial-intelligence-series/?utm_source=rss&utm_medium=rss&utm_campaign=accountable-artificial-intelligence-series",
+   "date": "2026-12-03",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "Exit Horizontal",
+   "summary": "For the Balkinization symposium on Nikolas Bowie and Daphna Renan's new book, Supremacy: How Rule by the Court Replaced Government by the People (W. W. Norton & Company, 2026). Jack Balkin The central argument of Niko Bowie and Daphna Renan's book Supremacy rests on a distinction between horizontal and vertical…",
+   "link": "https://balkin.blogspot.com/2026/12/going-horizontal.html",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "When Lobbying Becomes an Antitrust Problem",
+   "summary": "Scholar argues that EU competition law should target lobbying that risks regulatory capture. The post When Lobbying Becomes an Antitrust Problem first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/03/sinha-when-lobbying-becomes-an-antitrust-problem/",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "I·CONnect",
    "region": "intl",
    "title": "Who Can and Should Tell the Story of India’s Democracy?",
@@ -120,17 +308,6 @@
   {
    "source": "Just Security",
    "region": "us",
-   "title": "Litigation Tracker: Legal Challenges to Trump Administration Actions",
-   "summary": "A public resource tracking all the legal challenges to the Trump administration's executive orders and actions. The post Litigation Tracker: Legal Challenges to Trump Administration Actions appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/107087/tracker-litigation-legal-challenges-trump-administration/?utm_source=rss&utm_medium=rss&utm_campaign=tracker-litigation-legal-challenges-trump-administration",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
    "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
    "summary": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past lapses. The post Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It appeared first on Just Security .",
    "link": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
@@ -160,67 +337,6 @@
    "link": "https://www.justsecurity.org/166256/fraud-states-and-congress-expose-corruption/?utm_source=rss&utm_medium=rss&utm_campaign=fraud-states-and-congress-expose-corruption",
    "date": "2026-12-02",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "When AI Agents Act, Who Answers?",
-   "summary": "There remain essential legal liability gaps in the agentic AI risk landscape, especially for AI model developers. The post When AI Agents Act, Who Answers? appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166075/when-ai-agents-act-who-answers/?utm_source=rss&utm_medium=rss&utm_campaign=when-ai-agents-act-who-answers",
-   "date": "2026-12-02",
-   "topics": [
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "The United Nations Was Built for a Multipolar World",
-   "summary": "The dawn of multipolarity may allow the U.N. to overcome structural barriers it has faced in fulfilling its collective security role. The post The United Nations Was Built for a Multipolar World appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166250/united-nations-multipolarity-security-promise/?utm_source=rss&utm_medium=rss&utm_campaign=united-nations-multipolarity-security-promise",
-   "date": "2026-12-02",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: December 2, 2026",
-   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR U.S. Treasury Secretary Scott Bessent today said the U.S. campaign to isolate Iran economically is working. Bessent in a statement said “Operation…",
-   "link": "https://www.justsecurity.org/166508/early-edition-december-2-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-2-2026",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "“When the Guardrails Erode” Series",
-   "summary": "Bringing together expert analysis that traces this erosion, assesses the risks for democratic governance, and outlines pathways to rebuild or even reinvent these safeguards. The post “When the Guardrails Erode” Series appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/117692/when-the-guardrails-erode-series/?utm_source=rss&utm_medium=rss&utm_campaign=when-the-guardrails-erode-series",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Filling the Accountability Gap in AI Governance Series",
-   "summary": "As the risks of artificial intelligence continue to mount, the expert analysis in this series engages the fundamental question of what ought to happen when AI risks manifest into real harm. The post Filling the Accountability Gap in AI Governance Series appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/157827/accountable-artificial-intelligence-series/?utm_source=rss&utm_medium=rss&utm_campaign=accountable-artificial-intelligence-series",
-   "date": "2026-12-02",
-   "topics": [
-    "ai"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -334,17 +450,6 @@
    "title": "As The World Is On Fire, Is There Appetite to Predict, Prevent and Respond to Atrocity Crimes?",
    "summary": "On 13 October 2026, the Standing Group on Atrocity Crimes, a group of leading global practitioners on atrocity crimes, launched its seminal report, The Atrocity Crimes Review, following an 18-month-long inquiry in the UK Parliament. The Atrocity Crimes Review provides an independent and comprehensive assessment of the…",
    "link": "https://ohrh.law.ox.ac.uk/as-the-world-is-on-fire-is-there-appetite-to-predict-prevent-and-respond-to-atrocity-crimes/",
-   "date": "2026-12-01",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Congressional Oversight, Federal Contractors, and the Specter of an Executive Order",
-   "summary": "A recent executive order may force contractors to risk being held in contempt of Congress for denying information requests. The post Congressional Oversight, Federal Contractors, and the Specter of an Executive Order appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166360/congressional-oversight-federal-contractors/?utm_source=rss&utm_medium=rss&utm_campaign=congressional-oversight-federal-contractors",
    "date": "2026-12-01",
    "topics": [],
    "title_fa": "",
@@ -614,17 +719,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Zusammenarbeit unter Vorbehalt",
-   "summary": "Am 13. November hat der Bundestag die Reform des Nachrichtendienstrechts verabschiedet. Die Erwartungen an die Novellen waren hoch. Man erhoffte sich u. a. gesetzliche Antworten auf die Frage, wie die Nachrichtendienste, namentlich die Verfassungsschutzbehörden, mit den Gefahren umgehen können, die ihnen selbst…",
-   "link": "https://verfassungsblog.de/afd-informationsverbund/",
-   "date": "2026-11-26",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Bernard Keenan and Nahide Basri: How the Government Lost Control of Neither Confirm Nor Deny: Apple v Home Secretary in the IPT",
@@ -655,28 +749,6 @@
    "summary": "Scholar argues that states may lawfully refuse to recognize flags that shelter a shadow fleet. The post Rethinking Flag State Accountability first appeared on The Regulatory Review .",
    "link": "https://www.theregreview.org/2026/11/26/dell-rethinking-flag-state-accountability/",
    "date": "2026-11-26",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Es wird einmal",
-   "summary": "Das Strafrecht erzählt die Geschichte von Gewalt gegen Frauen von ihrem Ende her. Es rekonstruiert die Tat, klärt die Schuldfrage und bemisst die Strafe. Auch kriminalpolitische Debatten folgen häufig dieser Dramaturgie. Wie sehr andere Erzählweisen unseren Blick auf Gewalt und ihre Ursachen verändern können, lässt…",
-   "link": "https://verfassungsblog.de/gewalt-gegen-frauen-strafrecht/",
-   "date": "2026-11-25",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Im Schatten der Körperlichkeit",
-   "summary": "Mit dem Referentenentwurf vom 2. November 2026 will das BMJV erhebliche verbale und nonverbale sexuelle Belästigungen ohne körperliche Berührung unter Strafe stellen. Das Phänomen, bekannt als sog. Catcalling, ist vielgestaltig: Es umfasst Äußerungen zu sexualbezogenen Handlungen, Kommentare zum äußeren…",
-   "link": "https://verfassungsblog.de/catcalling/",
-   "date": "2026-11-25",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -752,17 +824,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "What’s New: Week of November 23",
-   "summary": "— Mikołaj Wolanin, PhD student, University of Warsaw (Poland) In this weekly feature, I-CONnect publishes a curated reading list of developments in public law. “Developments” may include a selection of... The post What’s New: Week of November 23 appeared first on www.iconnectblog.com .",
-   "link": "https://www.iconnectblog.com/whats-new-week-of-november-23/",
-   "date": "2026-11-23",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Joel Platt: Liberty by Nobody? Immigration Bail and Government by Regulation",
@@ -791,30 +852,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "A New Framework for AI Governance by Organizations",
-   "summary": "A major standard-setting organization releases a new model for responsible governance of artificial intelligence. The post A New Framework for AI Governance by Organizations first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/11/23/marchant-a-new-framework-for-ai-governance-by-organizations/",
-   "date": "2026-11-23",
-   "topics": [
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "How Zoning Determines Who Lives Where",
-   "summary": "Sara C. Bronin examines how zoning and land use restrictions influence the growth and health of our communities. The post How Zoning Determines Who Lives Where first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/11/22/spotlight-how-zoning-determines-who-lives-where/",
-   "date": "2026-11-22",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "The Common-Use Test Gets History Backwards",
@@ -823,19 +860,6 @@
    "date": "2026-11-21",
    "topics": [
     "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Regulating the Child Influencer Economy",
-   "summary": "Scholars examine how laws can protect the earnings, privacy, and working conditions of children online. The post Regulating the Child Influencer Economy first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/11/21/seminar-regulating-the-child-influencer-economy/",
-   "date": "2026-11-21",
-   "topics": [
-    "rights"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -862,19 +886,6 @@
    "date": "2026-11-20",
    "topics": [
     "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "The Court’s approach to discrimination claims in the area of sexual crimes investigation: A persistent challenge?",
-   "summary": "In its recent judgment in X v. Georgia, the European Court of Human Rights (the Court) considered whether a State complies with its positive obligations under Articles 3 (prohibition of torture) and 8 (right to respect for private and family life) of the European Convention on Human Rights (ECHR) where it maintains a…",
-   "link": "https://ohrh.law.ox.ac.uk/the-courts-approach-to-discrimination-claims-in-the-area-of-sexual-crimes-investigation-a-persistent-challenge/",
-   "date": "2026-11-19",
-   "topics": [
-    "rights"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -1110,17 +1121,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "RBG, Justice Thomas, and Justice Alito",
-   "summary": "Assume for purposes of discussion that Democrats win control of the Senate next week. In that event, Justices Thomas and Alito will be subject to the same criticism by conservatives that Justice Ginsburg received from liberals. They all could have retired in a year where their party controlled the Senate and the…",
-   "link": "https://balkin.blogspot.com/2026/10/rbg-justice-thomas-and-justice-alito.html",
-   "date": "2026-10-27",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Human Rights Blog",
    "region": "uk",
    "title": "The UK Human Rights Blog has moved to Substack",
@@ -1175,6 +1175,84 @@
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
+   "title": "The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026",
+   "summary": "These Regulations prohibit the taking of periwinkles from the area defined as Strangford Lough during the period 1st January to 30th April both dates inclusive, in any year.",
+   "link": "http://www.legislation.gov.uk/nisr/2026/207/made/data.htm",
+   "date": "2026-12-04",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026",
+   "summary": "These Regulations amend the Motor Vehicles (Construction and Use) Regulations (Northern Ireland) 1999 (“the 1999 Regulations”) to allow for the introduction of a Particle Number exhaust emissions test (“PN test”), as an alternative to the current exhaust gas opacity test.",
+   "link": "http://www.legislation.gov.uk/nisr/2026/211/made/data.htm",
+   "date": "2026-12-04",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
+   "summary": "These Regulations amend the Care and Support (Charging and Assessment of Resources) Regulations 2014 (“the 2014 Regulations”).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1268/made/data.htm",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Common Organisation of the Markets in Agricultural Products (Marketing Standards and Organic Products) (Transitional Provisions) (Amendment) Regulations 2026",
+   "summary": "These Regulations amend transitional provisions in assimilated legislation and subordinate legislation, in respect of Great Britain, by extending the current transitional arrangements concerning the requirements that apply to imported products until 31 July 2028. Regulations 2, 3, 4 and 5 to 7 amend assimilated…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1267/made/data.htm",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The National Health Service Superannuation and Pension Schemes (Miscellaneous Amendment) (Scotland) Regulations 2026",
+   "summary": "These Regulations further amend the National Health Service Superannuation Scheme (Scotland) Regulations 2011 (“the 2011 Regulations”), the National Health Service Superannuation Scheme (Scotland) (2008 Section) Regulations 2013 (“the 2013 Regulations”), and the National Health Service Pension Scheme (Scotland)…",
+   "link": "http://www.legislation.gov.uk/ssi/2026/360/made/data.htm",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026",
+   "summary": "These Regulations bring into force a number of the provisions of the Regulation of Legal Services (Scotland) Act 2025 (“the Act”) on 1 January 2027 and 1 July 2027.",
+   "link": "http://www.legislation.gov.uk/ssi/2026/357/made/data.htm",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
    "title": "The Air Navigation (Dangerous Goods) (Amendment) Regulations 2026",
    "summary": "These Regulations further amend the Air Navigation (Dangerous Goods) Regulations 2002.",
    "link": "http://www.legislation.gov.uk/uksi/2026/1260/made/data.htm",
@@ -1186,14 +1264,202 @@
    "summary_fa": ""
   },
   {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Cambodia Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Cambodia's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24559/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Taiwan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Taiwan's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24558/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Korea Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Korea's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24555/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Thailand Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Thailand's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24554/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Japan Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Japan's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of India Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that India's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24550/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Bangladesh's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24548/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Removing Gender Ideology From National Standards To Prevent, Detect, and Respond to Prison Rape",
+   "summary": "The Department of Justice (\"Department\") proposes to amend regulations setting forth national standards for adult prisons and jails, lockups, community confinement facilities, and juvenile facilities that were issued by the Department in 2012 pursuant to the Prison Rape Elimination Act of 2003. The proposed rule would…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24581/removing-gender-ideology-from-national-standards-to-prevent-detect-and-respond-to-prison-rape",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Foreign Endangered Species; Receipt of Permit Applications",
+   "summary": "We, the U.S. Fish and Wildlife Service (Service), invite the public to comment on applications to conduct certain activities with foreign species that are listed as endangered under the Endangered Species Act (ESA). With some exceptions, the ESA prohibits activities with listed species unless Federal authorization is…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24572/foreign-endangered-species-receipt-of-permit-applications",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Lined Paper Products From India: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Super Impex, a producer and exporter of certain lined paper products (lined paper) from India. The period of review (POR) is January 1, 2024, through December 31, 2024. In addition, Commerce is…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24557/certain-lined-paper-products-from-india-preliminary-results-and-rescission-in-part-of-countervailing",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Financial Documentation Requirements for the HUD Unified Grant System (HUGS) Recipient Portal",
+   "summary": "This Notice announces the creation and implementation of the HUD Unified Grant System (HUGS) Recipient Portal, part of a multi-phase initiative to modernize grants management, enhance oversight of Federal investments, and improve visibility into the usage of grant funds. This Notice explains the basis for HUD's…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24541/notice-of-financial-documentation-requirements-for-the-hud-unified-grant-system-hugs-recipient",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Fraud Civil Remedies",
+   "summary": "This final rule updates the Department's administrative procedures for assessing penalties and recovering funds procured by fraud under departmental programs. This rule implements the Administrative False Claims Act of 1986, as amended by the National Defense Authorization Act (NDAA) for Fiscal Year 2025. This final…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies",
+   "date": "2026-12-03",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Privacy Act of 1974; System of Records",
+   "summary": "Fine Arts Records maintains contact information for donors, lenders, contributors, and possible contributors to Fine Arts projects, as well as the associated donations or lent property. Fine Arts Records also maintains contact information for museum curators and dealers with whom the Fine Arts Office corresponds.",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24522/privacy-act-of-1974-system-of-records",
+   "date": "2026-12-03",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Privacy Act of 1974; System of Records",
+   "summary": "Pursuant to the Privacy Act of 1974, as amended, the Department of Housing and Urban Development (HUD), Office of the Chief Financial Officer (OCFO) is establishing a new system of records titled \"HUD Unified Grants System (HUGS)\" which consists of four components: the HUGS enterprise grants management system;…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records",
+   "date": "2026-12-03",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Gas Powered Pressure Washers From Thailand, Institution of Antidumping and Countervailing Duty Investigations and Scheduling of Preliminary Phase Investigations",
+   "summary": "The Commission hereby gives notice of the institution of investigations and commencement of preliminary phase antidumping and countervailing duty investigation Nos. 701-TA-813 and 731-TA-1815 (Preliminary) pursuant to the Tariff Act of 1930 to determine whether there is a reasonable indication that an industry in the…",
+   "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24471/gas-powered-pressure-washers-from-thailand-institution-of-antidumping-and-countervailing-duty",
+   "date": "2026-12-03",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
    "title": "The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026",
-   "summary": "",
-   "link": "http://www.legislation.gov.uk/ssi/2026/361/made",
+   "summary": "These Regulations amend the United Nations Convention on the Rights of the Child (Incorporation) (Scotland) Act 2024 (“the 2024 Act”), the Equality Act 2010 (Specific Duties) (Scotland) Regulations 2012 (“the 2012 Regulations”) and the Consumer Scotland Act 2020 (Relevant Public Authorities) Regulations 2024 (“the…",
+   "link": "http://www.legislation.gov.uk/ssi/2026/361/made/data.htm",
    "date": "2026-12-02",
    "topics": [
-    "administrative"
+    "administrative",
+    "rights",
+    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -1205,217 +1471,6 @@
    "summary": "These Regulations make provision for nutritional standards in maintained schools and pupil referral units in England. Under subsection (4) of section 114A of the School Standards and Framework Act 1998 (c. 31), a local authority or the governing body has a duty to secure that applicable provisions of the Regulations…",
    "link": "http://www.legislation.gov.uk/uksi/2026/1263/made/data.htm",
    "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026",
-   "summary": "These Regulations are the 16th commencement Regulations made under the Financial Services and Markets Act 2023 (c. 29) (“the Act”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1266/made/data.htm",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "Correction Slip",
-   "summary": "These Regulations amend the Registration of Births and Deaths Regulations 1987 (S.I. 1987/2088) (“the 1987 Regulations”) and the Registration of Births and Deaths (Welsh Language) Regulations 1987 (S.I. 1987/2089) (“the Welsh Language Regulations”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1172/pdfs/uksics_20261172_en_001.pdf",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Extension: Investment Company Act Form N-17f-1",
-   "summary": "",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24441/agency-information-collection-activities-submission-for-omb-review-comment-request-extension",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Proposed Exemption for Certain Prohibited Transactions Involving Sculptor Capital Management, Inc. and Its Affiliates (Sculptor) Located in New York, NY",
-   "summary": "If granted, this proposed exemption would permit Sculptor, formerly Och-Ziff Capital Management Group LLC, to rely on Prohibited Transaction Exemption (PTE) 84-14 (the QPAM exemption) notwithstanding a judgment of conviction involving a former subsidiary of Och-Ziff, if certain conditions are met.",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24440/proposed-exemption-for-certain-prohibited-transactions-involving-sculptor-capital-management-inc-and",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Annual Financial and Actuarial Information Reporting",
-   "summary": "The Pension Benefit Guaranty Corporation (PBGC) is proposing to amend its regulation on Annual Financial and Actuarial Information Reporting to add a new reporting waiver for companies that present a low risk to the pension insurance system because they have adequate capacity to meet their financial obligations. The…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24434/annual-financial-and-actuarial-information-reporting",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Special Registrations for Telemedicine and Limited State Telemedicine Registrations",
-   "summary": "The Ryan Haight Online Pharmacy Consumer Protection Act of 2008 (the Ryan Haight Act) generally requires an in-person medical evaluation prior to the issuance of a prescription for controlled substances but provides an exception to this in-person medical evaluation requirement where the practitioner is engaged in the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Revising Requirements for Attorney Fee Awards",
-   "summary": "The Merit Systems Protection Board (MSPB or \"Board\") is proposing amendments to its regulations governing attorney fee awards. The purposes of the proposed rule are to: define by regulation, for the first time, the circumstances in which a fee award is \"warranted in the interest of justice\" under 5 U.S.C. 7701(g)(1);…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24397/revising-requirements-for-attorney-fee-awards",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Air Plan Approval; Michigan; Redesignation of the Detroit, MI Area to Attainment of the 2015 Ozone Standards",
-   "summary": "The U.S. Environmental Protection Agency (EPA) is approving a request from the Michigan Department of Environment, Great Lakes, and Energy (EGLE) to redesignate the Detroit, Michigan area to attainment for the 2015 ozone National Ambient Air Quality Standards (NAAQS) because the request meets the statutory…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24390/air-plan-approval-michigan-redesignation-of-the-detroit-mi-area-to-attainment-of-the-2015-ozone",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Administration of U.S. Fish and Wildlife Service Investigational New Animal Drug (INAD) Program",
-   "summary": "In accordance with the Paperwork Reduction Act of 1995, we, the U.S. Fish and Wildlife Service (Service), are proposing to renew an information collection with revisions.",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24437/agency-information-collection-activities-administration-of-us-fish-and-wildlife-service",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Richard G. Kantwill, D.D.S.; Decision and Order",
-   "summary": "",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24431/richard-g-kantwill-dds-decision-and-order",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Krista J. Blackstone, P.A.; Decision and Order",
-   "summary": "",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24430/krista-j-blackstone-pa-decision-and-order",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Fisheries of the Northeastern United States; Atlantic Surfclam and Ocean Quahog Fisheries; Proposed 2027-2028 Fishing Quotas",
-   "summary": "NMFS proposes to implement status quo commercial quotas for the Atlantic surfclam and ocean quahog fisheries for 2027 and projects status quo quotas for 2028. This action is necessary to establish allowable harvest levels of Atlantic surfclams and ocean quahogs that will prevent overfishing and allow harvesting of…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24427/fisheries-of-the-northeastern-united-states-atlantic-surfclam-and-ocean-quahog-fisheries-proposed",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Air Plan Approval; Oklahoma; Regional Haze Plan for the First Implementation Revision; Revision to State Implementation Plan and Requirements",
-   "summary": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the State implementation plan (SIP) revision submitted by the State of Oklahoma on March 12, 2026, (Oklahoma's 2026 SIP submission) for the regional haze program's first implementation (planning) period.…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24426/air-plan-approval-oklahoma-regional-haze-plan-for-the-first-implementation-revision-revision-to",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
-   "summary": "The rule redesignates the OCC's regulations for establishing data standards to promote interoperability of financial regulatory data as required by the Financial Data Transparency Act of 2022 (FDTA). Specifically, this action redesignates the OCC's FDTA regulations to a new part of the Code of Federal Regulations and…",
-   "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Non-Domestic Rating (Alteration of Lists and Appeals) (England) (Amendment) Regulations 2026",
-   "summary": "These Regulations amend the Non-Domestic Rating (Alteration of Lists and Appeals) (England) Regulations 2009 (S.I. 2009/2268) (“the 2009 Regulations”) to remove requirements relating to appeal fees and make provision for the refund of certain appeal fees payable in respect of any appeal relating to a local or central…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1264/made/data.htm",
-   "date": "2026-12-01",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Local Government (Structural Changes) (Miscellaneous Amendments and Modification) Regulations 2026",
-   "summary": "Part 1 of the Local Government and Public Involvement in Health Act 2007 (c. 28) (“the 2007 Act”) provides for the establishment of a single tier of local government for areas in England. There is a single tier of local government for an area if there is either a county council and no district councils for that area,…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1262/made/data.htm",
-   "date": "2026-12-01",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Official Controls (Extension of Transitional Periods) (Amendment) Regulations 2026",
-   "summary": "These Regulations amend:",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1259/made/data.htm",
-   "date": "2026-12-01",
    "topics": [
     "administrative"
    ],
@@ -1441,32 +1496,6 @@
    "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
    "summary": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this…",
    "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
-   "date": "2026-11-30",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Truth in Lending (Regulation Z)",
-   "summary": "The Board and the Bureau (collectively, Agencies) are publishing final rules amending the official interpretations for the Agencies' regulations that implement the Truth in Lending Act (TILA). The Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd- Frank Act) amended TILA to require that the dollar…",
-   "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24346/truth-in-lending-regulation-z",
-   "date": "2026-11-30",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Consumer Leasing (Regulation M)",
-   "summary": "The Board and the Bureau (collectively, Agencies) are finalizing amendments to the official interpretations for the Agencies' regulations that implement the Consumer Leasing Act (CLA). The Dodd- Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act) amended the CLA to require that the dollar threshold…",
-   "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24345/consumer-leasing-regulation-m",
    "date": "2026-11-30",
    "topics": [
     "administrative"
