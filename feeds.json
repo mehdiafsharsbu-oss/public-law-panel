@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:47:27Z",
+ "updated": "2026-12-07T15:54:24Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -10,8 +10,8 @@
    "error": "404 Client Error: Not Found for url: https://blog-iacl-aidc.org/feed/"
   },
   "EJIL: Talk!": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "items": 0
   },
   "Verfassungsblog": {
    "ok": true,
@@ -70,12 +70,169 @@
   {
    "source": "I·CONnect",
    "region": "intl",
+   "title": "What’s New: Week of December 7",
+   "summary": "— Erick Guapizaca Jiménez, S.J.D. candidate, University of Michigan Law School In this weekly feature, I-CONnect publishes a curated reading list of developments in public law. “Developments” may include a... The post What’s New: Week of December 7 appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/whats-new-week-of-december-7/",
+   "date": "2026-12-07",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "Privy Council ruling on decriminalisation of same-sex intimacy in Trinidad and Tobago: overdue first step",
+   "summary": "A landmark ruling In November, the Judicial Committee of the Privy Council (“JCPC”) delivered the first judgment to uphold directly the rights of LGBTQI+ people in the Caribbean. It ends criminalisation of same-sex intimacy in Trinidad and Tobago but leaves the colonial savings clause intact. The JCPC remains the…",
+   "link": "https://ohrh.law.ox.ac.uk/privy-council-ruling-on-decriminalisation-of-same-sex-intimacy-in-trinidad-and-tobago-overdue-first-step/",
+   "date": "2026-12-07",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "The Just Security Podcast: [R]evolution in the International Legal Order with International Law Chats",
+   "summary": "Amity Boye, Rebecca Hamilton, Milena Sterio and Alison Macdonald KC join Megan Corrarino to discuss this year’s International Law Weekend. The post The Just Security Podcast: [R]evolution in the International Legal Order with International Law Chats appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167060/just-security-podcast-ilw-2026-abila/?utm_source=rss&utm_medium=rss&utm_campaign=just-security-podcast-ilw-2026-abila",
+   "date": "2026-12-07",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "If the U.N. Secretary-General Selection Stalls, What Options for the General Assembly?",
+   "summary": "Options for the United Nations General Assembly may be constrained in the event there is no decision on a new secretary-general by year's end. The post If the U.N. Secretary-General Selection Stalls, What Options for the General Assembly? appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167098/un-secretary-general-selection-stalls-options/?utm_source=rss&utm_medium=rss&utm_campaign=un-secretary-general-selection-stalls-options",
+   "date": "2026-12-07",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Genocide after Myanmar: “Only Reasonable Inference” in the Face of Non-Cooperation and Unprecedented Fact-Finding",
+   "summary": "An expert provides in-depth analysis of procedural and substantive aspects of the ICJ's decision in The Gambia v. Myanmar. The post Genocide after Myanmar: “Only Reasonable Inference” in the Face of Non-Cooperation and Unprecedented Fact-Finding appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/165365/genocide-after-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-after-myanmar-icj",
+   "date": "2026-12-07",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Supreme Court Oral Argument Preview: DHS v DVD and Basic Procedural Fairness Prior to Third Country Removals",
+   "summary": "An expert outlines what to watch for in the oral arguments in DHS v. DVD as they get underway on Wednesday. The post Supreme Court Oral Argument Preview: <i>DHS v DVD</i> and Basic Procedural Fairness Prior to Third Country Removals appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167122/supreme-court-oral-arguments-dhs-v-dvd/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-oral-arguments-dhs-v-dvd",
+   "date": "2026-12-07",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Early Edition: December 7, 2026",
+   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the weekend. Here’s today’s news: IRAN WAR President Trump on Friday called Republican losses in the U.S. midterm elections a “small price to pay” for waging war with Iran, and suggested the United…",
+   "link": "https://www.justsecurity.org/167115/early-edition-december-7-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-7-2026",
+   "date": "2026-12-07",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+   "date": "2026-12-07",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "A Series on the Occasion of ABILA’s International Law Weekend 2026",
+   "summary": "This series explores the theme of this year's International Law Weekend, “[R]evolution in the International Legal Order.\" The post A Series on the Occasion of ABILA’s International Law Weekend 2026 appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/157835/abila-ilw-2026-series/?utm_source=rss&utm_medium=rss&utm_campaign=abila-ilw-2026-series",
+   "date": "2026-12-07",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "Against Supremacy—In Any Branch",
+   "summary": "For the Balkinization symposium on Nikolas Bowie and Daphna Renan's new book, Supremacy: How Rule by the Court Replaced Government by the People (W. W. Norton & Company, 2026). Richard Re My colleagues Niko Bowie and Daphna Renan have written a fascinating and much-discussed book entitled Supremacy . The volume…",
+   "link": "https://balkin.blogspot.com/2026/12/against-supremacyin-any-branch.html",
+   "date": "2026-12-07",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Extraterritorial Regulatory Capacity",
+   "summary": "U.S. and EU regulations use incentives and leverage to enforce compliance even in other regions. The post Extraterritorial Regulatory Capacity first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/07/venturini-extraterritorial-regulatory-capacity/",
+   "date": "2026-12-07",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
    "title": "Ministerial Criminal Responsibility and Loyal Cooperation: The Italian Constitutional Court’s Judgment No. 190/2026",
    "summary": "—Giada Rossi, PhD Candidate in Constitutional Law, University of Udine, Italy In Judgment No. 190/2026, decided on 6 October and formally deposited with the Italian Constitutional Court’s Registry on 6... The post Ministerial Criminal Responsibility and Loyal Cooperation: The Italian Constitutional Court’s Judgment…",
    "link": "https://www.iconnectblog.com/ministerial-criminal-responsibility-and-loyal-cooperation-the-italian-constitutional-courts-judgment-no-190-2026/",
    "date": "2026-12-06",
    "topics": [
     "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Timeline of Boat Strikes and Related Actions",
+   "summary": "A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The post Timeline of Boat Strikes and Related Actions appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+   "date": "2026-12-06",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "The Politics of Bank Regulation and Supervision",
+   "summary": "Peter Conti-Brown sees elections as the best guide to what the public can expect of bank regulation. The post The Politics of Bank Regulation and Supervision first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/06/spotlight-the-politics-of-bank-regulation-and-supervision/",
+   "date": "2026-12-06",
+   "topics": [
+    "administrative"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -108,21 +265,10 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Timeline of Boat Strikes and Related Actions",
-   "summary": "A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The post Timeline of Boat Strikes and Related Actions appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
-   "date": "2026-12-05",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "Why Reject Horizontal Judicial Review And Maintain Its Vertical Counterpart? Reflections On “Rule By The Court” And “Government By The People”",
-   "summary": "Sanford Levinson Shall “the opinions of a bare majority of these nine old superannuated pettifoggers” rule, or “shall these old marplots make way for the will of the sovereign people?\" Thus wrote the New York Herald in 1867, about the prospect of the Supreme Court’s intervening against the policies passed, often over…",
+   "summary": "Shall “the opinions of a bare majority of these nine old superannuated pettifoggers” rule, or “shall these old marplots make way for the will of the sovereign people?\" Thus wrote the New York Herald in 1867, about the prospect of the Supreme Court’s intervening against the policies passed, often over presidential…",
    "link": "https://balkin.blogspot.com/2026/12/why-reject-horizontal-judicial-review.html",
    "date": "2026-12-05",
    "topics": [
@@ -298,52 +444,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
-   "summary": "The International Court of Justice's Gambia v. Myanmar judgment marked the first by an international court to find genocide by “imposing measures intended to prevent births.” The post Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-preventing-births-icj-myanmar",
-   "date": "2026-12-04",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "He Was Leaving the U.S. CBP Demanded His DNA Anyway.",
-   "summary": "Even after CBP agents verified his fingerprints, passport and national ID, Ronald Genao-Díaz was prosecuted for not giving up a DNA sample. The post He Was Leaving the U.S. CBP Demanded His DNA Anyway. appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/161502/cbp-demands-dna-sample-immigration-enforcement/?utm_source=rss&utm_medium=rss&utm_campaign=cbp-demands-dna-sample-immigration-enforcement",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: December 4, 2026",
-   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR – YEMEN Yemen’s Iran-aligned Houthis yesterday struck a military base in Saudi Arabia that killed Syria’s navy commander and three other Syrian military…",
-   "link": "https://www.justsecurity.org/166927/early-edition-december-4-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-4-2026",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
-   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "On a more qualified democratic constitutionalism",
@@ -436,43 +536,6 @@
    "topics": [
     "constitutional"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "The Obligation to Prevent Genocide: Logic and the Law at the ICJ",
-   "summary": "The Court's judgment recognizes that the obligation to prevent genocide may be breached when there is a serious risk of one being committed. The post The Obligation to Prevent Genocide: Logic and the Law at the ICJ appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166607/obligation-prevent-genocide-icj/?utm_source=rss&utm_medium=rss&utm_campaign=obligation-prevent-genocide-icj",
-   "date": "2026-12-03",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "AI Needs an Accountability Architecture",
-   "summary": "AI is outpacing the institutions meant to govern it. Seven steps to build an accountability architecture for frontier AI, from national authorities to audits. The post AI Needs an Accountability Architecture appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&utm_medium=rss&utm_campaign=ai-needs-accountability-architecture",
-   "date": "2026-12-03",
-   "topics": [
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account",
-   "summary": "As a new Congress prepares to convene early next year, members should look to history for how they can maximize the chances of durable reform. The post Lessons from a Century of Congressional Investigations for Holding the Trump Administration to Account appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/165992/lessons-congressional-investigations-trump-administration-accountable/?utm_source=rss&utm_medium=rss&utm_campaign=lessons-congressional-investigations-trump-administration-accountable",
-   "date": "2026-12-03",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -725,19 +788,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Abrogation of a Constitution: A New Typology Based on the Evolution of Constitutional Change in Africa",
-   "summary": "—Martin Ian Kamanda, PhD. Public Health Candidate and Radiology Manager (The Nairobi Hospital-Kenya) Introduction In the chronology of constitutional change, the existence of abrogation of a constitution remains under-theorized in... The post Abrogation of a Constitution: A New Typology Based on the Evolution of…",
-   "link": "https://www.iconnectblog.com/abrogation-of-a-constitution-a-new-typology-based-on-the-evolution-of-constitutional-change-in-africa/",
-   "date": "2026-11-28",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "Next Steps for the Navy",
@@ -808,39 +858,6 @@
    "topics": [
     "ai"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Rethinking Flag State Accountability",
-   "summary": "Scholar argues that states may lawfully refuse to recognize flags that shelter a shadow fleet. The post Rethinking Flag State Accountability first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/11/26/dell-rethinking-flag-state-accountability/",
-   "date": "2026-11-26",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "The Right to Access to Adequate Housing in South Africa: Still a Human Right or has it become a Privilege?",
-   "summary": "In recent years, tensions among property owners, occupiers, and the government have intensified as South Africa’s housing crisis continues to worsen. Recent experiences indicate that the government takes forever to provide housing or temporary emergency accommodation to people facing evictions and who have no means to…",
-   "link": "https://ohrh.law.ox.ac.uk/the-right-to-access-to-adequate-housing-in-south-africa-still-a-human-right-or-has-it-become-a-privilege/",
-   "date": "2026-11-25",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "The Role of Medicare Advantage in Reducing Medicare Spending",
-   "summary": "Medicare reforms could unlock cost-saving benefits while preserving the quality of care. The post The Role of Medicare Advantage in Reducing Medicare Spending first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/11/25/miller-the-role-of-medicare-advantage-in-reducing-medicare-spending/",
-   "date": "2026-11-25",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -1092,17 +1109,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "Thoughts on Progressive Ethnic Politics and El-Sayed",
-   "summary": "Contemporary Democrats might benefit from thinking about how Democrats built winning coalitions during the New Deal and Great Society despite significant ethnic differences within progressive movements. Winning Democrats of the time understood that political actors are pulled by ethnic ties, that there is a difference…",
-   "link": "https://balkin.blogspot.com/2026/11/thoughts-on-progressive-ethnic-politics.html",
-   "date": "2026-11-03",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Bernard Keenan and Ewan Smith: Proscription, Proportion, and Palestine Action – Part 1",
@@ -1167,6 +1173,58 @@
   }
  ],
  "laws": [
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Air Navigation (Restriction of Flying) (Springholm, Dumfries and Galloway) (Emergency) (Revocation) Regulations 2026",
+   "summary": "These Regulations revoke the statutory instrument which imposed emergency restrictions on flying in the area specified in the Schedule to that instrument, the emergency in question having passed.",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1282/made/data.htm",
+   "date": "2026-12-07",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Social Security (Persons Detained in Hospital) (Amendment) Regulations 2026",
+   "summary": "These Regulations provide for disqualification from certain social security benefits of persons detained in hospital under section 37 of the Mental Health Act 1983 (c. 20), and corresponding Scottish legislation, following their conviction of a serious offence (“section 37 offenders”). The Regulations also provide for…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1274/made/data.htm",
+   "date": "2026-12-07",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026",
+   "summary": "These Regulations specify requirements for the age of sale notice which a tobacco retailer selling tobacco products on premises in Northern Ireland must display in accordance with Article 4D(4) of the Health and Personal Social Services Order 1978 (S.I. 1978/1907 (N.I. 26)) and also make consequential amendments to…",
+   "link": "http://www.legislation.gov.uk/nisr/2026/214/made/data.htm",
+   "date": "2026-12-07",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "Correction Slip",
+   "summary": "These Regulations specify the qualifying courses and qualifying persons for the purposes of section 32 of the Tertiary Education and Research (Wales) Act 2022 (“the 2022 Act”). Mae’r Rheoliadau hyn yn pennu’r cyrsiau cymhwysol a’r personau cymhwysol at ddibenion adran 32 o Ddeddf Addysg Drydyddol ac Ymchwil (Cymru)…",
+   "link": "http://www.legislation.gov.uk/wsi/2026/52/pdfs/wsics_20260052_en_001.pdf",
+   "date": "2026-12-07",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "US Federal Register",
    "region": "us",
@@ -1400,71 +1458,6 @@
    "summary_fa": ""
   },
   {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Conservation of Salmon (Scotland) Amendment Regulations 2026",
-   "summary": "These Regulations amend the Conservation of Salmon (Scotland) Regulations 2016 (“the 2016 Regulations”), which make provision for regulating the killing of salmon in specified areas.",
-   "link": "http://www.legislation.gov.uk/ssi/2026/365/made/data.htm",
-   "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Seed Potatoes (Scotland) Amendment Regulations 2026",
-   "summary": "These Regulations amend the Seed Potatoes (Scotland) Regulations 2015 (“the 2015 Regulations”). Regulation 2 amends the requirements for the certification and grading of pre-basic seed potatoes in Table I of schedule 2 of the 2015 Regulations so that the maximum total virus tolerance for the pre-basic grade (referred…",
-   "link": "http://www.legislation.gov.uk/ssi/2026/364/made/data.htm",
-   "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Sea Fishing (Technical Measures) (Amendment) (Scotland) Regulations 2026",
-   "summary": "These Regulations make amendments to assimilated law to remove the prohibition on the use of electric current as a fishing and gear method in the Scottish zone and to increase the minimum conservation reference size of razor clams caught in the Scottish zone.",
-   "link": "http://www.legislation.gov.uk/ssi/2026/362/made/data.htm",
-   "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Shellfish Gathering (Conservation) (No.2) Regulations (Northern Ireland) 2026",
-   "summary": "These Regulations prohibit the taking of periwinkles from the area defined as Strangford Lough during the period 1st January to 30th April both dates inclusive, in any year.",
-   "link": "http://www.legislation.gov.uk/nisr/2026/207/made/data.htm",
-   "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Motor Vehicles (Construction and Use) (Amendment) Regulations (Northern Ireland) 2026",
-   "summary": "These Regulations amend the Motor Vehicles (Construction and Use) Regulations (Northern Ireland) 1999 (“the 1999 Regulations”) to allow for the introduction of a Particle Number exhaust emissions test (“PN test”), as an alternative to the current exhaust gas opacity test.",
-   "link": "http://www.legislation.gov.uk/nisr/2026/211/made/data.htm",
-   "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "US Federal Register",
    "region": "us",
    "title": "Notice of the Rescission of Guidance Documents",
@@ -1496,19 +1489,6 @@
    "summary": "This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program requirements in the National…",
    "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
    "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
-   "summary": "These Regulations amend the Care and Support (Charging and Assessment of Resources) Regulations 2014 (“the 2014 Regulations”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1268/made/data.htm",
-   "date": "2026-12-03",
    "topics": [
     "administrative"
    ],
