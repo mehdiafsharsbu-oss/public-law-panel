@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:57:32Z",
+ "updated": "2026-12-11T21:10:35Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -10,8 +10,8 @@
    "error": "404 Client Error: Not Found for url: https://blog-iacl-aidc.org/feed/"
   },
   "EJIL: Talk!": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "items": 0
   },
   "Verfassungsblog": {
    "ok": true,
@@ -70,6 +70,220 @@
   {
    "source": "I·CONnect",
    "region": "intl",
+   "title": "Custody Hearings on a Screen: Brazil’s Arrest Review Went Virtual and the Foreign Detainee Feels It First",
+   "summary": "–Felipe Mendes Smargiassi, criminal defence lawyer in Brazil (Brazilian Bar, Minas Gerais section, no. 155,242), working on custody hearings, jury trials and sentence enforcement nationwide, and assisting families abroad whose... The post Custody Hearings on a Screen: Brazil’s Arrest Review Went Virtual and the…",
+   "link": "https://www.iconnectblog.com/custody-hearings-on-a-screen-brazils-arrest-review-went-virtual-and-the-foreign-detainee-feels-it-first/",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Liberation",
+   "summary": "On the day a right-wing extremist comes to power in Germany for the first time since 1945, my sister, my brother-in-law and I board a plane to Damascus. Long queues of jubilant German-Syrians have formed at check-in. They are happy because this 8 December marks the second anniversary of the fall of the Assad regime.…",
+   "link": "https://verfassungsblog.de/liberation/",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Befreiung",
+   "summary": "An dem Tag, als in Deutschland zum ersten Mal seit 1945 ein Rechtsextremist Regierungsgewalt übernimmt, steigen meine Schwester, mein Schwager und ich in ein Flugzeug nach Damaskus. Am Check-In haben sich lange Schlangen aus glücklichen Deutsch-Syrerinnen und -Syrern gebildet, glücklich deshalb, weil sich an diesem 8.…",
+   "link": "https://verfassungsblog.de/befreiung/",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Why the Court of Justice Should Say Yes to EU Accession to the ECHR",
+   "summary": "Shortly before the Full Court’s hearing in Opinion 1/25 on 7 and 8 December 2026, Graham Butler argued on this blog that the CJEU should refuse the EU’s accession to the ECHR a third time. His elegantly simple argument rests entirely on the Member States’ failure to solve the problem in the CFSP that the CJEU…",
+   "link": "https://verfassungsblog.de/yes-to-eu-accession-to-the-echr/",
+   "date": "2026-12-11",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Verantwortungslos ausgeharrt",
+   "summary": "Am 24. November 2026 hat das Bundeskriminalamt (BKA) die neuen Lagebilder zu häuslicher Gewalt und zu geschlechtsspezifisch gegen Frauen gerichteter Gewalt in Deutschland vorgestellt: Die Zahl weiblicher Gewaltopfer ist im Vergleich zum Vorjahr erneut angestiegen, die Zahl der Fälle häuslicher Gewalt sogar auf ein…",
+   "link": "https://verfassungsblog.de/soziales-entschadigungsrecht/",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "A New Dawn for State-Owned Energy Accountability under International Law",
+   "summary": "Last week the NGOs ClientEarth and Greenpeace Nordic announced their intention to bring proceedings against Equinor, Norway's state-owned oil and gas company. Their demand? To get the company to stop its expansion into new fossil fuel projects. It is hardly surprising that Equinor is the target of such litigation. The…",
+   "link": "https://verfassungsblog.de/a-new-dawn-for-state-owned-energy-accountability-under-international-law/",
+   "date": "2026-12-11",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "Prima facie or probatio diabolica? Proving presence and risk in the context of ‘instrumentalisation’",
+   "summary": "By Anne Heinisch and Isabel Kienzle In the context of ‘instrumentalisation’ of migration, proving pushbacks before the ECtHR has become all but impossible. In H.M.M. and Others v. Latvia, C.O.C.G. and Others v. Lithuania and A.R. and Others v. Poland, the Grand Chamber pays lip service to the absolute prohibition of…",
+   "link": "https://strasbourgobservers.com/2026/12/11/prima-facie-or-probatio-diabolica-proving-presence-and-risk-in-the-context-of-instrumentalisation/",
+   "date": "2026-12-11",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Constitutional Law Association",
+   "region": "uk",
+   "title": "Adam Ramshaw: We’ve Been Here Before: R v ABJ and the Return of the Kay Gateways",
+   "summary": "Who should decide whether convicting someone for what they say is a proportionate interference with their freedom of expression? Should Parliament be able to conclusively settle this question via its enactments or should the outcomes of those enactments be subject to a proportionality assessment conducted by the…",
+   "link": "https://ukconstitutionallaw.org/2026/12/11/adam-ramshaw-weve-been-here-before-r-v-abj-and-the-return-of-the-kay-gateways/",
+   "date": "2026-12-11",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Guantanamo Dispatches",
+   "summary": "Veteran journalist Carol Rosenberg reports from on the ground in Guantanamo Bay, Cuba to cover the USS Cole and 9/11 military trials. The post Guantanamo Dispatches appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/160761/guantanamo-dispatches/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "For the U.N.’s Legitimacy, Selecting a Woman from Latin America and the Caribbean as Secretary-General is Essential",
+   "summary": "Appointing a woman from Latin America or the Caribbean as the next U.N. secretary-general would bolster the organization's collective legitimacy. The post For the U.N.’s Legitimacy, Selecting a Woman from Latin America and the Caribbean as Secretary-General is Essential appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/178178/secretary-general-woman-latin-america-caribbean/?utm_source=rss&utm_medium=rss&utm_campaign=secretary-general-woman-latin-america-caribbean",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Deprivation and Genocide: Article II(c) in The Gambia v. Myanmar",
+   "summary": "Experts examine the implications of the ICJ ruling on genocide claims in which deprivation is the main method of destruction. The post Deprivation and Genocide: Article II(c) in <i>The Gambia v. Myanmar</i> appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167246/deprivation-and-genocide-gambia-v-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=deprivation-and-genocide-gambia-v-myanmar",
+   "date": "2026-12-11",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Restoring Civilian Harm Offices Isn’t Enough",
+   "summary": "Congress should address and fund fixes for the Defense Department's backlog, narrow decision record and uncounted civilian harm. The post Restoring Civilian Harm Offices Isn’t Enough appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/164808/restoring-civilian-harm-offices-congress-defense/?utm_source=rss&utm_medium=rss&utm_campaign=restoring-civilian-harm-offices-congress-defense",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Questions for Congress on Civilian Harm Mitigation and Response",
+   "summary": "Experts suggest questions for Congress members to ask the Defense Department about U.S. civilian harm policies and their human impacts. The post Questions for Congress on Civilian Harm Mitigation and Response appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167318/civilian-harm-mitigation-response-congress-questions/?utm_source=rss&utm_medium=rss&utm_campaign=civilian-harm-mitigation-response-congress-questions",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Early Edition: December 11, 2026",
+   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: AI DEVELOPMENTS A foreign adversary recently hacked U.S. Cyber Command networks, two sources told NBC News. The breach comes after a series of intrusions into…",
+   "link": "https://www.justsecurity.org/178219/early-edition-december-11-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-11-2026",
+   "date": "2026-12-11",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+   "summary": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past lapses. The post Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Property Becomes a National Security Issue",
+   "summary": "Scholar argues that state laws treating land as national security raise constitutional concerns. The post Property Becomes a National Security Issue first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/11/woo-property-becomes-a-national-security-issue/",
+   "date": "2026-12-11",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Week in Review",
+   "summary": "The Education Department ends A.B.A accreditation, OPM shortens time for agencies to fire workers, and more… The post Week in Review first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/11/week-in-review-441/",
+   "date": "2026-12-11",
+   "topics": [
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
    "title": "Assembling Legitimacy: Public Ownership and the Problem of Partisan Amendment in Bangladesh",
    "summary": "—Forhad Hossain, Lecturer, University of Asia Pacific, Bangladesh Since July 2026, Bangladesh’s constitutional reform has been run through a Special Committee on Constitutional Amendment chaired by the Home Minister (HM).... The post Assembling Legitimacy: Public Ownership and the Problem of Partisan Amendment in…",
    "link": "https://www.iconnectblog.com/assembling-legitimacy-public-ownership-and-the-problem-of-partisan-amendment-in-bangladesh/",
@@ -116,57 +330,15 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
+   "source": "Balkinization",
    "region": "us",
-   "title": "Reinvention Blueprint No. 6: Designing the Executive Office of the President for Policy Success",
-   "summary": "The next administration should craft its decisionmaking structure with as much care as it gives to its policy agenda. The post Reinvention Blueprint No. 6: Designing the Executive Office of the President for Policy Success appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166547/executive-office-presidency-structure-reinvention-blueprint/?utm_source=rss&utm_medium=rss&utm_campaign=executive-office-presidency-structure-reinvention-blueprint",
+   "title": "How Fake Traditions Shape Constitutional Law",
+   "summary": "The Supreme Court increasingly treats “history and tradition” as a source of law. Marc DeGirolami has been a prominent advocate of this approach and provides a sustained defense of it in his latest book, The Constitution of Practice: On Law and Tradition . His central claim is that the law should respect “the enduring…",
+   "link": "https://balkin.blogspot.com/2026/12/how-fake-traditions-shape.html",
    "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: December 10, 2026",
-   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR President Trump on social media rejected calls to pull U.S. troops out of the Iran war. Trump wrote “We’re in the process of winning the war […] The post…",
-   "link": "https://www.justsecurity.org/178053/early-edition-december-10-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-10-2026",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-   "summary": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past lapses. The post Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Welcome to Just Security’s Reinvention Blueprints",
-   "summary": "Just Security's Reinvention Blueprints series features expert proposals to rebuild U.S. government institutions so they serve the public and meet today's challenges. The post Welcome to <i>Just Security</i>’s Reinvention Blueprints appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/147423/just-security-reinvention-blueprints-series/?utm_source=rss&utm_medium=rss&utm_campaign=just-security-reinvention-blueprints-series",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Protecting Civilians in Good Faith: A Joint Symposium on the Updated ICRC Commentary on the Fourth Geneva Convention",
-   "summary": "Expert authors examine key interpretive issues and selected topics in the updated Commentary on the Fourth Geneva Convention​ on protection of civilians during civil war. The post Protecting Civilians in Good Faith: A Joint Symposium on the Updated ICRC Commentary on the Fourth Geneva Convention appeared first on Just…",
-   "link": "https://www.justsecurity.org/131639/symposium-updated-commentary-fourth-geneva-convention/?utm_source=rss&utm_medium=rss&utm_campaign=symposium-updated-commentary-fourth-geneva-convention",
-   "date": "2026-12-10",
-   "topics": [],
+   "topics": [
+    "constitutional"
+   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -240,41 +412,6 @@
    "date": "2026-12-09",
    "topics": [
     "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Guantanamo Dispatches: Army Major Chosen as 9th Panel Member in USS Cole Case",
-   "summary": "The judge in the USS Cole bombing trial accepted as a ninth juror on Tuesday an Army major who twice served in Afghanistan. The post Guantanamo Dispatches: Army Major Chosen as 9th Panel Member in USS Cole Case appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/177844/army-major-9th-panel-member-uss-cole-case/?utm_source=rss&utm_medium=rss&utm_campaign=army-major-9th-panel-member-uss-cole-case",
-   "date": "2026-12-09",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Why Didn’t the U.S. Government Assist Singapore’s Criminal Investigation into Alice Huang and Megaspeed?",
-   "summary": "The Trump administration has given very little information or assistance to aid Singapore's investigations despite repeated requests. The post Why Didn’t the U.S. Government Assist Singapore’s Criminal Investigation into Alice Huang and Megaspeed? appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/177111/singapore-investigation-alice-huang-megaspeed/?utm_source=rss&utm_medium=rss&utm_campaign=singapore-investigation-alice-huang-megaspeed",
-   "date": "2026-12-09",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "A Potential Return to Multilateralism: Invoking the Rio Treaty to Address the Threat Posed by Transnational Drug Cartels",
-   "summary": "With a return to multilateralism, the United States can discard problematic narratives while combatting narco-trafficking and organized crime. The post A Potential Return to Multilateralism: Invoking the Rio Treaty to Address the Threat Posed by Transnational Drug Cartels appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/167006/multilateralism-rio-treaty-transnational-drug-cartels/?utm_source=rss&utm_medium=rss&utm_campaign=multilateralism-rio-treaty-transnational-drug-cartels",
-   "date": "2026-12-09",
-   "topics": [
-    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -613,64 +750,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Buckling Up in Magdeburg",
-   "summary": "We are days away from right-wing extremists taking over executive state power in a German Land. Next Tuesday, the Landtag in Magdeburg will elect a new Minister-President, and it would take a miracle for that person not to turn out to be Ulrich Siegmund from the AfD. He and his people will rule. Over the police,…",
-   "link": "https://verfassungsblog.de/buckling-up-in-magdeburg/",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Anschnallen in Magdeburg",
-   "summary": "Wir sind Tage davon entfernt, dass Rechtsextreme staatliche Exekutivgewalt in einem deutschen Bundesland übernehmen. Am nächsten Dienstag wählt der Magdeburger Landtag einen neuen Ministerpräsidenten, und es müsste schon ein Wunder geschehen, wenn dieser am Ende nicht Ulrich Siegmund heißt. Er und seine Leute werden…",
-   "link": "https://verfassungsblog.de/anschnallen-in-magdeburg/",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Preventing Genocide",
-   "summary": "In The Gambia v. Myanmar, the International Court of Justice held that Myanmar committed genocide against the Rohingya. All the judges agreed on a basic legal point: genocidal intent “may exist alongside other intentions, provided that such intentions are not incompatible with the existence of genocidal intent”. This…",
-   "link": "https://verfassungsblog.de/preventing-genocide/",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Später Sendeschluss",
-   "summary": "Die AfD Sachsen-Anhalt will die Medienstaatsverträge kündigen. Auch, um das noch in diesem Jahr zu erreichen, hat man die ursprünglich für den 15. Dezember angesetzte Wahl des Ministerpräsidenten um eine Woche vorgezogen. Denn seit der Parlamentsreform im Frühjahr in Sachsen-Anhalt muss nun auch der Landtag der…",
-   "link": "https://verfassungsblog.de/spater-sendeschluss/",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Corrupt to the Core",
-   "summary": "Yesterday, the Indian Parliament passed the 132nd Constitutional Amendment Bill and the Delimitation (Second) Bill. Together, they raise the strength of the Lok Sabha (the lower house of Parliament) and of every state and Union Territory assembly by 50% and provide for the consequent delimitation of constituencies.…",
-   "link": "https://verfassungsblog.de/corrupt-to-the-core/",
-   "date": "2026-12-04",
-   "topics": [
-    "constitutional",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "Less than full stringency, but not for the burden of proof: Grassucci and Others v. Italy and administrative tax penalties between two hard cores",
@@ -739,21 +818,6 @@
    "link": "https://www.theregreview.org/2026/12/04/week-in-review-440/",
    "date": "2026-12-04",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "How Administrative Power Erodes Academic Freedom in Indonesia",
-   "summary": "–Muhammad Yoppy Adhi Hernawan, Constitutional Law Lecturer, Faculty of Law, Universitas Padjadjaran Academic freedom can erode through the ordinary decisions that keep a university running. In The Administrative Erosion of... The post How Administrative Power Erodes Academic Freedom in Indonesia appeared first on…",
-   "link": "https://www.iconnectblog.com/how-administrative-power-erodes-academic-freedom-in-indonesia/",
-   "date": "2026-12-03",
-   "topics": [
-    "constitutional",
-    "administrative",
-    "rights"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -829,21 +893,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Vibe-Coding Missiles and Anti-Terrorism Regulation",
-   "summary": "AI developers could face sanctions and terrorism liability when parties misuse their models. The post Vibe-Coding Missiles and Anti-Terrorism Regulation first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/02/kozlov-vibe-coding-missiles-and-anti-terrorism-regulation/",
-   "date": "2026-12-02",
-   "topics": [
-    "administrative",
-    "ai",
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "A.G. v. Switzerland: the relational side of pregnancy and childbirth in detention",
@@ -864,20 +913,6 @@
    "link": "https://ohrh.law.ox.ac.uk/as-the-world-is-on-fire-is-there-appetite-to-predict-prevent-and-respond-to-atrocity-crimes/",
    "date": "2026-12-01",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "The Disability Rights Argument the Supreme Court Left Untouched",
-   "summary": "A recent Supreme Court decision leaves unanswered questions about the relationship between privacy law and disability rights. The post The Disability Rights Argument the Supreme Court Left Untouched first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/01/gilly-the-disability-rights-argument-the-supreme-court-left-untouched/",
-   "date": "2026-12-01",
-   "topics": [
-    "constitutional",
-    "rights"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -1064,30 +1099,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Jesus Pinhal v. Portugal: calibrating or carving out an absolute right?",
-   "summary": "By Basil Saen In Jesus Pinhal v. Portugal, the European Court of Human Rights (the Court or the ECtHR) reshapes the ne bis in idem test under Article 4 of Protocol No. 7 to the European Convention on Human Rights (the Convention or the ECHR), which guarantees the right not to be tried or punished […] The post Jesus…",
-   "link": "https://strasbourgobservers.com/2026/11/13/jesus-pinhal-v-portugal-calibrating-or-carving-out-an-absolute-right/",
-   "date": "2026-11-13",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "Using Advisory Opinions (Not the Podcast)",
-   "summary": "The National Popular Vote Compact, if adopted by enough states, presents legal issues that are almost impossible to resolve in a federal court before a presidential election. This is a serious problem, as the ground rules for the campaign would be unclear and a crisis could ensue if the election results in a split…",
-   "link": "https://balkin.blogspot.com/2026/11/using-advisory-opinions-not-podcast.html",
-   "date": "2026-11-13",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Dane Luo: The Church Appointments (Repeal of Discriminatory Provision) Bill 2026 and Constitutional Advice to the Sovereign",
@@ -1108,17 +1119,6 @@
    "summary": "Introduction The Burnham government’s ambitious plans to reform local devolution took their first concrete step with the Budget of 28 October. The full plan for devolution will follow in the Rewiring the State Delivery Plan, due before the end of the year. But the Budget already brought significant news on the fiscal…",
    "link": "https://ukconstitutionallaw.org/2026/11/05/elena-de-nictolis-and-thomas-poole-fiscal-capacity-without-fiscal-autonomy-regional-and-local-fiscal-devolution-in-the-autumn-budget/",
    "date": "2026-11-05",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Constitutional Law Association",
-   "region": "uk",
-   "title": "Bernard Keenan and Ewan Smith: Proscription, Proportion and Palestine Action – Part 2",
-   "summary": "Introduction Part 1 of this post explained the central problem in the Ammori litigation. We summarized why the Divisional Court ([2026] EWHC 292 (Admin) thought the Home Secretary’s decision to proscribe Palestine Action was unlawful, and why the Court of Appeal ([2026] EWCA Civ 721)) reversed that decision. We also…",
-   "link": "https://ukconstitutionallaw.org/2026/11/04/bernard-keenan-and-ewan-smith-proscription-proportion-and-palestine-action-part-2/",
-   "date": "2026-11-04",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -1178,24 +1178,10 @@
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
-   "title": "The Financial Services and Markets Act 2023 (Digital Securities Sandbox) (Amendment) Regulations 2026",
-   "summary": "These Regulations, which are made under the Financial Services and Markets Act 2023 (c. 29), amend the Financial Services and Markets Act 2023 (Digital Securities Sandbox) Regulations 2023 (S.I. 2023/1398) (the “DSS Regulations”). The DSS Regulations establish the “digital securities sandbox” or “DSS”, which provides…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1302/made/data.htm",
-   "date": "2026-12-10",
-   "topics": [
-    "administrative",
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Child Trust Funds (Amendment) (No. 2) Regulations 2026",
-   "summary": "These Regulations amend regulation 12 of the Child Trust Funds Regulations 2004 (“the principal Regulations”) by providing that investments which immediately before 1st October 2024 were units in or shares of a recognised UCITS (as defined in the principal Regulations), or which were units in or shares of a recognised…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1303/made/data.htm",
-   "date": "2026-12-10",
+   "title": "The Environmental Permitting (England and Wales) (Amendment) (England) Regulations 2026",
+   "summary": "These Regulations amend provision in the Environmental Permitting (England and Wales) Regulations 2016 (S.I. 2016/1154) (“the EPR 2016”) concerning activities and operations (including waste storage operations) that may be carried out in England without an environmental permit if the operator meets certain…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1322/made/data.htm",
+   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
@@ -1205,10 +1191,10 @@
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
-   "title": "The Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026",
-   "summary": "These Regulations amend the Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) Regulations 2014 (“the 2014 Regulations”) to provide for a 26 week period for early conciliation. These Regulations come into force on 1st January 2027.",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1294/made/data.htm",
-   "date": "2026-12-10",
+   "title": "The Code of Practice (Fair and Transparent Distribution of Tips) Regulations 2026",
+   "summary": "These Regulations bring into effect, on 1st January 2027, the revised code of practice issued by the Secretary of State under section 27P(2) of the Employment Rights Act 1996 (c. 18) (“the 1996 Act”), to promote fairness and transparency in the distribution of tips, gratuities and service charges that fall within the…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1311/made/data.htm",
+   "date": "2026-12-11",
    "topics": [
     "administrative",
     "labor"
@@ -1219,23 +1205,10 @@
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
-   "title": "The Electoral Commission (Limit on Public Awareness Expenditure) Order 2026",
-   "summary": "Under section 13(1) of the Political Parties, Elections and Referendums Act 2000 (c. 41) (“the Act”), the Electoral Commission (the “Commission”) are required to promote public awareness of current electoral systems in the United Kingdom. Section 13(6) of the Act, subject to subsections (8) and (12), gives a power to…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1295/made/data.htm",
-   "date": "2026-12-10",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Electronic Monitoring (Responsible Persons) (Miscellaneous) (Amendment) Regulations 2026",
-   "summary": "Section 219 of the Crime and Policing Act 2026 (c. 20) makes provision for electronic monitoring requirements which may be imposed on persons who are subject to youth diversion orders. Such requirements may be imposed for the purpose of monitoring compliance with prohibitions or requirements imposed by the order. A…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1310/made/data.htm",
-   "date": "2026-12-10",
+   "title": "The Independent Educational Provision in England (Inspection Fees and Savings Provision) Regulations 2026",
+   "summary": "These Regulations revoke and replace the Independent Educational Provision in England (Inspection Fees and Savings Provisions) Regulations 2019 (S.I. 2019/995) (“the 2019 Regulations”), with savings provision.",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1312/made/data.htm",
+   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
@@ -1245,10 +1218,62 @@
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
-   "title": "The Private Residential Tenancies (Joint Tenancies) (Scotland) Regulations 2026",
-   "summary": "These Regulations are made under section 48A of the Private Housing (Tenancies) (Scotland) Act 2016 (“the Act”).",
-   "link": "http://www.legislation.gov.uk/ssi/2026/370/made/data.htm",
-   "date": "2026-12-10",
+   "title": "The Care Standards Act 2000 (Extension of the Application of Part 2 to Supported Accommodation and Holiday Schemes for Disabled Children) (England) Regulations 2026",
+   "summary": "These Regulations extend the application of certain provisions of Part 2 of the Care Standards Act 2000 (“the Act”) to persons carrying on or managing supported accommodation undertakings and holiday schemes for disabled children in England.",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1313/made/data.htm",
+   "date": "2026-12-11",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2026",
+   "summary": "This Order amends the various Orders listed in article 2 (“the Principal Orders”).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1321/made/data.htm",
+   "date": "2026-12-11",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The AWE Pension Scheme (Transfer of Assets) Regulations 2026",
+   "summary": "Chapter 3 (AWE Pension Scheme) of the Pension Schemes Act 2026 (the 2026 Act) establishes a legislative framework to create a new public pension scheme for members of the AWE Pension Scheme, and to transfer the assets of the pension scheme to government. These Regulations are made under section 116 of the 2026 Act and…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1320/made/data.htm",
+   "date": "2026-12-11",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026",
+   "summary": "This Order makes amendments to the Russia (Sanctions) (Overseas Territories) Order 2020 (S.I. 2020/1571) (“the Principal Order”).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1318/made/data.htm",
+   "date": "2026-12-11",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026",
+   "summary": "These Regulations amend the Medicines (Pharmacies) (Applications for Registration and Fees) Regulations (Northern Ireland) 2010 (S.R. 2010 No. 404) which prescribe the manner of making, and the particulars to be contained in, applications for registration under section 75 of the Medicines Act 1968 (“the Act”) at…",
+   "link": "http://www.legislation.gov.uk/nisr/2026/219/made/data.htm",
+   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
@@ -1258,10 +1283,118 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
-   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
-   "date": "2026-12-10",
+   "title": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
+   "summary": "The Department of Labor (Department or DOL) is issuing this final rule to adopt amendments proposed in a Notice of Proposed Rulemaking (NPRM) to revise Employment and Training Administration (ETA) regulations governing the prevailing wages for employment opportunities that United States (U.S.) employers seek to fill…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals",
+   "date": "2026-12-11",
+   "topics": [
+    "administrative",
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Reducing Federal Burden for Head Start Programs",
+   "summary": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible;…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+   "date": "2026-12-11",
+   "topics": [
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
+   "summary": "FRA is amending the brake system safety standards to provide flexibility for operations using an electronic air brake slip (eABS) system, which tracks detailed information on individual freight car mechanical tests and inspections. The rule extends the distance certain freight cars may travel without stopping for…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+   "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members. This Federal Register notice replaces…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Area Maritime Security Advisory Committee Sector San Diego",
+   "summary": "The Coast Guard requests individuals interested in serving on the San Diego Area Maritime Security Advisory Committee (AMSC) submit their applications for membership to the Captain of the Port (COTP) Sector San Diego. The Committee assists the Federal Maritime Security Coordinator (FMSC) in developing, reviewing, and…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25222/area-maritime-security-advisory-committee-sector-san-diego",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Certain Operating Cost Adjustment Factors for 2027",
+   "summary": "This notice establishes operating cost adjustment factors (OCAFs) for project-based assistance contracts issued under Section 8 of the United States Housing Act of 1937 and renewed under the Multifamily Assisted Housing Reform and Affordability Act of 1997 (MAHRA) for eligible multifamily housing projects having an…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027",
+   "date": "2026-12-11",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Ensuring Program Integrity for Head Start Programs",
+   "summary": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S. nationals, and qualified aliens receive…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+   "date": "2026-12-11",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Removal of Reporting Requirements",
+   "summary": "The Equal Employment Opportunity Commission (\"EEOC\" or \"Commission\") is rescinding its requirements that certain employers, labor organizations, joint labor-management committees, State and local governments, and educational institutions file the EEO-1, EEO-2, EEO-3, EEO-4, EEO-5, and EEO-6 reports (collectively \"EEO…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
+   "date": "2026-12-11",
+   "topics": [
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
+   "summary": "This document corrects a technical error in the regulation text of the final rule entitled, \"Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity\" that was published in the Federal Register on October 28, 2026, and has a stated effective date of December 28, 2026.",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
@@ -1271,10 +1404,10 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Fair Credit Reporting Act Disclosures",
-   "summary": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
-   "date": "2026-12-10",
+   "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
+   "summary": "This rule finalizes portions of the interim final rule (IFR) published in the Federal Register on January 12, 2023, that added freestanding ESRD facilities as a category of TRICARE-authorized institutional providers and established a new reimbursement methodology for such facilities. These permanent changes aligned…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
+   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
@@ -1284,10 +1417,10 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Airworthiness Directives; Airbus Helicopters",
-   "summary": "The FAA is superseding Airworthiness Directive (AD) 2022-01- 01, which applied to all Airbus Helicopters Model AS350B, AS350BA, AS350B1, AS350B2, AS350B3, AS350D, AS355E, AS355F, AS355F1, AS355F2, AS355N, AS355NP, AS 365 N2, AS 365 N3, EC130B4, EC130T2, SA 365 C1, SA 365 C2, SA 365 N, and SA 365 N1 helicopters. AD…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25158/airworthiness-directives-airbus-helicopters",
-   "date": "2026-12-10",
+   "title": "New Build Capacity 2032 Environmental Impact Statement",
+   "summary": "The Tennessee Valley Authority (TVA) intends to prepare an Environmental Impact Statement (EIS) to evaluate the environmental effects associated with the construction and operation of a proposed natural gas-fired electrical generation facility in Todd County, Kentucky.",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25259/new-build-capacity-2032-environmental-impact-statement",
+   "date": "2026-12-11",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -1295,10 +1428,10 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
-   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 505 helicopters. This AD was prompted by a quality escape affecting certain tailcone assemblies. This AD requires replacing any tailcone assembly that has exceeded a certain life limit. Also, this AD requires…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25157/airworthiness-directives-bell-textron-canada-limited-helicopters",
-   "date": "2026-12-10",
+   "title": "Notice of Scope Ruling Applications Filed in Antidumping and Countervailing Duty Proceedings",
+   "summary": "The U.S. Department of Commerce (Commerce) received scope ruling applications, requesting that scope inquiries be conducted to determine whether identified products are covered by the scope of antidumping duty (AD) and/or countervailing duty (CVD) orders and that Commerce issue scope rulings pursuant to those…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25245/notice-of-scope-ruling-applications-filed-in-antidumping-and-countervailing-duty-proceedings",
+   "date": "2026-12-11",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -1306,115 +1439,10 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
-   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This AD was prompted by reports of the sliding doors jamming when opened from the inside of the helicopter, due to the aft lower roller assembly disengaging from the aft lower rail. This AD…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25156/airworthiness-directives-bell-textron-canada-limited-helicopters",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Airworthiness Directives; Airbus SAS Airplanes",
-   "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus SAS Model A319-151N, -153N, -171N, and -173N airplanes; Model A320-251N, -252N, -253N, -271N, -272N, and -273N airplanes; and Model A321-251N, -252N, -253N, -271N, -272N, -251NX, - 252NX, -253NX, -271NX, and -272NX airplanes. This proposed…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25142/airworthiness-directives-airbus-sas-airplanes",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Proposed eCollection; eComments Requested; Revision of a Previously Approved Collection; Title-OJP Notice of Funding Opportunity (NOFO) Template",
-   "summary": "",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25139/agency-information-collection-activities-proposed-ecollection-ecomments-requested-revision-of-a",
-   "date": "2026-12-10",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Airworthiness Directives; Airbus SAS Airplanes",
-   "summary": "The FAA is superseding Airworthiness Directive (AD) 2023-07- 02, which applied to all Airbus SAS Model A330-200, -300, -800, and - 900 series airplanes; and Model A340-200, -300, -500, and -600 series airplanes. AD 2023-07-02 required replacing the doghouse door lock placard with an improved instruction placard. Since…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25136/airworthiness-directives-airbus-sas-airplanes",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry",
-   "summary": "The U.S. Department of Commerce (Commerce) received a covered merchandise referral from U.S. Customs and Border Protection (CBP) in connection with a CBP investigation concerning alleged evasion of the antidumping duty (AD) and countervailing duty (CVD) orders on certain low-speed personal transportation vehicles…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Countervailing Duty Investigation",
-   "summary": "",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25121/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Shopping Carts and Parts Thereof From the People's Republic of China: Initiation of Less-Than-Fair-Value Investigation",
-   "summary": "",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25120/certain-shopping-carts-and-parts-thereof-from-the-peoples-republic-of-china-initiation-of",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Steel Racks and Parts Thereof From the People's Republic of China: Preliminary Results and Intent To Rescind, in Part, of Countervailing Duty Administrative Review; 2024",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to exporters of certain steel racks and parts thereof (steel racks) from the People's Republic of China (China). The period of review (POR) is January 1, 2024, through December 31, 2024. Further, Commerce…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25119/certain-steel-racks-and-parts-thereof-from-the-peoples-republic-of-china-preliminary-results-and",
-   "date": "2026-12-10",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Heavy Walled Rectangular Pipes and Tubes From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, we are rescinding the review with respect…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25118/heavy-walled-rectangular-pipes-and-tubes-from-mexico-preliminary-results-and-rescission-in-part-of",
-   "date": "2026-12-10",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Cold-Rolled Steel Flat Products From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Administrative Review; 2024-2025",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review did not make sales of subject merchandise at less than normal value (NV) during the period of review (POR), September 1, 2024, through August 31, 2025. In addition, Commerce is rescinding the review with…",
-   "link": "https://www.federalregister.gov/documents/2026/12/10/2026-25113/certain-cold-rolled-steel-flat-products-from-the-republic-of-korea-preliminary-results-and",
-   "date": "2026-12-10",
+   "title": "Certain Hot-Rolled Steel Flat Products From Japan: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review with respect…",
+   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25234/certain-hot-rolled-steel-flat-products-from-japan-preliminary-results-and-intent-to-rescind-in-part",
+   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
@@ -1490,30 +1518,6 @@
    "topics": [
     "administrative"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Fraud.gov Tip Intake and Referral Form",
-   "summary": "The Department of the Treasury will submit the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on this…",
-   "link": "https://www.federalregister.gov/documents/2026/11/30/2026-24266/agency-information-collection-activities-submission-for-omb-review-comment-request-fraudgov-tip",
-   "date": "2026-11-30",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
-   "summary": "The Department of Commerce (the Department), through the International Trade Administration (ITA), establishes the On-Demand Consortia pathway under the Super Intelligence (SI) Exports Program \\1\\ (the Program) authorized by Executive Order 14320: Promoting the Export of the American SI Technology Stack, as laid out…",
-   "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
-   "date": "2026-11-27",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   }
