@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:10:35Z",
+ "updated": "2026-12-12T19:54:58Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -10,8 +10,8 @@
    "error": "404 Client Error: Not Found for url: https://blog-iacl-aidc.org/feed/"
   },
   "EJIL: Talk!": {
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "Verfassungsblog": {
    "ok": true,
@@ -67,6 +67,30 @@
   }
  },
  "articles": [
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Alle Assets sind vor dem Depot gleich",
+   "summary": "Das Bundesverfassungsgericht hat die Regel, nach der Verluste aus Aktienverkäufen nur mit Gewinnen aus Aktienverkäufen verrechnet werden dürfen, nicht aber mit anderen Kapitalerträgen wie Zinsen, Dividenden oder Erträgen aus Fonds, für unvereinbar mit Art. 3 Abs. 1 GG erklärt. Die Gleichheit, um die es dem Senat geht,…",
+   "link": "https://verfassungsblog.de/alle-assets-sind-vor-dem-depot-gleich/",
+   "date": "2026-12-12",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "U.S. Sunscreen Regulation Looks Beyond Its Borders",
+   "summary": "Scholars discuss the implications of bemotrizinol’s approval in the U.S. sunscreen market. The post U.S. Sunscreen Regulation Looks Beyond Its Borders first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/12/seminar-u-s-sunscreen-regulation-looks-beyond-its-borders/",
+   "date": "2026-12-12",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "I·CONnect",
    "region": "intl",
@@ -159,6 +183,19 @@
    "date": "2026-12-11",
    "topics": [
     "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Trump’s Third Country Deportations Bear No Resemblance to What Happened in the Munaf Case",
+   "summary": "An expert on why the Supreme Court's ruling in Munaf v. Geren is not relevant to Department of Homeland Security v. DVD. The post Trump’s Third Country Deportations Bear No Resemblance to What Happened in the <i>Munaf</i> Case appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/178367/trumps-third-country-deportations-munaf/?utm_source=rss&utm_medium=rss&utm_campaign=trumps-third-country-deportations-munaf",
+   "date": "2026-12-11",
+   "topics": [
+    "constitutional"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -313,17 +350,6 @@
    "title": "Tracking Russia’s Eliminationist Rhetoric Against Ukraine",
    "summary": "Updating a tracker of persistent rhetoric by Russian leaders and their associates — more than 500 examples — that may constitute evidence of genocidal intent. The post Tracking Russia’s Eliminationist Rhetoric Against Ukraine appeared first on Just Security .",
    "link": "https://www.justsecurity.org/81789/russias-eliminationist-rhetoric-against-ukraine-a-collection/?utm_source=rss&utm_medium=rss&utm_campaign=russias-eliminationist-rhetoric-against-ukraine-a-collection",
-   "date": "2026-12-10",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Can a Company Be Pillaged? Nationalization of Enterprises in Occupied Territory and the Updated ICRC Commentary",
-   "summary": "International humanitarian law expert examines what the ICRC's updated commentary on the Fourth Geneva Convention says about the pillage of companies. The post Can a Company Be Pillaged? Nationalization of Enterprises in Occupied Territory and the Updated ICRC Commentary appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/163665/company-pillaged-nationalization-enterprises-occupied-territory/?utm_source=rss&utm_medium=rss&utm_campaign=company-pillaged-nationalization-enterprises-occupied-territory",
    "date": "2026-12-10",
    "topics": [],
    "title_fa": "",
@@ -701,19 +727,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "New Delhi in Brasília",
-   "summary": "In early November, while Brazil’s news cycle was busy with the Federal Police, the Supreme Federal Court (STF) and the criminal case opened against congressman Marcel van Hattem, one judgment flew under the radar. In ADI 7.751, the STF struck down the so-called “Zveiter Amendment”, a 2024 constitutional amendment that…",
-   "link": "https://verfassungsblog.de/new-delhi-in-brasilia/",
-   "date": "2026-12-05",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "Why Reject Horizontal Judicial Review And Maintain Its Vertical Counterpart? Reflections On “Rule By The Court” And “Government By The People”",
@@ -846,17 +859,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "When Lobbying Becomes an Antitrust Problem",
-   "summary": "Scholar argues that EU competition law should target lobbying that risks regulatory capture. The post When Lobbying Becomes an Antitrust Problem first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/03/sinha-when-lobbying-becomes-an-antitrust-problem/",
-   "date": "2026-12-03",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Samiul Huq: The Machine Recommends, the Official Signs: The Tameside Duty to Inquire in the Age of AI",
@@ -866,6 +868,20 @@
    "topics": [
     "administrative",
     "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "Gravity, Not Design: Denmark’s Flat-Rate Compensation for Forced Contraception in Greenland",
+   "summary": "On 7 October 2026, United Nations (UN) Special Rapporteurs on the rights of Indigenous Peoples, on violence against women and girls, on contemporary forms of racism, racial discrimination, xenophobia and related intolerance, and the UN Working Group on discrimination against women and girls (the UN experts) responded…",
+   "link": "https://ohrh.law.ox.ac.uk/gravity-not-design-denmarks-flat-rate-compensation-for-forced-contraception-in-greenland/",
+   "date": "2026-12-02",
+   "topics": [
+    "rights",
+    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -993,6 +1009,17 @@
    "summary_fa": ""
   },
   {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "The Kosovo Specialist Chambers 2026 Prosecution of Kosovo Liberation Army Leaders in Context",
+   "summary": "International humanitarian law trials both sides of a conflict equally if specific actors are found guilty of war crimes. This can lead to protests over prosecutions when supporters of different sides of the conflict argue for the righteousness of the actions taken to protect their cause, as happened this year in…",
+   "link": "https://ohrh.law.ox.ac.uk/the-kosovo-specialist-chambers-2026-prosecution-of-kosovo-liberation-army-leaders-in-context/",
+   "date": "2026-11-26",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "The unfulfilled promise of Atresmedia v. Spain: balancing media pluralism with editorial freedom in the European Court of Human Rights",
@@ -1006,19 +1033,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "Absence Is Not Admission: Foreigners Tribunals and the Limits of a Reverse Burden",
-   "summary": "In July 2026, the Supreme Court of India set aside the Gauhati High Court judgments in twenty-eight appeals that had upheld ex parte or effectively ex parte declarations of foreign nationality. The pattern across the batch is similar: the police refer the person to a Tribunal, a notice is issued, the person fails to…",
-   "link": "https://ohrh.law.ox.ac.uk/absence-is-not-admission-foreigners-tribunals-and-the-limits-of-a-reverse-burden/",
-   "date": "2026-11-24",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Joel Platt: Liberty by Nobody? Immigration Bail and Government by Regulation",
@@ -1027,20 +1041,6 @@
    "date": "2026-11-23",
    "topics": [
     "administrative",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "Two Bangladeshi Workers Executed in Saudi Arabia: A Human Rights Concern",
-   "summary": "The recent execution of two Bangladeshi migrant workers in Saudi Arabia has sent shockwaves through Bangladesh, raising serious questions about the right to life, fair-trial guarantees, and the protection of migrant workers under international human rights law. Beyond the tragedy of two lives lost, the case highlights…",
-   "link": "https://ohrh.law.ox.ac.uk/two-bangladeshi-workers-executed-in-saudi-arabia-a-human-rights-concern/",
-   "date": "2026-11-23",
-   "topics": [
-    "labor",
     "rights"
    ],
    "title_fa": "",
@@ -1175,6 +1175,174 @@
   }
  ],
  "laws": [
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+   "summary": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "NextEra Energy Duane Arnold, LLC; Duane Arnold Energy Center; Environmental Assessment and Finding of No Significant Impact",
+   "summary": "The U.S. Nuclear Regulatory Commission (NRC) is issuing an environmental assessment (EA) and finding of no significant impact (FONSI) evaluating the reasonably foreseeable environmental effects from proposed Federal actions related to reauthorizing power operations at Duane Arnold Energy Center (DAEC). Specifically,…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25385/nextera-energy-duane-arnold-llc-duane-arnold-energy-center-environmental-assessment-and-finding-of",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Nebraska, Kansas & Colorado Railway, LLC-Acquisition Exemption-BNSF Railway Company",
+   "summary": "",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25384/nebraska-kansas-and-colorado-railway-llc-acquisition-exemption-bnsf-railway-company",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "summary": "As authorized and directed by the Guiding and Establishing National Innovation for U.S. Stablecoins Act, the Federal Deposit Insurance Corporation (FDIC) is adopting a final rule to establish procedures for FDIC-supervised insured depository institutions (IDIs) to apply for and obtain FDIC approval to issue payment…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Generic Clearance for the Collection of Qualitative Feedback on Agency Service Delivery",
+   "summary": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) announces that the Commission has submitted to the Office of Management and Budget (OMB) a request for extension of a generic clearance for the collection of qualitative feedback on agency service…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25340/agency-information-collection-activities-extension-of-collection-comment-request-generic-clearance",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Airworthiness Directives; Airbus SAS Airplanes",
+   "summary": "The FAA is superseding Airworthiness Directive (AD) 2026-18- 03, which applied to certain Airbus SAS Model A318-112; Model A319-115, -132, and -133; Model A320-214, -216, -232, -233, -251N, and -271N; and Model A321-211, -213, -231, -271N, -251NX, -253NX, and -271NX airplanes. AD 2026-18-03 required repetitive…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25320/airworthiness-directives-airbus-sas-airplanes",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Civilian Acquisition Workforce Personnel Demonstration (AcqDemo) Project; Department of Defense (DoD)",
+   "summary": "The Department of Defense (referred to herein as \"the Department\", \"Department of War\" or \"DoW\") is providing notice of an amendment to the DoW Civilian Acquisition Workforce Personnel Demonstration Project (AcqDemo) Plan, at 82 FR 52104. This action adopts certain provisions from the Department's Science and…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25314/civilian-acquisition-workforce-personnel-demonstration-acqdemo-project-department-of-defense-dod",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Information Collection Requirement; Defense Federal Acquisition Regulation Supplement (DFARS) Part 247, Transportation and Related Clauses",
+   "summary": "The Defense Acquisition Regulations System has submitted to OMB for clearance the following proposal for collection of information under the provisions of the Paperwork Reduction Act.",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25305/information-collection-requirement-defense-federal-acquisition-regulation-supplement-dfars-part-247",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Pickup on Demand Service-Documentation",
+   "summary": "The Postal Service is proposing to amend Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM[supreg]) subsection 507.7.2.4 to require a customer requesting Pickup on Demand[supreg] service to include documentation under certain circumstances. Concurrently, the Postal Service will align…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25393/pickup-on-demand-service-documentation",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "summary": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Oil Country Tubular Goods From the Republic of Korea: Preliminary Results and Rescission, in Part, of Countervailing Duty Administrative Review; 2024",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were not provided to SeAH Steel Corporation (SeAH Steel), a producer and exporter of oil country tubular goods (OCTG) from the Republic of Korea (Korea). The period of review (POR) is January 1, 2024, through December…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25375/oil-country-tubular-goods-from-the-republic-of-korea-preliminary-results-and-rescission-in-part-of",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Union Pacific Corporation and Union Pacific Railroad Company-Control-Norfolk Southern Corporation and Norfolk Southern Railway Company",
+   "summary": "The Surface Transportation Board (the Board) is accepting for consideration all responsive applications filed in Docket Nos. FD 36873 (Sub-No. 2) through (Sub-No. 57) listed in Appendix A. All the responsive applications, which are embraced by this decision, relate to the revised, primary application filed on April…",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25371/union-pacific-corporation-and-union-pacific-railroad-company-control-norfolk-southern-corporation",
+   "date": "2026-12-14",
+   "topics": [
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "List of Approved Spent Fuel Storage Casks: GNS Gesellschaft für Nuklear-Service mBH, CASTOR geo69, Certificate of Compliance No. 1052",
+   "summary": "The U.S. Nuclear Regulatory Commission (NRC) is amending its spent fuel storage regulations by adding the Gesellschaft f[uuml]r Nuklear-Service mbH (GNS) CASTOR geo69 Dry Storage System to the \"List of approved spent fuel storage casks\" as Certificate of Compliance No. 1052.",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25369/list-of-approved-spent-fuel-storage-casks-gns-gesellschaft-fr-nuklear-service-mbh-castor-geo69",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget; Federal Fish and Wildlife Permit Applications and Reports-Migratory Birds",
+   "summary": "In accordance with the Paperwork Reduction Act of 1995, we, the U.S. Fish and Wildlife Service (Service), are proposing to revise two existing information collections and proposing two new information collections.",
+   "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25363/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-federal",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
@@ -1321,137 +1489,6 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
-   "summary": "FRA is amending the brake system safety standards to provide flexibility for operations using an electronic air brake slip (eABS) system, which tracks detailed information on individual freight car mechanical tests and inspections. The rule extends the distance certain freight cars may travel without stopping for…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
-   "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members. This Federal Register notice replaces…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Area Maritime Security Advisory Committee Sector San Diego",
-   "summary": "The Coast Guard requests individuals interested in serving on the San Diego Area Maritime Security Advisory Committee (AMSC) submit their applications for membership to the Captain of the Port (COTP) Sector San Diego. The Committee assists the Federal Maritime Security Coordinator (FMSC) in developing, reviewing, and…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25222/area-maritime-security-advisory-committee-sector-san-diego",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Notice of Certain Operating Cost Adjustment Factors for 2027",
-   "summary": "This notice establishes operating cost adjustment factors (OCAFs) for project-based assistance contracts issued under Section 8 of the United States Housing Act of 1937 and renewed under the Multifamily Assisted Housing Reform and Affordability Act of 1997 (MAHRA) for eligible multifamily housing projects having an…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25220/notice-of-certain-operating-cost-adjustment-factors-for-2027",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Ensuring Program Integrity for Head Start Programs",
-   "summary": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S. nationals, and qualified aliens receive…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
-   "date": "2026-12-11",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Removal of Reporting Requirements",
-   "summary": "The Equal Employment Opportunity Commission (\"EEOC\" or \"Commission\") is rescinding its requirements that certain employers, labor organizations, joint labor-management committees, State and local governments, and educational institutions file the EEO-1, EEO-2, EEO-3, EEO-4, EEO-5, and EEO-6 reports (collectively \"EEO…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25183/removal-of-reporting-requirements",
-   "date": "2026-12-11",
-   "topics": [
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
-   "summary": "This document corrects a technical error in the regulation text of the final rule entitled, \"Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity\" that was published in the Federal Register on October 28, 2026, and has a stated effective date of December 28, 2026.",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "TRICARE; Removal of Temporary Regulation Change Resulting From Coronavirus Disease 2019 (COVID-19); Permanently Establishing Freestanding End-Stage Renal Disease (ESRD) Facilities as TRICARE-Authorized Institutional Providers With Reimbursement Methodology",
-   "summary": "This rule finalizes portions of the interim final rule (IFR) published in the Federal Register on January 12, 2023, that added freestanding ESRD facilities as a category of TRICARE-authorized institutional providers and established a new reimbursement methodology for such facilities. These permanent changes aligned…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25273/tricare-removal-of-temporary-regulation-change-resulting-from-coronavirus-disease-2019-covid-19",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "New Build Capacity 2032 Environmental Impact Statement",
-   "summary": "The Tennessee Valley Authority (TVA) intends to prepare an Environmental Impact Statement (EIS) to evaluate the environmental effects associated with the construction and operation of a proposed natural gas-fired electrical generation facility in Todd County, Kentucky.",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25259/new-build-capacity-2032-environmental-impact-statement",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Notice of Scope Ruling Applications Filed in Antidumping and Countervailing Duty Proceedings",
-   "summary": "The U.S. Department of Commerce (Commerce) received scope ruling applications, requesting that scope inquiries be conducted to determine whether identified products are covered by the scope of antidumping duty (AD) and/or countervailing duty (CVD) orders and that Commerce issue scope rulings pursuant to those…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25245/notice-of-scope-ruling-applications-filed-in-antidumping-and-countervailing-duty-proceedings",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Hot-Rolled Steel Flat Products From Japan: Preliminary Results and Intent To Rescind, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that producers/exporters subject to this review made sales of subject merchandise at less than normal value (NV) during the period of review (POR) October 1, 2024, through September 30, 2025. In addition, Commerce is rescinding the review with respect…",
-   "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25234/certain-hot-rolled-steel-flat-products-from-japan-preliminary-results-and-intent-to-rescind-in-part",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
    "title": "Prediction Markets; Public Interest Determinations",
    "summary": "The Commodity Futures Trading Commission (\"Commission\" or \"CFTC\") is amending its rules concerning event contract derivatives. The markets for these event contracts are commonly referred to as \"prediction markets.\" In particular, the Commission is adopting amendments to further specify the types of event contracts…",
    "link": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations",
@@ -1493,30 +1530,6 @@
    "date": "2026-12-07",
    "topics": [
     "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Notice of the Rescission of Guidance Documents",
-   "summary": "The Department of Education (Department) announces the rescission of the following 118 guidance documents because they are outdated or conflict with the law and presidential priorities.",
-   "link": "https://www.federalregister.gov/documents/2026/12/04/2026-24677/notice-of-the-rescission-of-guidance-documents",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Request for Information Regarding Information Technology Exams",
-   "summary": "The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant…",
-   "link": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
-   "date": "2026-12-01",
-   "topics": [
-    "administrative"
    ],
    "title_fa": "",
    "summary_fa": ""
