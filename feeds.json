@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T19:21:00Z",
+ "updated": "2026-12-14T21:20:23Z",
  "status": {
   "I·CONnect": {
    "ok": true,
-   "items": 10
+   "items": 0
   },
   "IACL-IADC Blog": {
    "ok": false,
@@ -18,8 +18,8 @@
    "items": 12
   },
   "Strasbourg Observers": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "UK Constitutional Law Association": {
    "ok": true,
@@ -68,12 +68,139 @@
  },
  "articles": [
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Saxony-Anhalt and the Twilight of the Party Ban",
-   "summary": "—Michaela Hailbronner, Professor of German and International Public Law and Comparative Law, University of Münster; ICON-S Co-President On 8 December 2026, the state parliament of Saxony-Anhalt elected Ulrich Siegmund of... The post Saxony-Anhalt and the Twilight of the Party Ban appeared first on www.iconnectblog.com…",
-   "link": "https://www.iconnectblog.com/saxony-anhalt-and-the-twilight-of-the-party-ban/",
-   "date": "2026-12-13",
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Value Equality as the Limit to Differentiated Membership of the Union",
+   "summary": "The next enlargement of the European Union will be the first since the rule of law crisis in Poland and Hungary demonstrated that a State’s commitment to the values in Article 2 TEU is not guaranteed after it becomes a Member State. The Commission’s Communication “Preparing for a wider Union” of 6 October 2026 has…",
+   "link": "https://verfassungsblog.de/value-equality-as-the-limit-to-differentiated-membership-of-the-union/",
+   "date": "2026-12-14",
+   "topics": [
+    "labor",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Keine Likes auf Staatskosten",
+   "summary": "Nun ist es also auch in Österreich passiert. Der Verfassungsgerichtshof hatte sich mit der Äquidistanz staatlicher Organe zu politischen Parteien zu befassen. Im Mittelpunkt standen Social-Media-Accounts von Politiker:innen, die von öffentlichen Bediensteten betreut wurden. Die Entscheidung des Gerichtshofs, der eine…",
+   "link": "https://verfassungsblog.de/osterreich-parteien-chancengleichheit-socialmedia/",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "A New Wave of Responsibilization",
+   "summary": "Roughly 30 years ago, the story goes, the New York Supreme Court found a bulletin board provider liable for publishing unlawful content on its service. In response, the US legislator enacted Section 230, the (in)famous “Twenty-Six Words That Created the Internet”, almost completely shielding online intermediaries from…",
+   "link": "https://verfassungsblog.de/responsibilization-platform-governance/",
+   "date": "2026-12-14",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Constitutional Law Association",
+   "region": "uk",
+   "title": "Paolo Sandro: The Conflict of Laws provision in the EU Partnership Bill: When Less is More",
+   "summary": "The EU Partnership Bill had its second reading in the House of Commons on Monday the 7th of December 2026. The Bill would domestically implement the treaties with the European Union that form part of the Labour Government’s so-called ‘EU Reset’. The Bill is constitutionally significant not just because of its…",
+   "link": "https://ukconstitutionallaw.org/2026/12/14/paolo-sandro-the-conflict-of-laws-provision-in-the-eu-partnership-bill-when-less-is-more/",
+   "date": "2026-12-14",
+   "topics": [
+    "constitutional",
+    "labor",
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
+   "summary": "These ten actions would be mutually reinforcing in a way that builds pressure on the White House while also opening up diplomatic space for a negotiated end to the Iran War. The post Beyond the Purse: How Congress Can Restrain Trump’s War with Iran appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute",
+   "summary": "Washington could propose four steps to Taiwan that serve both governments’ interest in protecting advanced servers from unauthorized users. The post Beyond Chips: What U.S.-Taiwan Export-Control Alignment Should Mean for AI Compute appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167262/washington-taiwan-export-control-ai-chips/?utm_source=rss&utm_medium=rss&utm_campaign=washington-taiwan-export-control-ai-chips",
+   "date": "2026-12-14",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Chasing a Deal on the Russia-Ukraine War",
+   "summary": "The U.S. pursuit of a quick deal with Russia has not advanced negotiations and seems to have increased Moscow's aggression against NATO member countries, too. The post Chasing a Deal on the Russia-Ukraine War appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/178444/chasing-deal-russia-ukraine-war/?utm_source=rss&utm_medium=rss&utm_campaign=chasing-deal-russia-ukraine-war",
+   "date": "2026-12-14",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Early Edition: December 14, 2026",
+   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the weekend. Here’s today’s news: IRAN WAR The Islamic Revolutionary Guard Corps today said it launched an early morning attack on Kuwait. Iran’s state-run IRNA news agency, citing the IRGC, said the…",
+   "link": "https://www.justsecurity.org/178661/early-edition-december-14-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-14-2026",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Collection: The Iran War",
+   "summary": "Experts analyze the US-Israel Iran military conflicts - covering nuclear diplomacy; strategic, security, and regional implications; and domestic and international law. The post Collection: The Iran War appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/114556/collection-israel-iran-conflict/?utm_source=rss&utm_medium=rss&utm_campaign=collection-israel-iran-conflict",
+   "date": "2026-12-14",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "Race and Politics in Supremacy",
+   "summary": "For the Balkinization symposium on Nikolas Bowie and Daphna Renan's new book, Supremacy: How Rule by the Court Replaced Government by the People (W. W. Norton & Company, 2026). Guy Charles Supremacy , by my colleagues Niko Bowie and Daphna Renan, offers a timely and brilliant case for reconsidering the Supreme Court’s…",
+   "link": "https://balkin.blogspot.com/2026/12/race-and-politics-in-supremacy.html",
+   "date": "2026-12-14",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Accountability for Shared Fraud Alerts",
+   "summary": "European business guidelines should ensure that payment providers protect customers from errant fraud alerts. The post Accountability for Shared Fraud Alerts first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/14/pessoa-accountability-for-shared-fraud-alerts/",
+   "date": "2026-12-14",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -84,6 +211,17 @@
    "title": "Timeline of Boat Strikes and Related Actions",
    "summary": "A timeline that chronicles major events in the Trump administration’s campaign of lethal strikes against suspected drug traffickers in the Caribbean and Eastern Pacific. The post Timeline of Boat Strikes and Related Actions appeared first on Just Security .",
    "link": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+   "date": "2026-12-13",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "Response to Commentators",
+   "summary": "For the Balkinization symposium on Diego Zambrano , How Americans Enforce the Law (Stanford University Press, 2026) . Diego A. Zambrano My enormous gratitude to Jack Balkin and the symposium contributors. After writing a book that takes years and significant research, waking up one morning to read replies by scholars…",
+   "link": "https://balkin.blogspot.com/2026/12/response-to-commentators.html",
    "date": "2026-12-13",
    "topics": [],
    "title_fa": "",
@@ -110,17 +248,6 @@
    "topics": [
     "administrative"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Custody Hearings on a Screen: Brazil’s Arrest Review Went Virtual and the Foreign Detainee Feels It First",
-   "summary": "–Felipe Mendes Smargiassi, criminal defence lawyer in Brazil (Brazilian Bar, Minas Gerais section, no. 155,242), working on custody hearings, jury trials and sentence enforcement nationwide, and assisting families abroad whose... The post Custody Hearings on a Screen: Brazil’s Arrest Review Went Virtual and the…",
-   "link": "https://www.iconnectblog.com/custody-hearings-on-a-screen-brazils-arrest-review-went-virtual-and-the-foreign-detainee-feels-it-first/",
-   "date": "2026-12-11",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -179,19 +306,6 @@
    "date": "2026-12-11",
    "topics": [
     "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Prima facie or probatio diabolica? Proving presence and risk in the context of ‘instrumentalisation’",
-   "summary": "By Anne Heinisch and Isabel Kienzle In the context of ‘instrumentalisation’ of migration, proving pushbacks before the ECtHR has become all but impossible. In H.M.M. and Others v. Latvia, C.O.C.G. and Others v. Lithuania and A.R. and Others v. Poland, the Grand Chamber pays lip service to the absolute prohibition of…",
-   "link": "https://strasbourgobservers.com/2026/12/11/prima-facie-or-probatio-diabolica-proving-presence-and-risk-in-the-context-of-instrumentalisation/",
-   "date": "2026-12-11",
-   "topics": [
-    "rights"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -258,63 +372,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Restoring Civilian Harm Offices Isn’t Enough",
-   "summary": "Congress should address and fund fixes for the Defense Department's backlog, narrow decision record and uncounted civilian harm. The post Restoring Civilian Harm Offices Isn’t Enough appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/164808/restoring-civilian-harm-offices-congress-defense/?utm_source=rss&utm_medium=rss&utm_campaign=restoring-civilian-harm-offices-congress-defense",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Questions for Congress on Civilian Harm Mitigation and Response",
-   "summary": "Experts suggest questions for Congress members to ask the Defense Department about U.S. civilian harm policies and their human impacts. The post Questions for Congress on Civilian Harm Mitigation and Response appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/167318/civilian-harm-mitigation-response-congress-questions/?utm_source=rss&utm_medium=rss&utm_campaign=civilian-harm-mitigation-response-congress-questions",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: December 11, 2026",
-   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: AI DEVELOPMENTS A foreign adversary recently hacked U.S. Cyber Command networks, two sources told NBC News. The breach comes after a series of intrusions into…",
-   "link": "https://www.justsecurity.org/178219/early-edition-december-11-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-11-2026",
-   "date": "2026-12-11",
-   "topics": [
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-   "summary": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past lapses. The post Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
-   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "Property Becomes a National Security Issue",
@@ -336,32 +393,6 @@
    "date": "2026-12-11",
    "topics": [
     "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Assembling Legitimacy: Public Ownership and the Problem of Partisan Amendment in Bangladesh",
-   "summary": "—Forhad Hossain, Lecturer, University of Asia Pacific, Bangladesh Since July 2026, Bangladesh’s constitutional reform has been run through a Special Committee on Constitutional Amendment chaired by the Home Minister (HM).... The post Assembling Legitimacy: Public Ownership and the Problem of Partisan Amendment in…",
-   "link": "https://www.iconnectblog.com/assembling-legitimacy-public-ownership-and-the-problem-of-partisan-amendment-in-bangladesh/",
-   "date": "2026-12-10",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Absoluteness and human dignity denied at Europe’s borders: The Grand Chamber’s Article 3 reasoning in the ‘instrumentalisation of migration’ cases",
-   "summary": "By Natasa Mavronicola ‘As is well established in the Court’s case-law, even in the most difficult circumstances the prohibition of torture and inhuman or degrading treatment or punishment under Article 3 of the Convention remains fundamental and absolute’. So begins the unravelling of Article 3 of the ECHR in the…",
-   "link": "https://strasbourgobservers.com/2026/12/10/absoluteness-and-human-dignity-denied-at-europes-borders-the-grand-chambers-article-3-reasoning-in-the-instrumentalisation-of-migration-cases/",
-   "date": "2026-12-10",
-   "topics": [
-    "rights"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -406,17 +437,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Building Care Systems through Imperfect Compromises: The Chilean Experience",
-   "summary": "—Verónica Undurraga, Professor at the Faculty of Law, Universidad Adolfo Ibáñez [Editor’s Note: This is one of our ICONnect columns. For more information on our 2026 columnists, see here.] Chile... The post Building Care Systems through Imperfect Compromises: The Chilean Experience appeared first on…",
-   "link": "https://www.iconnectblog.com/building-care-systems-through-imperfect-compromises-the-chilean-experience/",
-   "date": "2026-12-09",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Verfassungsblog",
    "region": "eu",
    "title": "Unverbindlich verbindlich",
@@ -433,19 +453,6 @@
    "title": "Democratic Self-Defence at Europe’s Borders",
    "summary": "In its Grand Chamber judgments of 24 November 2026, the European Court of Human Rights examined the applicants’ removal to Belarus in the context of the instrumentalisation of migration by the Belarusian authorities. I propose democratic self-defence as a conceptual framework for understanding and critically assessing…",
    "link": "https://verfassungsblog.de/democratic-self-defence-at-europes-borders/",
-   "date": "2026-12-09",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Recalibrating the ECHR: The Novel Concept of Instrumentalisation of Migration",
-   "summary": "By Grażyna Baranowska and Eva Sevrin With its three Grand Chamber judgments concerning human rights violations at the Belarusian border, the European Court of Human Rights has introduced the concept of instrumentalisation of migration into its jurisprudence. In seeking to respond to the exploitation of migration…",
-   "link": "https://strasbourgobservers.com/2026/12/09/recalibrating-the-echr-the-novel-concept-of-instrumentalisation-of-migration/",
    "date": "2026-12-09",
    "topics": [
     "rights"
@@ -476,32 +483,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Call for Papers: ICON•S Constitution-Making Interest Group at the 2027 Annual Conference, Taipei",
-   "summary": "The ICON•S Constitution-Making Interest Group invites paper submissions and discussants for its panels at the 2027 ICON•S Annual Conference, to be held at Academia Sinica, Taipei, from 30 June to 2 July 2027. The Interest Group deadline is 10 February 2027. The post Call for Papers: ICON•S Constitution-Making Interest…",
-   "link": "https://www.iconnectblog.com/call-for-papers-icons-constitution-making-interest-group-at-the-2027-annual-conference-taipei/",
-   "date": "2026-12-08",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "The Battle over Voters’ Privacy in Israel’s 2026 Elections: An Anatomy of Election Litigation",
-   "summary": "–Yuval Erez, J.S.D. Candidate, Yale Law School; Yarden Shohat, LL.M. ’26, NYU School of Law[1] On October 27, 2026, Israel held what many described as one of its most consequential... The post The Battle over Voters’ Privacy in Israel’s 2026 Elections: An Anatomy of Election Litigation appeared first on…",
-   "link": "https://www.iconnectblog.com/the-battle-over-voters-privacy-in-israels-2026-elections-an-anatomy-of-election-litigation/",
-   "date": "2026-12-08",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Verfassungsblog",
    "region": "eu",
    "title": "Patriotisiertes Engagement",
@@ -509,32 +490,6 @@
    "link": "https://verfassungsblog.de/patriotisiertes-engagement/",
    "date": "2026-12-08",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Back to Basics",
-   "summary": "Climate adaptation cases are gradually gaining momentum in rights-based climate litigation in Europe. In July 2025, the first case concerning adaptation obligations was brought before the European Court of Human Rights against the United Kingdom in the so-called NAP3. While the ECtHR as an international tribunal might…",
-   "link": "https://verfassungsblog.de/back-to-basics/",
-   "date": "2026-12-08",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "The 2026 US-Denmark-Greenland Agreement from a Strasbourg point of view",
-   "summary": "By Yussef Al Tamimi and Andreas Piperides Introduction On 22 September 2026, the Greenlandic Prime Minister Jens-Frederik Nielsen, Danish Prime Minister Mette Frederiksen and United States President Donald Trump signed a trilateral defence agreement (hereafter: the Agreement) at the United Nations Headquarters in New…",
-   "link": "https://strasbourgobservers.com/2026/12/08/the-2026-us-denmark-greenland-agreement-from-a-strasbourg-point-of-view/",
-   "date": "2026-12-08",
-   "topics": [
-    "intl"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -619,50 +574,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "An important note to prospective I•CON authors: From Bluebook to OSCOLA",
-   "summary": "Reference citation and formatting is of course an essential, but not always enjoyable, part of authoring an academic article. Whilst different citation systems have their strengths and weaknesses, some systems... The post An important note to prospective I•CON authors: From Bluebook to OSCOLA appeared first on…",
-   "link": "https://www.iconnectblog.com/an-important-note-to-prospective-icon-authors-from-bluebook-to-oscola/",
-   "date": "2026-12-07",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "What’s New: Week of December 7",
-   "summary": "— Erick Guapizaca Jiménez, S.J.D. candidate, University of Michigan Law School In this weekly feature, I-CONnect publishes a curated reading list of developments in public law. “Developments” may include a... The post What’s New: Week of December 7 appeared first on www.iconnectblog.com .",
-   "link": "https://www.iconnectblog.com/whats-new-week-of-december-7/",
-   "date": "2026-12-07",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Politisierung der Strafrechtspflege durch das externe Weisungsrecht der Justizverwaltung?",
-   "summary": "Das externe Weisungsrecht von Landesjustizministerinnen und -ministern eröffnet Möglichkeiten zum Eingriff in die Strafverfolgung. Wer es aber dazu nutzt, Ermittlungen aus politischen Gründen zu verhindern, kann sich selbst wegen Strafvereitelung im Amt strafbar machen. Offen ist, ob die landesrechtliche…",
-   "link": "https://verfassungsblog.de/weisungsrecht-justizverwaltung/",
-   "date": "2026-12-07",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Karlsruhes neue Zurückhaltung",
-   "summary": "Am 02. Dezember 2026 verkündete das Bundesverfassungsgericht sein Urteil im Organstreitverfahren zur Aufhebung der Stoffstrombilanzverordnung durch die Bundesregierung. Der Zweite Senat lehnte die Anträge der grünen Bundestagsfraktion mehrheitlich ab. Die Senatsmehrheit zeigte dabei, anders als in jüngeren…",
-   "link": "https://verfassungsblog.de/bverfg-stoffstrombilanz-organstreit/",
-   "date": "2026-12-07",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "Privy Council ruling on decriminalisation of same-sex intimacy in Trinidad and Tobago: overdue first step",
@@ -698,19 +609,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Ministerial Criminal Responsibility and Loyal Cooperation: The Italian Constitutional Court’s Judgment No. 190/2026",
-   "summary": "—Giada Rossi, PhD Candidate in Constitutional Law, University of Udine, Italy In Judgment No. 190/2026, decided on 6 October and formally deposited with the Italian Constitutional Court’s Registry on 6... The post Ministerial Criminal Responsibility and Loyal Cooperation: The Italian Constitutional Court’s Judgment…",
-   "link": "https://www.iconnectblog.com/ministerial-criminal-responsibility-and-loyal-cooperation-the-italian-constitutional-courts-judgment-no-190-2026/",
-   "date": "2026-12-06",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "The Politics of Bank Regulation and Supervision",
@@ -718,20 +616,6 @@
    "link": "https://www.theregreview.org/2026/12/06/spotlight-the-politics-of-bank-regulation-and-supervision/",
    "date": "2026-12-06",
    "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Returns Above All? The EU Return Regulation and the Constitutional Limits of Policy Linkage",
-   "summary": "—Georgios Athanasiou, PhD Researcher, Government and Law Research Group, Faculty of Law, Antwerp University (FWO Project Number: G050624N) Regulation (EU) 2026/2280 replaces the 2008 Return Directive with a directly applicable... The post Returns Above All? The EU Return Regulation and the Constitutional Limits of…",
-   "link": "https://www.iconnectblog.com/returns-above-all-the-eu-return-regulation-and-the-constitutional-limits-of-policy-linkage/",
-   "date": "2026-12-05",
-   "topics": [
-    "constitutional",
     "administrative"
    ],
    "title_fa": "",
@@ -759,19 +643,6 @@
    "link": "https://www.theregreview.org/2026/12/05/seminar-repairing-environmental-damage-with-state-climate-superfunds/",
    "date": "2026-12-05",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Less than full stringency, but not for the burden of proof: Grassucci and Others v. Italy and administrative tax penalties between two hard cores",
-   "summary": "by Leda Rita Corrado On 8 October 2026, in Grassucci and Others v. Italy, the First Section held unanimously, with no separate opinions, that Italian administrative tax penalties are criminal for the purposes of Article 6 of the Convention, whatever their amount. The judgment ends the restrictive test by which the…",
-   "link": "https://strasbourgobservers.com/2026/12/04/less-than-full-stringency-but-not-for-the-burden-of-proof-grassucci-and-others-v-italy-and-administrative-tax-penalties-between-two-hard-cores/",
-   "date": "2026-12-04",
-   "topics": [
-    "administrative"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -818,17 +689,6 @@
    "title": "Limiting Investor Ownership of Agricultural Land",
    "summary": "Scholars suggest regulatory reforms to make rural land more affordable. The post Limiting Investor Ownership of Agricultural Land first appeared on The Regulatory Review .",
    "link": "https://www.theregreview.org/2026/12/04/martland-limiting-investor-ownership-of-agricultural-land/",
-   "date": "2026-12-04",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Week in Review",
-   "summary": "President Trump signs law streamlining energy project approvals, DEA expands telemedicine prescribing, and more… The post Week in Review first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/04/week-in-review-440/",
    "date": "2026-12-04",
    "topics": [],
    "title_fa": "",
@@ -898,30 +758,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "Balkinization Symposium on Nikolas Bowie and Daphan Renan, Supremacy",
-   "summary": "This week at Balkinization we are hosting a symposium on Nikolas Bowie and Daphna Renan's new book, Supremacy: How Rule by the Court Replaced Government by the People (W. W. Norton & Company, 2026). We have assembled a terrific group of commentators, including Ashraf Ahmed (Columbia), Guy Charles (Harvard), Mark…",
-   "link": "https://balkin.blogspot.com/2026/12/balkinization-symposium-on-nikolas.html",
-   "date": "2026-12-02",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "A.G. v. Switzerland: the relational side of pregnancy and childbirth in detention",
-   "summary": "By Noa Vreven In the case of A.G. v. Switzerland (no. 15345/20), the European Court of Human Rights was asked to rule on the exclusion of a partner from the pregnancy and childbirth of an individual in pre-trial detention. On procedural grounds, the Court found a violation of the right to respect for private and…",
-   "link": "https://strasbourgobservers.com/2026/12/01/a-g-v-switzerland-the-relational-side-of-pregnancy-and-childbirth-in-detention/",
-   "date": "2026-12-01",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "As The World Is On Fire, Is There Appetite to Predict, Prevent and Respond to Atrocity Crimes?",
@@ -970,19 +806,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Not only a rule of law crisis: the Belgian ‘asylum crisis’ also violates Article 3 in M.V. and Others v. Belgium",
-   "summary": "By Eva Sevrin In M.V. and Others v. Belgium, the European Court of Human Rights returns to the Belgian asylum reception crisis and the consequences of the authorities’ failure to implement domestic court orders. The judgment is significant for two reasons. First, the violations of Article 6, §1 and 34 ECHR serve as a…",
-   "link": "https://strasbourgobservers.com/2026/11/27/not-only-a-rule-of-law-crisis-the-belgian-asylum-crisis-also-violates-article-3-in-m-v-and-others-v-belgium/",
-   "date": "2026-11-27",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "Rethinking Maintenance: Women’s Economic Security after Turkey’s Constitutional Court Ruling",
@@ -1020,19 +843,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "The unfulfilled promise of Atresmedia v. Spain: balancing media pluralism with editorial freedom in the European Court of Human Rights",
-   "summary": "By Melinda Rucz States’ positive obligation to safeguard media pluralism can conflict with their negative obligation to respect editorial freedom, particularly where requirements regarding diversity of content are imposed on private media outlets. In NIT S.R.L. v. the Republic of Moldova, the European Court of Human…",
-   "link": "https://strasbourgobservers.com/2026/11/24/the-unfulfilled-promise-of-atresmedia-v-spain-balancing-media-pluralism-with-editorial-freedom-in-the-european-court-of-human-rights/",
-   "date": "2026-11-24",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Joel Platt: Liberty by Nobody? Immigration Bail and Government by Regulation",
@@ -1041,32 +851,6 @@
    "date": "2026-11-23",
    "topics": [
     "administrative",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "The Common-Use Test Gets History Backwards",
-   "summary": "Saul Cornell On December 2 the Supreme Court will hear argument in Viramontes v. Cook County and its Connecticut companion, Grant v. Higgins . The petitioners and their supporters, including the Trump administration through the solicitor general, rest their case on a single claim: AR-15-platform rifles are…",
-   "link": "https://balkin.blogspot.com/2026/11/the-common-use-test-gets-history.html",
-   "date": "2026-11-21",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Naming power, managing refusal: Strashunskyy v. Ukraine and psychosocial disability",
-   "summary": "By Bhavya Johari In Strashunskyy v. Ukraine (no. 6522/19), delivered on 17 September 2026, the European Court of Human Rights unanimously found procedural and substantive violations of Article 3 of the European Convention on Human Rights (ECHR) after staff of a municipal care home forcibly took a resident to a…",
-   "link": "https://strasbourgobservers.com/2026/11/20/naming-power-managing-refusal-strashunskyy-v-ukraine-and-psychosocial-disability/",
-   "date": "2026-11-20",
-   "topics": [
     "rights"
    ],
    "title_fa": "",
@@ -1086,19 +870,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Evidence in the proceedings of the European Court of Human Rights with Anne Heinisch",
-   "summary": "In this episode of the Strasbourg Observers Podcast, Eva Brems speaks with Anne Heinisch, postdoctoral researcher at the Cluster of Excellence “Transforming Human Rights” at Friedrich-Alexander-Universität Erlangen-Nürnberg, about the role of evidence in the proceedings of the European Court of Human Rights. Drawing…",
-   "link": "https://strasbourgobservers.com/2026/11/17/evidence-in-the-proceedings-of-the-european-court-of-human-rights-with-anne-heinisch/",
-   "date": "2026-11-17",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Dane Luo: The Church Appointments (Repeal of Discriminatory Provision) Bill 2026 and Constitutional Advice to the Sovereign",
@@ -1109,17 +880,6 @@
     "constitutional",
     "rights"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Constitutional Law Association",
-   "region": "uk",
-   "title": "Elena De Nictolis and Thomas Poole: Fiscal Capacity without Fiscal Autonomy: Regional and Local Fiscal Devolution in the Autumn Budget",
-   "summary": "Introduction The Burnham government’s ambitious plans to reform local devolution took their first concrete step with the Budget of 28 October. The full plan for devolution will follow in the Rewiring the State Delivery Plan, due before the end of the year. But the Budget already brought significant news on the fiscal…",
-   "link": "https://ukconstitutionallaw.org/2026/11/05/elena-de-nictolis-and-thomas-poole-fiscal-capacity-without-fiscal-autonomy-regional-and-local-fiscal-devolution-in-the-autumn-budget/",
-   "date": "2026-11-05",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -1172,9 +932,245 @@
    ],
    "title_fa": "",
    "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Weekly Round-up: Labour Party conference, ‘one in, one out’ and competing extradition requests",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
+   "link": "https://ukhumanrightsblog.com/2026/10/03/weekly-round-up-labour-party-conference-one-in-one-out-and-competing-extradition-requests/",
+   "date": "2026-10-03",
+   "topics": [
+    "labor",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Guest Post – Supreme Court: child sentencing legislation compatible with ECHR",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog The UK Human…",
+   "link": "https://ukhumanrightsblog.com/2026/09/23/guest-post-supreme-court-child-sentencing-legislation-compatible-with-echr/",
+   "date": "2026-09-23",
+   "topics": [
+    "constitutional",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Redacted Rights: When does Article 10 ECHR confer a right to information?",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog A…",
+   "link": "https://ukhumanrightsblog.com/2026/09/21/redacted-rights-when-does-article-10-echr-confer-a-right-to-information/",
+   "date": "2026-09-21",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Law Pod UK latest episode: AI in healthcare",
+   "summary": "On the 10th of September, the National Commission into the Regulation of AI in Healthcare published its blueprint for regulating AI in the health service. It runs to 119 pages and 44 recommendations. This follows the equally hefty Jurisdiction Task Force legal statement on liability for AI harms, which I discussed…",
+   "link": "https://ukhumanrightsblog.com/2026/09/21/law-pod-uk-latest-episode-ai-in-healthcare/",
+   "date": "2026-09-21",
+   "topics": [
+    "administrative",
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "The Weekly Round Up: 80th Anniversary of David Maxwell Fyfe’s Nuremberg Speech, EU Return Hubs, Terrorist Connections, and Retrospective Denial of Parole",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
+   "link": "https://ukhumanrightsblog.com/2026/09/09/the-weekly-round-up-80th-anniversary-of-david-maxwell-fyfes-nuremberg-speech-eu-return-hubs-terrorist-connections-and-retrospective-denial-of-parole/",
+   "date": "2026-09-09",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Falcons: turning and turning in the widening gyre – nuisance and sensitivity",
+   "summary": "Thomas v. Nicholas [2026] EWCA Civ 947 This unusual neighbour dispute may clarify in time the law of nuisance upon which the Court of Appeal was divided. The CA took the unusual step of granting permission to appeal to the Supreme Court on a 2-1 decision. The Nicholas brothers, who breed falcons for the Middle […] The…",
+   "link": "https://ukhumanrightsblog.com/2026/09/01/falcons-turning-and-turning-in-the-widening-gyre-nuisance-and-sensitivity/",
+   "date": "2026-09-01",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Leaky sandboxes and bursting reservoirs",
+   "summary": "Strange are the ways in which AI can escape and do harm; equally strange are the curious mechanisms whereby water can escape and do harm. Water Let’s start in the 19th century with water, and one of the most famous cases of all time, Rylands v. Fletcher. Fletcher owned a mine, Rylands (of The John […] The post Leaky…",
+   "link": "https://ukhumanrightsblog.com/2026/08/28/leaky-sandboxes-and-bursting-reservoirs/",
+   "date": "2026-08-28",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "When can the Home Secretary revive an argument she withdrew below?",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog Secretary of…",
+   "link": "https://ukhumanrightsblog.com/2026/08/21/when-can-the-home-secretary-revive-an-argument-she-withdrew-below/",
+   "date": "2026-08-21",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Notice & Comment",
+   "region": "us",
+   "title": "Untethered: How the Roberts Court is Rethinking the Law-Policy Relationship by Bennett Johnson and Daniel G. Aaron",
+   "summary": "The traditional conception of the judicial role in the U.S. government is to decide “cases” and “controversies” by “say[ing] what the law is.” Yet, an enduring question is to what extent consideration of policy may inform that task. Some might quickly dispose of this issue, as legal scholars have framed policy as a…",
+   "link": "https://www.yalejreg.com/untethered-how-the-roberts-court-is-rethinking-the-law-policy-relationship-by-bennett-johnson-and-daniel-g-aaron/",
+   "date": "2026-04-23",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
   }
  ],
  "laws": [
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Civil Aviation (Environmental Protection) (Amendment) Regulations 2026",
+   "summary": "These Regulations amend Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation (“Regulation (EU) 2018/1139”) and Commission Regulation (EU) No 748/2012 of 3 August 2012 laying down implementing rules for the airworthiness and environmental…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1327/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Carbon Border Adjustment Mechanism (Carbon Price Relief and Miscellaneous Amendments) Regulations 2026",
+   "summary": "",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1330/made",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The School Support Staff Negotiating Body (Prescribed Work and Persons) Regulations 2026",
+   "summary": "These Regulations make provision relating to the meaning of “school support staff” for the purposes of the School Support Staff Negotiating Body, a body set up under the Education Act 2002 (c. 32)(“the 2002 Act”), as amended by the Employment Rights Act 2025 (c. 36).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1326/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative",
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The School Support Staff Negotiating Body (Prescribed Organisations) Regulations 2026",
+   "summary": "These Regulations prescribe “school support staff organisations” and “school support staff employer organisations” for the purposes of the School Support Staff Negotiating Body (“SSSNB”) (a body established by s.148A of the Education Act 2002 (c.32)).",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1325/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Amendment Regulations 2026",
+   "summary": "These Regulations amend the Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026 (“the 2026 Regulations”). Regulation 2(3) and (4) omit an entry from the table in Part 1 of the schedule and insert the entry into the table in Part 2 of the schedule with the…",
+   "link": "http://www.legislation.gov.uk/ssi/2026/372/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2026",
+   "summary": "These Regulations amend the Council Tax (Administration and Enforcement) (Scotland) Regulations 1992 as regards the length of the period following a missed instalment before a council taxpayer becomes liable for the remaining annual balance and enforcement action can commence.",
+   "link": "http://www.legislation.gov.uk/ssi/2026/371/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Media Act 2024 (Commencement No. 5) Regulations 2026",
+   "summary": "These are the fifth set of commencement regulations under the Media Act 2024 (c. 15) (“the 2024 Act”). These Regulations bring into force on 1st December 2027 provisions in Part 2 of the 2024 Act and, on 6th April 2027, provisions in Part 6 of the 2024 Act.",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1304/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Agricultural Schemes (Data Publication) Regulations (Northern Ireland) 2026",
+   "summary": "The Regulations amend the Horizontal Regulation and the Commission Implementing Regulation in relation to the publication of beneficiary data on the replacement DAERA website.",
+   "link": "http://www.legislation.gov.uk/nisr/2026/223/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Pension Protection Fund (Pension Compensation) (Amendment) Regulations (Northern Ireland) 2026",
+   "summary": "Regulations 2 and 4 of these Regulations make amendments consequential on section 110 of the Pension Schemes Act 2026 (c. 22), which amends the Pensions (Northern Ireland) Order 2005 (S.I. 2005/255 (N.I. 1)) and the Pensions (No. 2) Act (Northern Ireland) 2008 (c. 13 (N.I.)) to enable periodic compensation payments by…",
+   "link": "http://www.legislation.gov.uk/nisr/2026/221/made/data.htm",
+   "date": "2026-12-14",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "US Federal Register",
    "region": "us",
@@ -1337,111 +1333,6 @@
    "summary": "In accordance with the Paperwork Reduction Act of 1995, we, the U.S. Fish and Wildlife Service (Service), are proposing to revise two existing information collections and proposing two new information collections.",
    "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25363/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-federal",
    "date": "2026-12-14",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Environmental Permitting (England and Wales) (Amendment) (England) Regulations 2026",
-   "summary": "These Regulations amend provision in the Environmental Permitting (England and Wales) Regulations 2016 (S.I. 2016/1154) (“the EPR 2016”) concerning activities and operations (including waste storage operations) that may be carried out in England without an environmental permit if the operator meets certain…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1322/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Code of Practice (Fair and Transparent Distribution of Tips) Regulations 2026",
-   "summary": "These Regulations bring into effect, on 1st January 2027, the revised code of practice issued by the Secretary of State under section 27P(2) of the Employment Rights Act 1996 (c. 18) (“the 1996 Act”), to promote fairness and transparency in the distribution of tips, gratuities and service charges that fall within the…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1311/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Independent Educational Provision in England (Inspection Fees and Savings Provision) Regulations 2026",
-   "summary": "These Regulations revoke and replace the Independent Educational Provision in England (Inspection Fees and Savings Provisions) Regulations 2019 (S.I. 2019/995) (“the 2019 Regulations”), with savings provision.",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1312/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Care Standards Act 2000 (Extension of the Application of Part 2 to Supported Accommodation and Holiday Schemes for Disabled Children) (England) Regulations 2026",
-   "summary": "These Regulations extend the application of certain provisions of Part 2 of the Care Standards Act 2000 (“the Act”) to persons carrying on or managing supported accommodation undertakings and holiday schemes for disabled children in England.",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1313/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Sanctions (Miscellaneous Amendments) (Overseas Territories) Order 2026",
-   "summary": "This Order amends the various Orders listed in article 2 (“the Principal Orders”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1321/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The AWE Pension Scheme (Transfer of Assets) Regulations 2026",
-   "summary": "Chapter 3 (AWE Pension Scheme) of the Pension Schemes Act 2026 (the 2026 Act) establishes a legislative framework to create a new public pension scheme for members of the AWE Pension Scheme, and to transfer the assets of the pension scheme to government. These Regulations are made under section 116 of the 2026 Act and…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1320/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Russia (Sanctions) (Overseas Territories) (Amendment) Order 2026",
-   "summary": "This Order makes amendments to the Russia (Sanctions) (Overseas Territories) Order 2020 (S.I. 2020/1571) (“the Principal Order”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1318/made/data.htm",
-   "date": "2026-12-11",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Medicines (Pharmacies) (Applications for Registration and Fees) (Amendment) Regulations (Northern Ireland) 2026",
-   "summary": "These Regulations amend the Medicines (Pharmacies) (Applications for Registration and Fees) Regulations (Northern Ireland) 2010 (S.R. 2010 No. 404) which prescribe the manner of making, and the particulars to be contained in, applications for registration under section 75 of the Medicines Act 1968 (“the Act”) at…",
-   "link": "http://www.legislation.gov.uk/nisr/2026/219/made/data.htm",
-   "date": "2026-12-11",
    "topics": [
     "administrative"
    ],
