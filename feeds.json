@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:35:56Z",
+ "updated": "2026-12-16T15:31:31Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -67,6 +67,185 @@
   }
  },
  "articles": [
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "My Patria is the Book: Ten Good Reads 2026",
+   "summary": "—J.H.H. Weiler, NYU Law; Co-editor-in-chief, International Journal of Constitutional Law (I•CON) Here, yet again, is my pick of “good reads” from the books I read in 2026. I want to... The post My Patria is the Book: Ten Good Reads 2026 appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/my-patria-is-the-book-ten-good-reads-2026/",
+   "date": "2026-12-16",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Two Visions of Democratic Resilience",
+   "summary": "A good year ago on this blog, I commented on the European Democracy Shield (EDS) and its proclaimed “whole-of-society approach”. As a nod to this approach, the EDS announced that “[t]o involve citizens in framing these measures [...], the Commission will organise a European Citizens’ Panel on democratic resilience.”…",
+   "link": "https://verfassungsblog.de/two-visions-of-democratic-resilience/",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Independence Is Not Apolitical",
+   "summary": "On December 10, Jørgen Watne Frydnes, chair of the Norwegian Nobel Committee, presented the medal to this year’s laureate, Navi Pillay. Only eight days earlier, Norway’s Labor Party had declined to nominate him for a second term. Is recruitment to the Nobel Committee “too political”, and how independent is it from the…",
+   "link": "https://verfassungsblog.de/independence-is-not-apolitical/",
+   "date": "2026-12-16",
+   "topics": [
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Verfassungsblog",
+   "region": "eu",
+   "title": "Extrem rechts und bewaffnet",
+   "summary": "Dürfen Rechtsextreme in Deutschland Waffen besitzen? Wann dürfen Mitglieder einer rechtsextremen Vereinigung entwaffnet werden? Und wie überzeugt müssen Behörden und Gerichte von der Verfassungsfeindlichkeit einer Vereinigung sein? Mit diesen Fragen beschäftigte sich das Bundesverwaltungsgericht in zwei…",
+   "link": "https://verfassungsblog.de/junge-alternative-waffenbesitz/",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Oxford Human Rights Hub",
+   "region": "other",
+   "title": "Beyond the 60% Ceiling: Disability, Functional Capacity and Equality in India",
+   "summary": "Can the State deny a qualified legal professional public employment merely because their disability exceeds a percentage prescribed in a recruitment advertisement? In Prabhu Kumar v State of Himachal Pradesh, decided in March 2026, the Supreme Court of India held that it cannot. The appellant, a practising advocate…",
+   "link": "https://ohrh.law.ox.ac.uk/beyond-the-60-ceiling-disability-functional-capacity-and-equality-in-india/",
+   "date": "2026-12-16",
+   "topics": [
+    "constitutional",
+    "labor",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "What the AFGE v. Trump Settlement Does — and Doesn’t — Do for Federal Workers",
+   "summary": "Expert analysis of what the AFGE v. Trump settlement means for federal workers and those affected by the reductions in force driven by DOGE. The post What the <i>AFGE v. Trump</i> Settlement Does — and Doesn’t — Do for Federal Workers appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/179093/afge-v-trump-settlement-federal-workers/?utm_source=rss&utm_medium=rss&utm_campaign=afge-v-trump-settlement-federal-workers",
+   "date": "2026-12-16",
+   "topics": [
+    "labor"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "The Persistent U.S. Position on Precautions for Civilians in Armed Conflict",
+   "summary": "Experts examine the historical record of the United States' longstanding position on precautions against civilian harm in armed conflict. The post The Persistent U.S. Position on Precautions for Civilians in Armed Conflict appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/179082/persistent-us-position-precautions-civilians-armed-conflict/?utm_source=rss&utm_medium=rss&utm_campaign=persistent-us-position-precautions-civilians-armed-conflict",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Ukraine’s Anti-Corruption Watchdogs Face Rising Pressure as Winter Sets In",
+   "summary": "Journalists and activists in Ukraine have uncovered corrupt uses of funds meant to defend heating infrastructure from Russian bombardment. The post Ukraine’s Anti-Corruption Watchdogs Face Rising Pressure as Winter Sets In appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/178997/ukraines-anti-corruption-watchdogs-pressure/?utm_source=rss&utm_medium=rss&utm_campaign=ukraines-anti-corruption-watchdogs-pressure",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "With Intent to Destroy: How the Myanmar Judgment Changes the Law of Genocide",
+   "summary": "The Gambia v. Myanmar judgment marks a turning point — resting on an important clarification of what it means to destroy a group. The post With Intent to Destroy: How the Myanmar Judgment Changes the Law of Genocide appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/167212/myanmar-judgment-changes-law-genocide/?utm_source=rss&utm_medium=rss&utm_campaign=myanmar-judgment-changes-law-genocide",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Opportunities for the New Congress on the U.S. Approach to the U.N.",
+   "summary": "Congress should set an agenda for multilateralism and ensure international organizations contribute to the things Americans care most about. The post Opportunities for the New Congress on the U.S. Approach to the U.N. appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/178304/congress-un-multilateralism-international-diplomacy/?utm_source=rss&utm_medium=rss&utm_campaign=congress-un-multilateralism-international-diplomacy",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Early Edition: December 16, 2026",
+   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: RUSSIA-UKRAINE WAR Russian forces yesterday evening struck Ukraine’s capital Kyiv with missiles, killing at least seven people and injuring 20. Four other deaths…",
+   "link": "https://www.justsecurity.org/179053/early-edition-december-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-16-2026",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
+   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "The Myth of the Apolitical Court",
+   "summary": "For the Balkinization symposium on Rachel Shelden, The Political Supreme Court: A Forgotten History (University of North Carolina Press, 2026). Jane Manners One of the many surprising, illuminating pieces of evidence that Rachel Shelden includes in her dazzling new book The Political Supreme Court: A Forgotten History…",
+   "link": "https://balkin.blogspot.com/2026/12/the-myth-of-apolitical-court.html",
+   "date": "2026-12-16",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "Balkinization Symposium on Rachel Shelden, The Political Supreme Court",
+   "summary": "This week at Balkinization we are hosting a symposium on Rachel Shelden's new book, The Political Supreme Court: A Forgotten History (University of North Carolina Press, 2026). We have assembled a terrific group of commentators, including Kevin Arlyck (Georgetown), Josh Chafetz (Georgetown), Mark Graber (Maryland),…",
+   "link": "https://balkin.blogspot.com/2026/12/balkinization-symposium-on-rachel.html",
+   "date": "2026-12-16",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "The Public Cannot Check TVA’s Transmission Clearances",
+   "summary": "TVA has not provided the data needed to verify its environmental compliance. The post The Public Cannot Check TVA’s Transmission Clearances first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/16/turner-the-public-cannot-check-tvas-transmission-clearances/",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "I·CONnect",
    "region": "intl",
@@ -172,87 +351,6 @@
    "title": "Global Voters Are Not Abandoning Democracy: They Want It to Deliver.",
    "summary": "Voters around the world made clear they believe their ballots matter — now newly-elected leaders must show democracy was worth the struggle. The post Global Voters Are Not Abandoning Democracy: They Want It to Deliver. appeared first on Just Security .",
    "link": "https://www.justsecurity.org/178332/global-voters-leadership-democracy-elections/?utm_source=rss&utm_medium=rss&utm_campaign=global-voters-leadership-democracy-elections",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "How U.N. Investigations Contribute to Justice: Myanmar and Beyond",
-   "summary": "The ICJ's decision in Gambia v. Myanmar affirms the value of U.N. investigations in upholding legal accountability. The post How U.N. Investigations Contribute to Justice: Myanmar and Beyond appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166606/united-nations-investigations-justice-gambia-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=united-nations-investigations-justice-gambia-myanmar",
-   "date": "2026-12-15",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: December 15, 2026",
-   "summary": "Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the last 24 hours. Here’s today’s news: IRAN WAR – YEMEN The Houthi-run Health Ministry spokesman Anees al-Asbahi today said an early morning airstrike in Yemen’s southwestern province of Taiz killed…",
-   "link": "https://www.justsecurity.org/178846/early-edition-december-15-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-15-2026",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Senator Durbin Introduces Justice for Victims of Atrocities Act",
-   "summary": "If passed, the JVAA would make crimes against humanity a federal offense and create an express cause of action for certain human rights violations. The post Senator Durbin Introduces Justice for Victims of Atrocities Act appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/178772/senator-durbin-justice-victims-atrocities-act/?utm_source=rss&utm_medium=rss&utm_campaign=senator-durbin-justice-victims-atrocities-act",
-   "date": "2026-12-15",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-   "summary": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past lapses. The post Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Guantanamo Dispatches: A Dozen Officers Chosen for First Capital Trial by Military Commission at Guantanamo",
-   "summary": "Jury selection in the USS Cole Bombing trial at Guantanamo recessed until next year on Wednesday with twelve jurors chosen. The post Guantanamo Dispatches: A Dozen Officers Chosen for First Capital Trial by Military Commission at Guantanamo appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/178981/dozen-officers-jury-uss-cole-trial/?utm_source=rss&utm_medium=rss&utm_campaign=dozen-officers-jury-uss-cole-trial",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
-   "summary": "This collection brings together analysis of the landmark International Court of Justice judgment against Myanmar. The post Collection: <i>The Gambia v. Myanmar</i> at the International Court of Justice appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=collection-gambia-myanmar-icj",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year",
-   "summary": "Jury selection in the USS Cole bombing case will need to continue into early next year, and the judge expects the trial to span all of 2027. The post Guantanamo Dispatches: Judge Forecasts the USS Cole Bombing Trial Will Take a Year appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/178873/uss-cole-bombing-trial-will-take-year/?utm_source=rss&utm_medium=rss&utm_campaign=uss-cole-bombing-trial-will-take-year",
    "date": "2026-12-15",
    "topics": [],
    "title_fa": "",
@@ -459,43 +557,6 @@
    "link": "https://verfassungsblog.de/befreiung/",
    "date": "2026-12-11",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Why the Court of Justice Should Say Yes to EU Accession to the ECHR",
-   "summary": "Shortly before the Full Court’s hearing in Opinion 1/25 on 7 and 8 December 2026, Graham Butler argued on this blog that the CJEU should refuse the EU’s accession to the ECHR a third time. His elegantly simple argument rests entirely on the Member States’ failure to solve the problem in the CFSP that the CJEU…",
-   "link": "https://verfassungsblog.de/yes-to-eu-accession-to-the-echr/",
-   "date": "2026-12-11",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "Verantwortungslos ausgeharrt",
-   "summary": "Am 24. November 2026 hat das Bundeskriminalamt (BKA) die neuen Lagebilder zu häuslicher Gewalt und zu geschlechtsspezifisch gegen Frauen gerichteter Gewalt in Deutschland vorgestellt: Die Zahl weiblicher Gewaltopfer ist im Vergleich zum Vorjahr erneut angestiegen, die Zahl der Fälle häuslicher Gewalt sogar auf ein…",
-   "link": "https://verfassungsblog.de/soziales-entschadigungsrecht/",
-   "date": "2026-12-11",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Verfassungsblog",
-   "region": "eu",
-   "title": "A New Dawn for State-Owned Energy Accountability under International Law",
-   "summary": "Last week the NGOs ClientEarth and Greenpeace Nordic announced their intention to bring proceedings against Equinor, Norway's state-owned oil and gas company. Their demand? To get the company to stop its expansion into new fossil fuel projects. It is hardly surprising that Equinor is the target of such litigation. The…",
-   "link": "https://verfassungsblog.de/a-new-dawn-for-state-owned-energy-accountability-under-international-law/",
-   "date": "2026-12-11",
-   "topics": [
-    "intl"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -782,17 +843,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "An important note to prospective I•CON authors: From Bluebook to OSCOLA",
-   "summary": "Reference citation and formatting is of course an essential, but not always enjoyable, part of authoring an academic article. Whilst different citation systems have their strengths and weaknesses, some systems... The post An important note to prospective I•CON authors: From Bluebook to OSCOLA appeared first on…",
-   "link": "https://www.iconnectblog.com/an-important-note-to-prospective-icon-authors-from-bluebook-to-oscola/",
-   "date": "2026-12-07",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "Privy Council ruling on decriminalisation of same-sex intimacy in Trinidad and Tobago: overdue first step",
@@ -855,17 +905,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Repairing Environmental Damage With State Climate Superfunds",
-   "summary": "Scholars discuss the costs and benefits of implementing state climate superfunds. The post Repairing Environmental Damage With State Climate Superfunds first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/05/seminar-repairing-environmental-damage-with-state-climate-superfunds/",
-   "date": "2026-12-05",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "Less than full stringency, but not for the burden of proof: Grassucci and Others v. Italy and administrative tax penalties between two hard cores",
@@ -903,19 +942,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "On a more qualified democratic constitutionalism",
-   "summary": "For the Balkinization symposium on Nikolas Bowie and Daphna Renan's new book, Supremacy: How Rule by the Court Replaced Government by the People (W. W. Norton & Company, 2026). Lawrence Lessig There’s a type of constitutional theory known to legal theorists as Dworkinian (Ronald Dworkin), but is really Davidsonian…",
-   "link": "https://balkin.blogspot.com/2026/12/on-more-qualified-democratic.html",
-   "date": "2026-12-04",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "Infrastructure Failure, Climate Risk and Constitutional Accountability in Bangladesh",
@@ -925,17 +951,6 @@
    "topics": [
     "constitutional"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "Exit Horizontal",
-   "summary": "For the Balkinization symposium on Nikolas Bowie and Daphna Renan's new book, Supremacy: How Rule by the Court Replaced Government by the People (W. W. Norton & Company, 2026). Jack Balkin The central argument of Niko Bowie and Daphna Renan's book Supremacy rests on a distinction between horizontal and vertical…",
-   "link": "https://balkin.blogspot.com/2026/12/going-horizontal.html",
-   "date": "2026-12-03",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -1068,17 +1083,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Oxford Human Rights Hub",
-   "region": "other",
-   "title": "The Kosovo Specialist Chambers 2026 Prosecution of Kosovo Liberation Army Leaders in Context",
-   "summary": "International humanitarian law trials both sides of a conflict equally if specific actors are found guilty of war crimes. This can lead to protests over prosecutions when supporters of different sides of the conflict argue for the righteousness of the actions taken to protect their cause, as happened this year in…",
-   "link": "https://ohrh.law.ox.ac.uk/the-kosovo-specialist-chambers-2026-prosecution-of-kosovo-liberation-army-leaders-in-context/",
-   "date": "2026-11-26",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "The unfulfilled promise of Atresmedia v. Spain: balancing media pluralism with editorial freedom in the European Court of Human Rights",
@@ -1187,6 +1191,231 @@
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
+   "title": "Church Appointments (Repeal of Discriminatory Provision) Act 2026",
+   "summary": "An Act to repeal provision which prohibits persons of the Roman Catholic or Jewish faiths from advising the Crown on appointments in the Church of England or Church of Scotland; and to repeal provision which precludes such persons from making ecclesiastical appointments.",
+   "link": "http://www.legislation.gov.uk/ukpga/2026/30/enacted/data.htm",
+   "date": "2026-12-16",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) (Amendment) Regulations 2026",
+   "summary": "Section 1(1) of, and Schedule 1 to, the Financial Services and Markets Act 2023 (c. 29) revokes Regulation (EU) No 575/2013 of the European Parliament and of the Council of 26 June 2013 on prudential requirements for credit institutions and investment firms and amending Regulation (EU) No 648/2012 (“the Capital…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1352/made/data.htm",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
+   "title": "The Heat Networks (Applications for Authorisation) Regulations 2026",
+   "summary": "These Regulations prescribe the form in which an application for authorisation in relation to a relevant heat network in England and Wales, and Scotland, including an application for the transfer of a heat network authorisation, is to be submitted to the Gas and Electricity Markets Authority, together with the…",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1337/made/data.htm",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Public Meetings of the Maryland Advisory Committee to the U.S. Commission on Civil Rights",
+   "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Airworthiness Directives; Airbus Helicopters",
+   "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for all Airbus Helicopters Model AS332C, AS332C1, AS332L, and AS332L1 helicopters. This proposed AD was prompted by an error in one of the maintenance tasks required by the airworthiness limitation section (ALS) of the maintenance documentation. This…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25640/airworthiness-directives-airbus-helicopters",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Airworthiness Directives; Airbus Helicopters",
+   "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for certain Airbus Helicopters Model AS350B2, AS350B3, EC130B4, and EC130T2 helicopters. This proposed AD was prompted by reports of damaged tail rotor drive shaft (TRDS) sleeves, which caused excessive wear on the TRDS due to the high temperature in the…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25639/airworthiness-directives-airbus-helicopters",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Lake America Technical Amendment",
+   "summary": "In keeping with the Executive Order titled \"Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America,\" the Coast Guard is amending its regulations to update the name of \"Lake Ontario\" to \"Lake America.\"",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25631/lake-america-technical-amendment",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activity Under OMB Review: 49 U.S.C. 5307 Urbanized Area Formula Program",
+   "summary": "In compliance with the Paperwork Reduction Act of 1995, this notice announces that the Information Collection Requirements (ICRs) abstracted below have been forwarded to the Office of Management and Budget (OMB) for review and comment. The ICR describe the nature of the information collection and their expected…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25616/agency-information-collection-activity-under-omb-review-49-usc-5307-urbanized-area-formula-program",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Public Meeting of the Wisconsin Advisory Committee to the U.S. Commission on Civil Rights",
+   "summary": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Wisconsin Advisory Committee to the U.S. Commission on Civil Rights will hold virtual briefing meetings via Zoom on Thursday January 28,…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25614/notice-of-public-meeting-of-the-wisconsin-advisory-committee-to-the-us-commission-on-civil-rights",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Reporting of Securities Loans",
+   "summary": "The Securities and Exchange Commission (the \"Commission\") is proposing amendments to a rule, under the Securities Exchange Act of 1934 (\"Exchange Act\"), that governs certain information reporting and dissemination requirements concerning loans of securities and that was adopted pursuant to a statutory mandate. Upon…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Science Advisory Committee on Chemicals (SACC); Request for Nominations of Experts for 2027 Membership and Ad Hoc Peer Review",
+   "summary": "The Environmental Protection Agency (EPA or the Agency) invites the public to nominate scientific and technical experts that EPA can consider for appointment as members of the Science Advisory Committee on Chemicals (SACC), established pursuant to the Toxic Substances Control Act (TSCA), and for service as ad hoc peer…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25604/science-advisory-committee-on-chemicals-sacc-request-for-nominations-of-experts-for-2027-membership",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Notice of Determination in the Section 301 Investigation of Acts, Policies, and Practices of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+   "summary": "The United States Trade Representative (Trade Representative) has determined that Mexico's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25558/notice-of-determination-in-the-section-301-investigation-of-acts-policies-and-practices-of-mexico",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Strontium Chromate From Austria: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that strontium chromate from Austria was sold by Habich GmbH (Habich) in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. Interested parties are invited to comment on these…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25624/strontium-chromate-from-austria-preliminary-results-of-antidumping-duty-administrative-review",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Aluminum Foil From the Sultanate of Oman: Preliminary Results of Countervailing Duty Administrative Review; 2024",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to Oman Aluminium Rolling Company SPC (OARC), a producer and exporter of certain aluminum foil (aluminum foil) from the Sultanate of Oman (Oman). The period of review (POR) is January 1, 2024, through…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25621/certain-aluminum-foil-from-the-sultanate-of-oman-preliminary-results-of-countervailing-duty",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Bicycle Trainers and Components Thereof; Notice of a Commission Determination Not To Review an Initial Determination Granting Complainant's Unopposed Motion To Terminate the Investigation Based on Withdrawal of the Complaint; Termination of the Investigation",
+   "summary": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has determined not to review an initial determination (\"ID\") (Order No. 8) of the presiding administrative law judge (\"ALJ\"), granting complainant Wahoo Fitness L.L.C.'s (\"Wahoo's\") motion to terminate the investigation based on…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25584/certain-bicycle-trainers-and-components-thereof-notice-of-a-commission-determination-not-to-review",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Proposed Establishment of the Pocket Peak Viticultural Area",
+   "summary": "The Alcohol and Tobacco Tax and Trade Bureau (TTB) proposes to establish the 30,755-acre \"Pocket Peak\" American viticultural area (AVA) in Sonoma County, California. The proposed AVA is located entirely within the existing Alexander Valley, Northern Sonoma, and North Coast AVAs. TTB designates viticultural areas to…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25563/proposed-establishment-of-the-pocket-peak-viticultural-area",
+   "date": "2026-12-16",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Amendment of Restricted Area R-5801 and Revocation of R-5803; Chambersburg, PA",
+   "summary": "This action amends restricted area R-5801 at United States (U.S.) Army, Letterkenny Army Depot (LEAD), Chambersburg, PA by expanding the time of designation for R-5801 to include Saturdays from 0800-1600 local time. This action also adds a controlling agency description to both R-5801 and R-5803. This action does not…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25561/amendment-of-restricted-area-r-5801-and-revocation-of-r-5803-chambersburg-pa",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Privacy Act of 1974; System of Records",
+   "summary": "In accordance with the Privacy Act of 1974, the DoD is modifying and reissuing a current system of records titled, \"Personnel Vetting Records System,\" DUSDI 02-DoD. This system of records was originally established by the Defense Counterintelligence and Security Agency to collect and maintain records on personnel…",
+   "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25557/privacy-act-of-1974-system-of-records",
+   "date": "2026-12-16",
+   "topics": [
+    "administrative",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "legislation.gov.uk (new)",
+   "region": "uk",
    "title": "The Immigration (Control of Entry through Republic of Ireland) (Amendment) Order 2026",
    "summary": "This Order amends the Immigration (Control of Entry through Republic of Ireland) Order 1972 (“the 1972 Order”).",
    "link": "http://www.legislation.gov.uk/uksi/2026/1344/made/data.htm",
@@ -1201,8 +1430,8 @@
    "source": "legislation.gov.uk (new)",
    "region": "uk",
    "title": "The Aviation Safety (Amendment) (No. 2) Regulations 2026",
-   "summary": "",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1331/made",
+   "summary": "These Regulations amend assimilated EU law in the field of aviation safety using powers conferred by Regulation (EC) No 550/2004 of 10 March 2004 on the provision of air navigation services in the single European sky and Regulation (EU) 2018/1139 of 4 July 2018 on common rules in the field of civil aviation.",
+   "link": "http://www.legislation.gov.uk/uksi/2026/1331/made/data.htm",
    "date": "2026-12-15",
    "topics": [
     "administrative"
@@ -1224,71 +1453,6 @@
    "summary_fa": ""
   },
   {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Financial Services and Markets Act 2000 (Criteria for Determining the Systemic Importance of Third Country Central Counterparties) Regulations 2026",
-   "summary": "These Regulations set out the criteria of general application in accordance with which the Bank of England is required to make any determination under section 300G(7) of the Financial Services and Markets Act 2000 (c. 8) that a third country central counterparty (as defined in section 285(1)(d) of that Act) is…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1333/made/data.htm",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Crime and Policing Act 2026 (Commencement No. 7) Regulations 2026",
-   "summary": "These Regulations bring into force specified provisions of the Crime and Policing Act 2026 (c. 20) (“the Act”). These are the seventh commencement regulations made under the Act.",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1347/made/data.htm",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Education (Student Finance) (Miscellaneous Amendments) (No. 3) (Wales) Regulations 2026 / Rheoliadau Addysg (Cyllid Myfyrwyr) (Diwygiadau Amrywiol) (Rhif 3) (Cymru) 2026",
-   "summary": "These Regulations amend various Regulations which make provision about, and in connection with, student finance. Mae’r Rheoliadau hyn yn diwygio amryw Reoliadau sy’n gwneud darpariaeth ynghylch cyllid myfyrwyr, ac mewn cysylltiad ag ef.",
-   "link": "http://www.legislation.gov.uk/wsi/2026/148/made/welsh/data.htm",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Corporation Tax (Treatment of Unrelieved Surplus Advance Corporation Tax) (Amendment) (No. 2) Regulations 2026",
-   "summary": "These Regulations amend the Corporation Tax (Treatment of Unrelieved Surplus Advance Corporation Tax) Regulations 1999 (the 1999 Regulations).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1343/made/data.htm",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Administrative Court (Recording and Broadcasting) and Court of Appeal (Recording and Broadcasting) (Amendment) Order 2026",
-   "summary": "This Order is made under section 32(1) of the Crime and Courts Act 2013 (c. 22). It makes provision for the recording and broadcasting of certain proceedings in the Administrative Court and amends the Court of Appeal (Recording and Broadcasting) Order 2013 (S.I. 2013/2786) (“the 2013 Order”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1335/made/data.htm",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "US Federal Register",
    "region": "us",
    "title": "Self-Regulatory Organizations; Investors Exchange LLC; Notice of Filing and Immediate Effectiveness of Proposed Rule Change To Amend Rule 11.190(g)",
@@ -1296,184 +1460,6 @@
    "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25418/self-regulatory-organizations-investors-exchange-llc-notice-of-filing-and-immediate-effectiveness-of",
    "date": "2026-12-15",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Hoist Operators' Physical Fitness",
-   "summary": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25520/agency-information-collection-activities-submission-for-omb-review-comment-request-hoist-operators",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "CCP Joint Venture; Application for Permanent Variance and Interim Order; Grant of Interim Order; Request for Comments",
-   "summary": "In this notice, OSHA announces the application of CPP Joint Venture (CCP) for a permanent variance and interim order from provisions of the OSHA standard that regulates work in compressed-air environments, presents the agency's preliminary finding on CCP's application, and announces the granting of an interim order.…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25519/ccp-joint-venture-application-for-permanent-variance-and-interim-order-grant-of-interim-order",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; National Childcare Costs Database",
-   "summary": "The Department of Labor (DOL) is submitting this Chief Evaluation Office (CEO)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25516/agency-information-collection-activities-submission-for-omb-review-comment-request-national",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; NEON Provider Organization",
-   "summary": "The Department of Labor (DOL) is submitting this Office of Disability Employment Policy (ODEP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25514/agency-information-collection-activities-neon-provider-organization",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Escape and Evacuation Plans",
-   "summary": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25513/agency-information-collection-activities-submission-for-omb-review-comment-request-escape-and",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Maritime Advisory Committee on Occupational Safety and Health (MACOSH); Charter Renewal",
-   "summary": "The Secretary of Labor has approved the renewal of the MACOSH charter. The renewed charter will expire two years from its filing date.",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25510/maritime-advisory-committee-on-occupational-safety-and-health-macosh-charter-renewal",
-   "date": "2026-12-15",
-   "topics": [
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Notice of Petition for Amendment of Waiver of Compliance",
-   "summary": "This document provides the public notice that Georgia Central Railway, L.P. (GC) and Heart of Georgia Railroad, Inc. (HOG) (collectively, Petitioners), subsidiaries of Genesee & Wyoming Inc., have petitioned FRA to modify their FRA-approved autonomous freight rail test program in Georgia and a condition of the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25484/notice-of-petition-for-amendment-of-waiver-of-compliance",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Amending the Premium Processing Timeframe",
-   "summary": "The Department of Homeland Security proposes to amend its premium processing regulations to increase the integrity of USCIS' premium processing program. This rule proposes to require certain conditions be met before starting the premium processing timeframe; expand the scenarios under which the timeframe will stop and…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Manifest for USPS Returns Service Labels",
-   "summary": "The Postal Service is proposing to amend Mailing Standards of the United States Postal Service, Domestic Mail Manual (DMM[supreg]) to require mailers to provide a manifest of active USPS Returns service labels upon generation.",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25538/manifest-for-usps-returns-service-labels",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Circular Welded Carbon-Quality Steel Pipe From the Sultanate of Oman: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Al Jazeera Steel Products Co. SAOG (Al Jazeera) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2024, through November 30, 2025. Interested parties are invited to comment on these…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25527/circular-welded-carbon-quality-steel-pipe-from-the-sultanate-of-oman-preliminary-results-of",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Authority To Require Supervision and Regulation of Certain Nonbank Financial Companies",
-   "summary": "This final interpretive guidance, which replaces the Financial Stability Oversight Council's existing interpretive guidance on nonbank financial company determinations and accompanies the rescission of the Council's analytic framework for financial stability risks, describes the approach the Council intends to take in…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25524/authority-to-require-supervision-and-regulation-of-certain-nonbank-financial-companies",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Establishment of Class D and Modification of Class E Airspace; Bend Municipal Airport, Bend, OR",
-   "summary": "This action establishes a Class D airspace area, modifies the Class E airspace area designated as a surface area, modifies the Class E airspace area designated as an extension to a Class D or Class E surface area, modifies the Class E airspace area extending upward from 700 feet above the surface, and revokes the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25509/establishment-of-class-d-and-modification-of-class-e-airspace-bend-municipal-airport-bend-or",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Differential Pay for Prescribed Wildland Fire Activities; Correction",
-   "summary": "The Office of Personnel Management (OPM) is correcting a final rule that appeared in the Federal Register on August 14, 2026, and became effective on September 14, 2026. That rule added prescribed (planned) wildland fire duties as covered activities triggering payment of Hazardous Duty Pay for General Schedule…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25487/differential-pay-for-prescribed-wildland-fire-activities-correction",
-   "date": "2026-12-15",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Rescinding the Requirement for Electronic Logging Device Operator's Manual Located in Commercial Motor Vehicles; Technical Amendment",
-   "summary": "In a final rule published in the Federal Register on June 22, 2026, FMCSA amended the Federal Motor Carrier Safety Regulations to rescind the requirement that a copy of the electronic logging device (ELD) operator's manual be kept in each commercial motor vehicle (CMV). FMCSA reinstates the prior paragraph numbering…",
-   "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25469/rescinding-the-requirement-for-electronic-logging-device-operators-manual-located-in-commercial",
-   "date": "2026-12-15",
-   "topics": [
-    "administrative"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -1543,19 +1529,6 @@
    "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24969/uniform-financial-institutions-rating-system",
    "date": "2026-12-09",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-   "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of…",
-   "link": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-   "date": "2026-12-09",
-   "topics": [
-    "administrative"
-   ],
    "title_fa": "",
    "summary_fa": ""
   }
