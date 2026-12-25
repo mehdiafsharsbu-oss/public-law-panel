@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T11:47:35Z",
+ "updated": "2026-12-25T11:41:35Z",
  "status": {
   "I·CONnect": {
    "ok": true,
-   "items": 10
+   "items": 0
   },
   "IACL-IADC Blog": {
    "ok": false,
@@ -18,8 +18,8 @@
    "items": 12
   },
   "Strasbourg Observers": {
-   "ok": true,
-   "items": 10
+   "ok": false,
+   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   "UK Constitutional Law Association": {
    "ok": true,
@@ -68,14 +68,14 @@
  },
  "articles": [
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Oil and Gas Federalism in Iraq: An Analysis of the Federal Supreme Court’s Interpretative Decision No. 268/Federal/2026",
-   "summary": "—Hassan M. Hussein, PhD in Constitutional law, British International University, Erbil; and Solin Botan Ahmed, School of Humanities and Social Sciences, Law Department, British International University, Erbil I. Introduction Petropolitics... The post Oil and Gas Federalism in Iraq: An Analysis of the Federal Supreme…",
-   "link": "https://www.iconnectblog.com/oil-and-gas-federalism-in-iraq-an-analysis-of-the-federal-supreme-courts-interpretative-decision-no-268-federal-2026/",
-   "date": "2026-12-24",
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Week in Review",
+   "summary": "President Trump signs new farm bill, Congress curbs AI chip exports and passes a college sports bill, and more… The post Week in Review first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/25/week-in-review-443/",
+   "date": "2026-12-25",
    "topics": [
-    "constitutional"
+    "ai"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -114,6 +114,19 @@
    "summary_fa": ""
   },
   {
+   "source": "Balkinization",
+   "region": "us",
+   "title": "The POLITICAL Supreme Court as a Political Supreme COURT",
+   "summary": "For the Balkinization symposium on Rachel Shelden, The Political Supreme Court: A Forgotten History (University of North Carolina Press, 2026). Rachel Shelden has written a fabulous political history of the Supreme Court in the nineteenth century. Her study of judicial politics combines painstaking research with…",
+   "link": "https://balkin.blogspot.com/2026/12/the-political-supreme-court-as.html",
+   "date": "2026-12-24",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "The Economic Case for Regulating Targeted Ads",
@@ -122,19 +135,6 @@
    "date": "2026-12-24",
    "topics": [
     "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "The Centre Question in Constitutional Democracy",
-   "summary": "—Ming-Sung Kuo, Reader in Law at the University of Warwick School of Law; Senior Emile Noël Fellow, The Jean Monnet Center for International and Regional Economic Law & Justice at... The post The Centre Question in Constitutional Democracy appeared first on www.iconnectblog.com .",
-   "link": "https://www.iconnectblog.com/the-centre-question-in-constitutional-democracy/",
-   "date": "2026-12-23",
-   "topics": [
-    "constitutional"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -263,20 +263,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding",
-   "summary": "—Elif Askin, Postdoctoral Researcher and Lecturer; and Yquem Zberg, PhD Student, Faculty of Law, University of Zurich[1] In the UK, the Reform UK party has pledged to repeal the Equality... The post Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding appeared first on…",
-   "link": "https://www.iconnectblog.com/constitutional-equality-under-attack-how-anti-egalitarianism-drives-democratic-backsliding/",
-   "date": "2026-12-22",
-   "topics": [
-    "constitutional",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Verfassungsblog",
    "region": "eu",
    "title": "The Age of Verification",
@@ -284,19 +270,6 @@
    "link": "https://verfassungsblog.de/the-age-of-verification/",
    "date": "2026-12-22",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Exhausting Domestic Remedies or Exhausting the Rule of Law? Kavala v. Türkiye (No. 2)",
-   "summary": "By Prof Dr Başak Çalı ‘Exhausting domestic remedies or exhausting the rule of law? Revisiting the normative basis of procedural subsidiarity in the European Human Rights System’ was the title of the Transnational Legal Theory journal article Alain Zysset and I published in 2023. In a nutshell, we argued that taking…",
-   "link": "https://strasbourgobservers.com/2026/12/22/exhausting-domestic-remedies-or-exhausting-the-rule-of-law-kavala-v-turkiye-no-2/",
-   "date": "2026-12-22",
-   "topics": [
-    "rights"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -424,32 +397,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "What’s New: Week of December 21",
-   "summary": "—Vrishti Shami, Affiliate Research Fellow, Dr. Ambedkar Chair on Constitutional Law and Social Inclusion, NALSAR University, Hyderabad, and — Osama Noor, Chevening Scholar, LL.M. Candidate at the London School of... The post What’s New: Week of December 21 appeared first on www.iconnectblog.com .",
-   "link": "https://www.iconnectblog.com/whats-new-week-of-december-21/",
-   "date": "2026-12-21",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "The Social Life of Human Rights across Central Eastern Europe and Russia with Agnieszka Kubal and Hanna Oliinyk",
-   "summary": "In this episode of the Strasbourg Observers Podcast, Cathérine Van de Graaf and Eva speak with Agnieszka Kubal, Associate Professor at the Centre for Socio-Legal Studies at the University of Oxford, and Hanna Oliinyk, DPhil student in Socio-Legal Studies at the University of Oxford, about the everyday experiences of…",
-   "link": "https://strasbourgobservers.com/2026/12/21/the-social-life-of-human-rights-across-central-eastern-europe-and-russia-with-agnieszka-kubal-and-hanna-oliinyk/",
-   "date": "2026-12-21",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "The Embodied Supreme Court",
@@ -471,35 +418,6 @@
    "date": "2026-12-21",
    "topics": [
     "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "The Federal Purpose of the Notwithstanding Clause: Quebec, Dialogue and Declarations of Inconsistency",
-   "summary": "—Josep M. Tirapu-Sanuy, Julia de Lacy Mann Fellow (Early Career Researcher in Law), Merton College, University of Oxford[1] On 27 November 2026, the Supreme Court of Canada rendered a landmark... The post The Federal Purpose of the Notwithstanding Clause: Quebec, Dialogue and Declarations of Inconsistency appeared…",
-   "link": "https://www.iconnectblog.com/the-federal-purpose-of-the-notwithstanding-clause-quebec-dialogue-and-declarations-of-inconsistency/",
-   "date": "2026-12-20",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Constitutional Erosion by Constitutional Means: Canada’s Notwithstanding Clause and the Fragility of Weak-Form Judicial Review",
-   "summary": "–Safia Southey, international lawyer and writer focusing on human rights law, constitutionalism, and transitional justice On November 27, the Supreme Court of Canada delivered a judgment with consequences for Canadian... The post Constitutional Erosion by Constitutional Means: Canada’s Notwithstanding Clause and the…",
-   "link": "https://www.iconnectblog.com/constitutional-erosion-by-constitutional-means-canadas-notwithstanding-clause-and-the-fragility-of-weak-form-judicial-review/",
-   "date": "2026-12-20",
-   "topics": [
-    "constitutional",
-    "administrative",
-    "rights",
-    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -532,17 +450,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Dispatch from Nuwakot: Taking the Climate-Health Nexus Seriously",
-   "summary": "—Alicia Ely Yamin, JD, MPH, PhD As the mayor leads us around the wasteland that was once his thriving town, people gather to say ‘hello’ and tell us about their... The post <em>Dispatch from Nuwakot</em>: Taking the Climate-Health Nexus Seriously appeared first on www.iconnectblog.com .",
-   "link": "https://www.iconnectblog.com/dispatch-from-nuwakot-taking-the-climate-health-nexus-seriously/",
-   "date": "2026-12-19",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "How Political is Too Political for Supreme Court Justices’ Behavior?”",
@@ -563,32 +470,6 @@
    "link": "https://www.theregreview.org/2026/12/19/seminar-proving-eligibility-for-rental-assistance/",
    "date": "2026-12-19",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Who Belongs? Refugee Protection Without a Treaty in South Asia",
-   "summary": "—Bashirul Islam Bihango, LL.B., North South University; Intern, Office of the Attorney General for Bangladesh; and Iftekharul Islam Bhuiyan, LL.B. and Teaching Assistant, North South University On 19 November 2026,... The post Who Belongs? Refugee Protection Without a Treaty in South Asia appeared first on…",
-   "link": "https://www.iconnectblog.com/who-belongs-refugee-protection-without-a-treaty-in-south-asia/",
-   "date": "2026-12-18",
-   "topics": [
-    "intl"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "L.Z. and D.Z. v. Italy – Children’s visibility and legal representation before the ECtHR",
-   "summary": "By Hege Stein Helland On October 8, the European Court of Human Rights (ECtHR) delivered its judgment in the case of L.Z. and D.Z. v. Italy, concluding that the Italian authorities violated their positive obligations under Article 8 on the right to family life by failing to take appropriate measures to maintain…",
-   "link": "https://strasbourgobservers.com/2026/12/18/l-z-and-d-z-v-italy-childrens-visibility-and-legal-representation-before-the-ecthr/",
-   "date": "2026-12-18",
-   "topics": [
-    "rights"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -670,19 +551,6 @@
    "summary_fa": ""
   },
   {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "Persuasion Is Not Interference: Korea’s Constitutional Court and Foreigners’ Political Speech",
-   "summary": "—Bhavya Johari, Lecturer and Assistant Dean, Jindal Global Law School, O.P. Jindal Global University, Sonipat, India Introduction On 26 November 2026, in a constitutional complaint (2021Hun-Ma785) against Article 17(2) of... The post Persuasion Is Not Interference: Korea’s Constitutional Court and Foreigners’…",
-   "link": "https://www.iconnectblog.com/persuasion-is-not-interference-koreas-constitutional-court-and-foreigners-political-speech/",
-   "date": "2026-12-17",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "ICCPR and ICESCR at 60: Reviewing the Implementation Gap",
@@ -716,33 +584,6 @@
    "link": "https://www.theregreview.org/2026/12/17/champagne-presidential-power-and-the-opinions-clause/",
    "date": "2026-12-17",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "I·CONnect",
-   "region": "intl",
-   "title": "My Patria is the Book: Ten Good Reads 2026",
-   "summary": "—J.H.H. Weiler, NYU Law; Co-editor-in-chief, International Journal of Constitutional Law (I•CON) Here, yet again, is my pick of “good reads” from the books I read in 2026. I want to... The post My Patria is the Book: Ten Good Reads 2026 appeared first on www.iconnectblog.com .",
-   "link": "https://www.iconnectblog.com/my-patria-is-the-book-ten-good-reads-2026/",
-   "date": "2026-12-16",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "‘Instrumentalisation’ of migration: international law, ECHR and EU law feedback loops",
-   "summary": "By Vladislava Stoyanova For a long time, the procedural right to apply for international protection has not been challenged as such. States have a procedural positive obligation to examine claims for protection. Obstacles have always existed, such as the possibility to have physical access to the authorities of the…",
-   "link": "https://strasbourgobservers.com/2026/12/16/instrumentalisation-of-migration-international-law-echr-and-eu-law-feedback-loops/",
-   "date": "2026-12-16",
-   "topics": [
-    "rights",
-    "intl"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -799,19 +640,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "‘Not necessary to examine’: The ECtHR’s (not so) surprising silence on collective expulsions to Belarus in C.O.C.G., A.R., and H.M.M.",
-   "summary": "by Jonathan Kießling On 24 November 2026, the Grand Chamber of the ECtHR delivered its long-awaited rulings on the instrumentalisation of migration at the EU-Belarus borders, concerning pushbacks carried out by Lithuania, Poland and Latvia in 2021 and 2022 (C.O.C.G. and Others v. Lithuania; A.R. and Others v. Poland;…",
-   "link": "https://strasbourgobservers.com/2026/12/15/not-necessary-to-examine-the-ecthrs-not-so-surprising-silence-on-collective-expulsions-to-belarus-in-c-o-c-g-a-r-and-h-m-m/",
-   "date": "2026-12-15",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "A Theory of Technology Policy “Between the Public and the State”",
@@ -834,17 +662,6 @@
    "topics": [
     "ai"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Looking Away: The Issue of Jurisdiction in A.R. and Others V. Poland",
-   "summary": "by Maciej Grześkowiak and Ruben Wissing This post focuses on the issue of jurisdiction in A.R. and Others v. Poland, one of three landmark Grand Chamber cases concerning the so-called ‘instrumentalisation of migrants’ by Belarus along its borders with Poland (A.R. and Others), Lithuania (C.O.C.G. and Others), and…",
-   "link": "https://strasbourgobservers.com/2026/12/14/looking-away-the-issue-of-jurisdiction-in-a-r-and-others-v-poland/",
-   "date": "2026-12-14",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -877,17 +694,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Accountability for Shared Fraud Alerts",
-   "summary": "European business guidelines should ensure that payment providers protect customers from errant fraud alerts. The post Accountability for Shared Fraud Alerts first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/14/pessoa-accountability-for-shared-fraud-alerts/",
-   "date": "2026-12-14",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "Response to Commentators",
@@ -895,19 +701,6 @@
    "link": "https://balkin.blogspot.com/2026/12/response-to-commentators.html",
    "date": "2026-12-13",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Prima facie or probatio diabolica? Proving presence and risk in the context of ‘instrumentalisation’",
-   "summary": "By Anne Heinisch and Isabel Kienzle In the context of ‘instrumentalisation’ of migration, proving pushbacks before the ECtHR has become all but impossible. In H.M.M. and Others v. Latvia, C.O.C.G. and Others v. Lithuania and A.R. and Others v. Poland, the Grand Chamber pays lip service to the absolute prohibition of…",
-   "link": "https://strasbourgobservers.com/2026/12/11/prima-facie-or-probatio-diabolica-proving-presence-and-risk-in-the-context-of-instrumentalisation/",
-   "date": "2026-12-11",
-   "topics": [
-    "rights"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -920,58 +713,6 @@
    "date": "2026-12-11",
    "topics": [
     "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Absoluteness and human dignity denied at Europe’s borders: The Grand Chamber’s Article 3 reasoning in the ‘instrumentalisation of migration’ cases",
-   "summary": "By Natasa Mavronicola ‘As is well established in the Court’s case-law, even in the most difficult circumstances the prohibition of torture and inhuman or degrading treatment or punishment under Article 3 of the Convention remains fundamental and absolute’. So begins the unravelling of Article 3 of the ECHR in the…",
-   "link": "https://strasbourgobservers.com/2026/12/10/absoluteness-and-human-dignity-denied-at-europes-borders-the-grand-chambers-article-3-reasoning-in-the-instrumentalisation-of-migration-cases/",
-   "date": "2026-12-10",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Balkinization",
-   "region": "us",
-   "title": "How Fake Traditions Shape Constitutional Law",
-   "summary": "The Supreme Court increasingly treats “history and tradition” as a source of law. Marc DeGirolami has been a prominent advocate of this approach and provides a sustained defense of it in his latest book, The Constitution of Practice: On Law and Tradition . His central claim is that the law should respect “the enduring…",
-   "link": "https://balkin.blogspot.com/2026/12/how-fake-traditions-shape.html",
-   "date": "2026-12-10",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "Recalibrating the ECHR: The Novel Concept of Instrumentalisation of Migration",
-   "summary": "By Grażyna Baranowska and Eva Sevrin With its three Grand Chamber judgments concerning human rights violations at the Belarusian border, the European Court of Human Rights has introduced the concept of instrumentalisation of migration into its jurisprudence. In seeking to respond to the exploitation of migration…",
-   "link": "https://strasbourgobservers.com/2026/12/09/recalibrating-the-echr-the-novel-concept-of-instrumentalisation-of-migration/",
-   "date": "2026-12-09",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Strasbourg Observers",
-   "region": "eu",
-   "title": "The 2026 US-Denmark-Greenland Agreement from a Strasbourg point of view",
-   "summary": "By Yussef Al Tamimi and Andreas Piperides Introduction On 22 September 2026, the Greenlandic Prime Minister Jens-Frederik Nielsen, Danish Prime Minister Mette Frederiksen and United States President Donald Trump signed a trilateral defence agreement (hereafter: the Agreement) at the United Nations Headquarters in New…",
-   "link": "https://strasbourgobservers.com/2026/12/08/the-2026-us-denmark-greenland-agreement-from-a-strasbourg-point-of-view/",
-   "date": "2026-12-08",
-   "topics": [
-    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -1190,9 +931,297 @@
    ],
    "title_fa": "",
    "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Weekly Round-up: Labour Party conference, ‘one in, one out’ and competing extradition requests",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
+   "link": "https://ukhumanrightsblog.com/2026/10/03/weekly-round-up-labour-party-conference-one-in-one-out-and-competing-extradition-requests/",
+   "date": "2026-10-03",
+   "topics": [
+    "labor",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Guest Post – Supreme Court: child sentencing legislation compatible with ECHR",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog The UK Human…",
+   "link": "https://ukhumanrightsblog.com/2026/09/23/guest-post-supreme-court-child-sentencing-legislation-compatible-with-echr/",
+   "date": "2026-09-23",
+   "topics": [
+    "constitutional",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Redacted Rights: When does Article 10 ECHR confer a right to information?",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog A…",
+   "link": "https://ukhumanrightsblog.com/2026/09/21/redacted-rights-when-does-article-10-echr-confer-a-right-to-information/",
+   "date": "2026-09-21",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Law Pod UK latest episode: AI in healthcare",
+   "summary": "On the 10th of September, the National Commission into the Regulation of AI in Healthcare published its blueprint for regulating AI in the health service. It runs to 119 pages and 44 recommendations. This follows the equally hefty Jurisdiction Task Force legal statement on liability for AI harms, which I discussed…",
+   "link": "https://ukhumanrightsblog.com/2026/09/21/law-pod-uk-latest-episode-ai-in-healthcare/",
+   "date": "2026-09-21",
+   "topics": [
+    "administrative",
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "The Weekly Round Up: 80th Anniversary of David Maxwell Fyfe’s Nuremberg Speech, EU Return Hubs, Terrorist Connections, and Retrospective Denial of Parole",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
+   "link": "https://ukhumanrightsblog.com/2026/09/09/the-weekly-round-up-80th-anniversary-of-david-maxwell-fyfes-nuremberg-speech-eu-return-hubs-terrorist-connections-and-retrospective-denial-of-parole/",
+   "date": "2026-09-09",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Falcons: turning and turning in the widening gyre – nuisance and sensitivity",
+   "summary": "Thomas v. Nicholas [2026] EWCA Civ 947 This unusual neighbour dispute may clarify in time the law of nuisance upon which the Court of Appeal was divided. The CA took the unusual step of granting permission to appeal to the Supreme Court on a 2-1 decision. The Nicholas brothers, who breed falcons for the Middle […] The…",
+   "link": "https://ukhumanrightsblog.com/2026/09/01/falcons-turning-and-turning-in-the-widening-gyre-nuisance-and-sensitivity/",
+   "date": "2026-09-01",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "Leaky sandboxes and bursting reservoirs",
+   "summary": "Strange are the ways in which AI can escape and do harm; equally strange are the curious mechanisms whereby water can escape and do harm. Water Let’s start in the 19th century with water, and one of the most famous cases of all time, Rylands v. Fletcher. Fletcher owned a mine, Rylands (of The John […] The post Leaky…",
+   "link": "https://ukhumanrightsblog.com/2026/08/28/leaky-sandboxes-and-bursting-reservoirs/",
+   "date": "2026-08-28",
+   "topics": [
+    "ai"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "UK Human Rights Blog",
+   "region": "uk",
+   "title": "When can the Home Secretary revive an argument she withdrew below?",
+   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog Secretary of…",
+   "link": "https://ukhumanrightsblog.com/2026/08/21/when-can-the-home-secretary-revive-an-argument-she-withdrew-below/",
+   "date": "2026-08-21",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Notice & Comment",
+   "region": "us",
+   "title": "Untethered: How the Roberts Court is Rethinking the Law-Policy Relationship by Bennett Johnson and Daniel G. Aaron",
+   "summary": "The traditional conception of the judicial role in the U.S. government is to decide “cases” and “controversies” by “say[ing] what the law is.” Yet, an enduring question is to what extent consideration of policy may inform that task. Some might quickly dispose of this issue, as legal scholars have framed policy as a…",
+   "link": "https://www.yalejreg.com/untethered-how-the-roberts-court-is-rethinking-the-law-policy-relationship-by-bennett-johnson-and-daniel-g-aaron/",
+   "date": "2026-04-23",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
   }
  ],
  "laws": [
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+   "summary": "We propose two changes to help standardize and streamline the process for requesting and scheduling a hearing before an administrative law judge (ALJ): requiring claimants to use our prescribed form or our designated online service portal to request a hearing, and requiring claimants to indicate any objection(s) or…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certification of Mississippi Capital Counsel Mechanism",
+   "summary": "Federal law makes certain procedural benefits available to States in federal habeas corpus review of capital cases, where the Attorney General certifies that the State has established a postconviction capital counsel mechanism satisfying chapter 154's requirements. The Attorney General certifies in this notice that…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26349/certification-of-mississippi-capital-counsel-mechanism",
+   "date": "2026-12-28",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Improvements to Rules on Recoupment of Benefit Overpayments",
+   "summary": "The Pension Benefit Guaranty Corporation (PBGC) is updating its rules on recoupment of benefit overpayments under PBGC's insurance program for terminated single-employer plans trusteed by PBGC. This final rule changes the recoupment methodology to a flat rate of 4 percent of a participant's monthly benefit and…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26344/improvements-to-rules-on-recoupment-of-benefit-overpayments",
+   "date": "2026-12-28",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+   "summary": "OSHA is proposing to add an additional controlled negative pressure (CNP) REDON quantitative fit testing protocol to its Respiratory Protection standard (29 CFR 1910.134). Employers in the general industry, maritime industry, and construction industry would be able to use this new protocol. The proposed protocol is a…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
+   "date": "2026-12-28",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Fisheries of the Exclusive Economic Zone Off Alaska; North Pacific Halibut and Sablefish Individual Fishing Quota Cost Recovery Program",
+   "summary": "NMFS publishes the individual fishing quota (IFQ) standard prices and fee percentage for cost recovery for the IFQ Program for the halibut and sablefish fisheries of the North Pacific (IFQ Program). The fee percentage for 2026 is 1.6 percent. This action is intended to provide holders of halibut and sablefish IFQ…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26290/fisheries-of-the-exclusive-economic-zone-off-alaska-north-pacific-halibut-and-sablefish-individual",
+   "date": "2026-12-28",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Airworthiness Directives; The Boeing Company Airplanes",
+   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain The Boeing Company Model 757-200 series airplanes. This AD was prompted by reported crack findings on airplanes with scimitar blended winglets. This AD requires a maintenance records check for existing repairs, inspections of the outboard lower wing…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+   "date": "2026-12-28",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Proposed Information Collection Request; Comment Request; Prevention of Significant Deterioration and Nonattainment New Source Review (Renewal)",
+   "summary": "The Environmental Protection Agency (EPA) is planning to submit an information collection request (ICR), \"Prevention of Significant Deterioration and Nonattainment New Source Review\" (EPA ICR No. 1230.35, OMB Control No. 2060-0003) to the Office of Management and Budget (OMB) for review and approval in accordance with…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26284/agency-information-collection-activities-proposed-information-collection-request-comment-request",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Self-Regulatory Organizations; MIAX Sapphire, LLC; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the MIAX Sapphire Options Exchange Fee Schedule for Various Non-Transaction Related Services",
+   "summary": "",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26255/self-regulatory-organizations-miax-sapphire-llc-notice-of-filing-and-immediate-effectiveness-of-a",
+   "date": "2026-12-28",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Promoting Technological Solutions To Combat Contraband Wireless Device Use in Correctional Facilities",
+   "summary": "In this document, the Federal Communications Commission (FCC or Commission) adopted a Fourth Notice of Proposed Rulemaking that seeks comment on a proposed framework to deauthorize unlicensed part 15 operations in the correctional facility context and on mechanisms to authorize the deployment of jamming solutions on…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26380/promoting-technological-solutions-to-combat-contraband-wireless-device-use-in-correctional",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities: Proposed Collection Renewal; Comment Request",
+   "summary": "The FDIC, as part of its obligations under the Paperwork Reduction Act of 1995, invites the general public and other Federal agencies to take this opportunity to comment on the request to renew the existing information collections described below (OMB Control No. 3064-0143;-0182;-0204). The notices of proposed renewal…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26379/agency-information-collection-activities-proposed-collection-renewal-comment-request",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Procurement, Management, and Administration of Engineering and Design Related Services; Withdrawal",
+   "summary": "FHWA withdraws its January 30, 2024 notice of proposed rulemaking (NPRM), which proposed to revise FHWA's regulations governing the procurement, management, and administration of engineering- and design-related services on FHWA-funded projects. FHWA will reflect this withdrawal in the next Unified Agenda of Regulatory…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26356/procurement-management-and-administration-of-engineering-and-design-related-services-withdrawal",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an Initial Determination Terminating the Investigation in Its Entirety Based on Withdrawal of the Complaint; Termination of the Investigation",
+   "summary": "Notice is hereby given that the U.S. International Trade Commission has determined not to review an initial determination (\"ID\") (Order No. 9) of the presiding administrative law judge (\"ALJ\") granting complainant's unopposed motion to terminate the investigation in its entirety based on withdrawal of the complaint in…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26354/certain-beverage-brewing-products-and-components-thereof-notice-of-commission-determination-not-to",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Fujifilm Printing Plate (China) Co., Ltd. (Fujifilm) made sales of subject merchandise at less than normal value during the period of review (POR), May 1, 2024, through October 31, 2025. Interested parties are invited to comment on these…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26352/aluminum-lithographic-printing-plates-from-the-peoples-republic-of-china-preliminary-results-of",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Aluminum Foil From the Republic of Türkiye: Preliminary Results of Countervailing Duty Administrative Review; 2024",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to producers and exporters of certain aluminum foil (aluminum foil) from the Republic of T[uuml]rkiye (T[uuml]rkiye). The period of review (POR) is January 1, 2024, through December 31, 2024. Interested…",
+   "link": "https://www.federalregister.gov/documents/2026/12/28/2026-26351/certain-aluminum-foil-from-the-republic-of-trkiye-preliminary-results-of-countervailing-duty",
+   "date": "2026-12-28",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
@@ -1215,141 +1244,6 @@
    "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
    "date": "2026-12-23",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Airworthiness Directives; ATR-GIE Avions de Transport Régional Airplanes",
-   "summary": "The FAA is adopting a new airworthiness directive (AD) for all ATR--GIE Avions de Transport R[eacute]gional Model ATR42 and ATR72 airplanes. This AD was prompted by reports of uncommanded nose landing gear (NLG) retraction. This AD requires a leakage test of certain landing gear selector valves (LGSVs) and…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26231/airworthiness-directives-atr-gie-avions-de-transport-rgional-airplanes",
-   "date": "2026-12-23",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Airworthiness Directives; Bombardier, Inc. Airplanes",
-   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Bombardier, Inc., Model BD-700-2A12 airplanes. This AD was prompted by reports of fuel leakage near rib 6 during production pressure testing. An investigation found oversized holes in a certain outboard shear-tie. This AD requires an inspection of the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26230/airworthiness-directives-bombardier-inc-airplanes",
-   "date": "2026-12-23",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "60-Day Notice of Proposed Information Collection: Community Compass Technical Assistance Needs Assessment Tool",
-   "summary": "HUD is seeking approval from the Office of Management and Budget (OMB) for the information collection described below. In accordance with the Paperwork Reduction Act, HUD is requesting comments from all interested parties on the proposed collection of information. The purpose of this notice is to allow for 60 days of…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26225/60-day-notice-of-proposed-information-collection-community-compass-technical-assistance-needs",
-   "date": "2026-12-23",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
-   "summary": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). As a result, aliens who are not \"qualified…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS",
-   "summary": "The Securities and Exchange Commission (\"Commission\" or \"SEC\") is adopting amendments to Regulation NMS (\"Regulation NMS\") under the Securities Exchange Act of 1934 (\"Exchange Act\") to rescind the trade-through rule for NMS stocks, the provision regarding locking and crossing quotations for NMS stocks, and certain…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
-   "summary": "The U.S. Environmental Protection Agency (EPA) is proposing to rescind the May 2, 2024, regulation entitled Water Quality Standards Regulatory Revisions to Protect Tribal Reserved Rights (2024 Final Rule). The 2024 Final Rule revised the EPA's Clean Water Act (CWA) water quality standards (WQS) regulations to add…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
-   "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing amendments to the procedural framework rule for conducting risk evaluations under the Toxic Substances Control Act (TSCA). Specifically, EPA is amending rule provisions related to certain regulatory definitions, the scoping of risk evaluations, the scope of…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to the Venture Global CP2 LNG Expansion Project on Monkey Island in Cameron Parish, Louisiana",
-   "summary": "Pursuant to the Marine Mammal Protection Act (MMPA), NMFS has received a request from Venture Global CP2 LNG, LLC (CP2 LNG) for authorization to take marine mammals incidental to in-water pile driving associated with the CP2 liquefied natural gas (LNG) Expansion Project on Monkey Island in Cameron Parish, Louisiana…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26222/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-the",
-   "date": "2026-12-23",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Reef Fish Fishery of the Gulf of America; Amendment 58B",
-   "summary": "NMFS issues regulations to implement management measures described in Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). For the deep-water grouper (DWG) complex, this final rule revises the catch limits, sets a recreational annual catch limit (ACL), and revises the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26220/reef-fish-fishery-of-the-gulf-of-america-amendment-58b",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
-   "summary": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is notifying the public that we have received a CAA section 111(d)/129 negative declaration from Albuquerque-Bernalillo County in New Mexico for existing incinerators subject to the Other Solid Waste Incineration units…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26215/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Circular Welded Non-Alloy Steel Pipe From the Republic of Korea: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Hyundai Steel Pipe Co., Ltd. (HSP) and Husteel Co., Ltd. (Husteel) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26207/circular-welded-non-alloy-steel-pipe-from-the-republic-of-korea-preliminary-results-and-rescission",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
