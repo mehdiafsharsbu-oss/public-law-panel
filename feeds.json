@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T11:41:35Z",
+ "updated": "2026-12-26T11:10:16Z",
  "status": {
   "I·CONnect": {
    "ok": true,
-   "items": 0
+   "items": 10
   },
   "IACL-IADC Blog": {
    "ok": false,
@@ -18,8 +18,8 @@
    "items": 12
   },
   "Strasbourg Observers": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "items": 10
   },
   "UK Constitutional Law Association": {
    "ok": true,
@@ -68,6 +68,17 @@
  },
  "articles": [
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "ICONnect: End of Year Break",
+   "summary": "ICONnect will be taking a brief break from most of our posting for the end of the year. We will be back in full operation after the New Year, on... The post ICONnect: End of Year Break appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/iconnect-end-of-year-break/",
+   "date": "2026-12-26",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "The Regulatory Review",
    "region": "us",
    "title": "Week in Review",
@@ -81,11 +92,24 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Oil and Gas Federalism in Iraq: An Analysis of the Federal Supreme Court’s Interpretative Decision No. 268/Federal/2026",
+   "summary": "—Hassan M. Hussein, PhD in Constitutional law, British International University, Erbil; and Solin Botan Ahmed, School of Humanities and Social Sciences, Law Department, British International University, Erbil I. Introduction Petropolitics... The post Oil and Gas Federalism in Iraq: An Analysis of the Federal Supreme…",
+   "link": "https://www.iconnectblog.com/oil-and-gas-federalism-in-iraq-an-analysis-of-the-federal-supreme-courts-interpretative-decision-no-268-federal-2026/",
+   "date": "2026-12-24",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Verfassungsblog",
    "region": "eu",
    "title": "Der Geist eines früheren Parlaments",
    "summary": "Auch Bremen wollte die Resilienz seiner Landesverfassungsgerichtsbarkeit gegenüber autoritär-populistischen Bedrohungen sichern. Dazu hat die Bürgerschaft kürzlich die Landesverfassung und das Gesetz über den Staatsgerichtshof geändert. Gerade das in seiner Konstruktion schon immer problematische Verfahren zur…",
-   "link": "https://verfassungsblog.de/bremer-staatsgerichtshof/",
+   "link": "/bremer-staatsgerichtshof/",
    "date": "2026-12-24",
    "topics": [],
    "title_fa": "",
@@ -96,7 +120,7 @@
    "region": "eu",
    "title": "Die orbitale Eskalationsfalle",
    "summary": "Ende November wurde nach Medienberichten bekannt, dass Russland plane, noch vor Ende des Jahres einen Satelliten mit einer Nuklearwaffe im Weltraum zu platzieren. Zwar mag eine nukleare Explosion im Weltraum nicht unmittelbar Menschen töten, aber die mittelbaren Konsequenzen können erhebliche humanitäre Folgen…",
-   "link": "https://verfassungsblog.de/weltraum-atomwaffen-eskalation/",
+   "link": "/weltraum-atomwaffen-eskalation/",
    "date": "2026-12-24",
    "topics": [],
    "title_fa": "",
@@ -107,7 +131,7 @@
    "region": "eu",
    "title": "With Great Responsibility Comes Great Power",
    "summary": "Online platforms have come a long way since the relatively simple online forums and social network sites of the early 2000s. What began as spaces for connecting users and exchanging content has evolved into a complex ecosystem that structures public discourse, commerce, and the exercise of political power. The EU’s…",
-   "link": "https://verfassungsblog.de/with-great-responsibility-comes-great-power/",
+   "link": "/with-great-responsibility-comes-great-power/",
    "date": "2026-12-24",
    "topics": [],
    "title_fa": "",
@@ -140,11 +164,24 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "The Centre Question in Constitutional Democracy",
+   "summary": "—Ming-Sung Kuo, Reader in Law at the University of Warwick School of Law; Senior Emile Noël Fellow, The Jean Monnet Center for International and Regional Economic Law & Justice at... The post The Centre Question in Constitutional Democracy appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/the-centre-question-in-constitutional-democracy/",
+   "date": "2026-12-23",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Verfassungsblog",
    "region": "eu",
    "title": "Global Poverty and a Hotter Planet",
    "summary": "Winter in the Northern Hemisphere, summer in the Southern – on a planet that keeps getting hotter. Yet there is an old story about heat and poverty. Once invoked to justify inequalities between societies, this relationship is acquiring a disturbing new significance. For the hundreds of millions still living in extreme…",
-   "link": "https://verfassungsblog.de/global-poverty-and-a-hotter-planet/",
+   "link": "/global-poverty-and-a-hotter-planet/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -155,7 +192,7 @@
    "region": "eu",
    "title": "Consultation and Custom",
    "summary": "On 9 December 2026, the High Court of New Zealand handed down its judgment in Lawyers for Climate Action New Zealand Incorporated v The Minister of Climate Change. The judgment clarifies key aspects of the operation of Aotearoa New Zealand’s climate legislation. It reinforces procedural constraints on climate…",
-   "link": "https://verfassungsblog.de/consultation-and-custom/",
+   "link": "/consultation-and-custom/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -166,7 +203,7 @@
    "region": "eu",
    "title": "Krise ohne Alternative im Verwaltungsrecht",
    "summary": "Die meisten Deutschen halten nach der jährlichen Umfrage des Beamtenbundes den Staat für nicht in der Lage, seine Aufgaben zu erfüllen. Kein Wunder: Es fehlt an sicheren und sauberen Straßen, guten Schulen, pünktlichen Zügen, bezahlbaren Wohnungen. Wenn die Verwaltung schlecht funktioniert, kann dann unser…",
-   "link": "https://verfassungsblog.de/krise-ohne-alternative-im-verwaltungsrecht/",
+   "link": "/krise-ohne-alternative-im-verwaltungsrecht/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -177,7 +214,7 @@
    "region": "eu",
    "title": "The Devil’s Mountain",
    "summary": "Teufelsberg is Berlin’s second tallest point with an elevation of 120.1 metres above see-level. In its belly, it contains the remnants of Hitler’s never-opened war academy that the Allied forces tried to blow up and sweep away but it turned out to be too solidly cast in concrete to be removed. Time and again, we climb…",
-   "link": "https://verfassungsblog.de/the-devils-mountain/",
+   "link": "/the-devils-mountain/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -188,7 +225,7 @@
    "region": "eu",
    "title": "EU Values and the Future of Fundamental Rights",
    "summary": "This has been a big year for EU values. In Commission v Hungary, the Court established that Article 2 TEU can serve as an independent ground for finding a Member State in breach of EU law. That ruling could shape how the EU responds to a wide range of issues – from proposals to halt “non-Western” immigration to…",
-   "link": "https://verfassungsblog.de/eu-values-and-the-future-of-fundamental-rights/",
+   "link": "/eu-values-and-the-future-of-fundamental-rights/",
    "date": "2026-12-23",
    "topics": [
     "rights"
@@ -201,7 +238,7 @@
    "region": "eu",
    "title": "Die offenen Parlamente und ihre Torwächter",
    "summary": "„Der Deutsche Bundestag ist ein offenes Parlament – gleichzeitig ist er der Raum unserer Demokratie, den wir besonders schützen müssen“, führte die Bundestagspräsidentin 2025 anlässlich der Versagung von Hausausweisen für Mitarbeiter:innen von Abgeordneten der AfD-Fraktion aus. Dem war eine Änderung der Hausordnung…",
-   "link": "https://verfassungsblog.de/zugang-parlament/",
+   "link": "/zugang-parlament/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -212,7 +249,7 @@
    "region": "eu",
    "title": "Die Verschleierung der Verhinderung",
    "summary": "Die Linke hat die Vergesellschaftung von Wohnungsunternehmen in Berlin zum zentralen Wahlkampfthema erhoben und damit die meisten Stimmen gewinnen können. Angesichts der Gefahr einer tatsächlichen Umsetzung hat die Bundesregierung mit den Plänen eines „Investitionsschutzgesetzes“ reagiert. Eine bloße…",
-   "link": "https://verfassungsblog.de/vergesellschaftung-verhinderungsgesetz-verschleierung/",
+   "link": "/vergesellschaftung-verhinderungsgesetz-verschleierung/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -223,7 +260,7 @@
    "region": "eu",
    "title": "Transitioning Away from Climate Justice",
    "summary": "After two weeks and a two-day extension, the President of this year’s Conference of the Parties (COP) finally admitted that “there is no agreement on this text”. Since then, the headlines have been dominated by statements that COP31 “was a failure”, “collapsed” and was “the worst COP ever”. Many see the reason for…",
-   "link": "https://verfassungsblog.de/transitioning-away-from-climate-justice/",
+   "link": "/transitioning-away-from-climate-justice/",
    "date": "2026-12-23",
    "topics": [],
    "title_fa": "",
@@ -263,13 +300,40 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding",
+   "summary": "—Elif Askin, Postdoctoral Researcher and Lecturer; and Yquem Zberg, PhD Student, Faculty of Law, University of Zurich[1] In the UK, the Reform UK party has pledged to repeal the Equality... The post Constitutional Equality under Attack: How Anti-Egalitarianism Drives Democratic Backsliding appeared first on…",
+   "link": "https://www.iconnectblog.com/constitutional-equality-under-attack-how-anti-egalitarianism-drives-democratic-backsliding/",
+   "date": "2026-12-22",
+   "topics": [
+    "constitutional",
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Verfassungsblog",
    "region": "eu",
    "title": "The Age of Verification",
    "summary": "All around the world, governments are turning to age verification measures to protect children online. With state-mandated age verification mechanisms, often platforms assume legal liability for minors accessing content on their sites, making age verification a form of “responsibilization.” But children are not the…",
-   "link": "https://verfassungsblog.de/the-age-of-verification/",
+   "link": "/the-age-of-verification/",
    "date": "2026-12-22",
    "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "Exhausting Domestic Remedies or Exhausting the Rule of Law? Kavala v. Türkiye (No. 2)",
+   "summary": "By Prof Dr Başak Çalı ‘Exhausting domestic remedies or exhausting the rule of law? Revisiting the normative basis of procedural subsidiarity in the European Human Rights System’ was the title of the Transnational Legal Theory journal article Alain Zysset and I published in 2023. In a nutshell, we argued that taking…",
+   "link": "https://strasbourgobservers.com/2026/12/22/exhausting-domestic-remedies-or-exhausting-the-rule-of-law-kavala-v-turkiye-no-2/",
+   "date": "2026-12-22",
+   "topics": [
+    "rights"
+   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -397,6 +461,32 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "What’s New: Week of December 21",
+   "summary": "—Vrishti Shami, Affiliate Research Fellow, Dr. Ambedkar Chair on Constitutional Law and Social Inclusion, NALSAR University, Hyderabad, and — Osama Noor, Chevening Scholar, LL.M. Candidate at the London School of... The post What’s New: Week of December 21 appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/whats-new-week-of-december-21/",
+   "date": "2026-12-21",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "The Social Life of Human Rights across Central Eastern Europe and Russia with Agnieszka Kubal and Hanna Oliinyk",
+   "summary": "In this episode of the Strasbourg Observers Podcast, Cathérine Van de Graaf and Eva speak with Agnieszka Kubal, Associate Professor at the Centre for Socio-Legal Studies at the University of Oxford, and Hanna Oliinyk, DPhil student in Socio-Legal Studies at the University of Oxford, about the everyday experiences of…",
+   "link": "https://strasbourgobservers.com/2026/12/21/the-social-life-of-human-rights-across-central-eastern-europe-and-russia-with-agnieszka-kubal-and-hanna-oliinyk/",
+   "date": "2026-12-21",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Balkinization",
    "region": "us",
    "title": "The Embodied Supreme Court",
@@ -418,6 +508,35 @@
    "date": "2026-12-21",
    "topics": [
     "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "The Federal Purpose of the Notwithstanding Clause: Quebec, Dialogue and Declarations of Inconsistency",
+   "summary": "—Josep M. Tirapu-Sanuy, Julia de Lacy Mann Fellow (Early Career Researcher in Law), Merton College, University of Oxford[1] On 27 November 2026, the Supreme Court of Canada rendered a landmark... The post The Federal Purpose of the Notwithstanding Clause: Quebec, Dialogue and Declarations of Inconsistency appeared…",
+   "link": "https://www.iconnectblog.com/the-federal-purpose-of-the-notwithstanding-clause-quebec-dialogue-and-declarations-of-inconsistency/",
+   "date": "2026-12-20",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Constitutional Erosion by Constitutional Means: Canada’s Notwithstanding Clause and the Fragility of Weak-Form Judicial Review",
+   "summary": "–Safia Southey, international lawyer and writer focusing on human rights law, constitutionalism, and transitional justice On November 27, the Supreme Court of Canada delivered a judgment with consequences for Canadian... The post Constitutional Erosion by Constitutional Means: Canada’s Notwithstanding Clause and the…",
+   "link": "https://www.iconnectblog.com/constitutional-erosion-by-constitutional-means-canadas-notwithstanding-clause-and-the-fragility-of-weak-form-judicial-review/",
+   "date": "2026-12-20",
+   "topics": [
+    "constitutional",
+    "administrative",
+    "rights",
+    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -450,6 +569,17 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Dispatch from Nuwakot: Taking the Climate-Health Nexus Seriously",
+   "summary": "—Alicia Ely Yamin, JD, MPH, PhD As the mayor leads us around the wasteland that was once his thriving town, people gather to say ‘hello’ and tell us about their... The post <em>Dispatch from Nuwakot</em>: Taking the Climate-Health Nexus Seriously appeared first on www.iconnectblog.com .",
+   "link": "https://www.iconnectblog.com/dispatch-from-nuwakot-taking-the-climate-health-nexus-seriously/",
+   "date": "2026-12-19",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Balkinization",
    "region": "us",
    "title": "How Political is Too Political for Supreme Court Justices’ Behavior?”",
@@ -470,6 +600,32 @@
    "link": "https://www.theregreview.org/2026/12/19/seminar-proving-eligibility-for-rental-assistance/",
    "date": "2026-12-19",
    "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Who Belongs? Refugee Protection Without a Treaty in South Asia",
+   "summary": "—Bashirul Islam Bihango, LL.B., North South University; Intern, Office of the Attorney General for Bangladesh; and Iftekharul Islam Bhuiyan, LL.B. and Teaching Assistant, North South University On 19 November 2026,... The post Who Belongs? Refugee Protection Without a Treaty in South Asia appeared first on…",
+   "link": "https://www.iconnectblog.com/who-belongs-refugee-protection-without-a-treaty-in-south-asia/",
+   "date": "2026-12-18",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "L.Z. and D.Z. v. Italy – Children’s visibility and legal representation before the ECtHR",
+   "summary": "By Hege Stein Helland On October 8, the European Court of Human Rights (ECtHR) delivered its judgment in the case of L.Z. and D.Z. v. Italy, concluding that the Italian authorities violated their positive obligations under Article 8 on the right to family life by failing to take appropriate measures to maintain…",
+   "link": "https://strasbourgobservers.com/2026/12/18/l-z-and-d-z-v-italy-childrens-visibility-and-legal-representation-before-the-ecthr/",
+   "date": "2026-12-18",
+   "topics": [
+    "rights"
+   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -551,6 +707,19 @@
    "summary_fa": ""
   },
   {
+   "source": "I·CONnect",
+   "region": "intl",
+   "title": "Persuasion Is Not Interference: Korea’s Constitutional Court and Foreigners’ Political Speech",
+   "summary": "—Bhavya Johari, Lecturer and Assistant Dean, Jindal Global Law School, O.P. Jindal Global University, Sonipat, India Introduction On 26 November 2026, in a constitutional complaint (2021Hun-Ma785) against Article 17(2) of... The post Persuasion Is Not Interference: Korea’s Constitutional Court and Foreigners’…",
+   "link": "https://www.iconnectblog.com/persuasion-is-not-interference-koreas-constitutional-court-and-foreigners-political-speech/",
+   "date": "2026-12-17",
+   "topics": [
+    "constitutional"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Oxford Human Rights Hub",
    "region": "other",
    "title": "ICCPR and ICESCR at 60: Reviewing the Implementation Gap",
@@ -584,6 +753,20 @@
    "link": "https://www.theregreview.org/2026/12/17/champagne-presidential-power-and-the-opinions-clause/",
    "date": "2026-12-17",
    "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "‘Instrumentalisation’ of migration: international law, ECHR and EU law feedback loops",
+   "summary": "By Vladislava Stoyanova For a long time, the procedural right to apply for international protection has not been challenged as such. States have a procedural positive obligation to examine claims for protection. Obstacles have always existed, such as the possibility to have physical access to the authorities of the…",
+   "link": "https://strasbourgobservers.com/2026/12/16/instrumentalisation-of-migration-international-law-echr-and-eu-law-feedback-loops/",
+   "date": "2026-12-16",
+   "topics": [
+    "rights",
+    "intl"
+   ],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -640,6 +823,19 @@
    "summary_fa": ""
   },
   {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "‘Not necessary to examine’: The ECtHR’s (not so) surprising silence on collective expulsions to Belarus in C.O.C.G., A.R., and H.M.M.",
+   "summary": "by Jonathan Kießling On 24 November 2026, the Grand Chamber of the ECtHR delivered its long-awaited rulings on the instrumentalisation of migration at the EU-Belarus borders, concerning pushbacks carried out by Lithuania, Poland and Latvia in 2021 and 2022 (C.O.C.G. and Others v. Lithuania; A.R. and Others v. Poland;…",
+   "link": "https://strasbourgobservers.com/2026/12/15/not-necessary-to-examine-the-ecthrs-not-so-surprising-silence-on-collective-expulsions-to-belarus-in-c-o-c-g-a-r-and-h-m-m/",
+   "date": "2026-12-15",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "Balkinization",
    "region": "us",
    "title": "A Theory of Technology Policy “Between the Public and the State”",
@@ -662,6 +858,17 @@
    "topics": [
     "ai"
    ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "Looking Away: The Issue of Jurisdiction in A.R. and Others V. Poland",
+   "summary": "by Maciej Grześkowiak and Ruben Wissing This post focuses on the issue of jurisdiction in A.R. and Others v. Poland, one of three landmark Grand Chamber cases concerning the so-called ‘instrumentalisation of migrants’ by Belarus along its borders with Poland (A.R. and Others), Lithuania (C.O.C.G. and Others), and…",
+   "link": "https://strasbourgobservers.com/2026/12/14/looking-away-the-issue-of-jurisdiction-in-a-r-and-others-v-poland/",
+   "date": "2026-12-14",
+   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
@@ -705,6 +912,19 @@
    "summary_fa": ""
   },
   {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "Prima facie or probatio diabolica? Proving presence and risk in the context of ‘instrumentalisation’",
+   "summary": "By Anne Heinisch and Isabel Kienzle In the context of ‘instrumentalisation’ of migration, proving pushbacks before the ECtHR has become all but impossible. In H.M.M. and Others v. Latvia, C.O.C.G. and Others v. Lithuania and A.R. and Others v. Poland, the Grand Chamber pays lip service to the absolute prohibition of…",
+   "link": "https://strasbourgobservers.com/2026/12/11/prima-facie-or-probatio-diabolica-proving-presence-and-risk-in-the-context-of-instrumentalisation/",
+   "date": "2026-12-11",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "UK Constitutional Law Association",
    "region": "uk",
    "title": "Adam Ramshaw: We’ve Been Here Before: R v ABJ and the Return of the Kay Gateways",
@@ -713,6 +933,45 @@
    "date": "2026-12-11",
    "topics": [
     "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "Absoluteness and human dignity denied at Europe’s borders: The Grand Chamber’s Article 3 reasoning in the ‘instrumentalisation of migration’ cases",
+   "summary": "By Natasa Mavronicola ‘As is well established in the Court’s case-law, even in the most difficult circumstances the prohibition of torture and inhuman or degrading treatment or punishment under Article 3 of the Convention remains fundamental and absolute’. So begins the unravelling of Article 3 of the ECHR in the…",
+   "link": "https://strasbourgobservers.com/2026/12/10/absoluteness-and-human-dignity-denied-at-europes-borders-the-grand-chambers-article-3-reasoning-in-the-instrumentalisation-of-migration-cases/",
+   "date": "2026-12-10",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "Recalibrating the ECHR: The Novel Concept of Instrumentalisation of Migration",
+   "summary": "By Grażyna Baranowska and Eva Sevrin With its three Grand Chamber judgments concerning human rights violations at the Belarusian border, the European Court of Human Rights has introduced the concept of instrumentalisation of migration into its jurisprudence. In seeking to respond to the exploitation of migration…",
+   "link": "https://strasbourgobservers.com/2026/12/09/recalibrating-the-echr-the-novel-concept-of-instrumentalisation-of-migration/",
+   "date": "2026-12-09",
+   "topics": [
+    "rights"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Strasbourg Observers",
+   "region": "eu",
+   "title": "The 2026 US-Denmark-Greenland Agreement from a Strasbourg point of view",
+   "summary": "By Yussef Al Tamimi and Andreas Piperides Introduction On 22 September 2026, the Greenlandic Prime Minister Jens-Frederik Nielsen, Danish Prime Minister Mette Frederiksen and United States President Donald Trump signed a trilateral defence agreement (hereafter: the Agreement) at the United Nations Headquarters in New…",
+   "link": "https://strasbourgobservers.com/2026/12/08/the-2026-us-denmark-greenland-agreement-from-a-strasbourg-point-of-view/",
+   "date": "2026-12-08",
+   "topics": [
+    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -929,124 +1188,6 @@
    "topics": [
     "rights"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Weekly Round-up: Labour Party conference, ‘one in, one out’ and competing extradition requests",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
-   "link": "https://ukhumanrightsblog.com/2026/10/03/weekly-round-up-labour-party-conference-one-in-one-out-and-competing-extradition-requests/",
-   "date": "2026-10-03",
-   "topics": [
-    "labor",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Guest Post – Supreme Court: child sentencing legislation compatible with ECHR",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog The UK Human…",
-   "link": "https://ukhumanrightsblog.com/2026/09/23/guest-post-supreme-court-child-sentencing-legislation-compatible-with-echr/",
-   "date": "2026-09-23",
-   "topics": [
-    "constitutional",
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Redacted Rights: When does Article 10 ECHR confer a right to information?",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog A…",
-   "link": "https://ukhumanrightsblog.com/2026/09/21/redacted-rights-when-does-article-10-echr-confer-a-right-to-information/",
-   "date": "2026-09-21",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Law Pod UK latest episode: AI in healthcare",
-   "summary": "On the 10th of September, the National Commission into the Regulation of AI in Healthcare published its blueprint for regulating AI in the health service. It runs to 119 pages and 44 recommendations. This follows the equally hefty Jurisdiction Task Force legal statement on liability for AI harms, which I discussed…",
-   "link": "https://ukhumanrightsblog.com/2026/09/21/law-pod-uk-latest-episode-ai-in-healthcare/",
-   "date": "2026-09-21",
-   "topics": [
-    "administrative",
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "The Weekly Round Up: 80th Anniversary of David Maxwell Fyfe’s Nuremberg Speech, EU Return Hubs, Terrorist Connections, and Retrospective Denial of Parole",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog In the news…",
-   "link": "https://ukhumanrightsblog.com/2026/09/09/the-weekly-round-up-80th-anniversary-of-david-maxwell-fyfes-nuremberg-speech-eu-return-hubs-terrorist-connections-and-retrospective-denial-of-parole/",
-   "date": "2026-09-09",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Falcons: turning and turning in the widening gyre – nuisance and sensitivity",
-   "summary": "Thomas v. Nicholas [2026] EWCA Civ 947 This unusual neighbour dispute may clarify in time the law of nuisance upon which the Court of Appeal was divided. The CA took the unusual step of granting permission to appeal to the Supreme Court on a 2-1 decision. The Nicholas brothers, who breed falcons for the Middle […] The…",
-   "link": "https://ukhumanrightsblog.com/2026/09/01/falcons-turning-and-turning-in-the-widening-gyre-nuisance-and-sensitivity/",
-   "date": "2026-09-01",
-   "topics": [
-    "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "Leaky sandboxes and bursting reservoirs",
-   "summary": "Strange are the ways in which AI can escape and do harm; equally strange are the curious mechanisms whereby water can escape and do harm. Water Let’s start in the 19th century with water, and one of the most famous cases of all time, Rylands v. Fletcher. Fletcher owned a mine, Rylands (of The John […] The post Leaky…",
-   "link": "https://ukhumanrightsblog.com/2026/08/28/leaky-sandboxes-and-bursting-reservoirs/",
-   "date": "2026-08-28",
-   "topics": [
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "UK Human Rights Blog",
-   "region": "uk",
-   "title": "When can the Home Secretary revive an argument she withdrew below?",
-   "summary": "The UK Human Rights Blog is moving to Substack. From 19th October, all new articles will be published exclusively on our Substack, and no new content will appear on our current website. To stay up to date with our latest articles and insights, please subscribe here: https://substack.com/@ukhumanrightsblog Secretary of…",
-   "link": "https://ukhumanrightsblog.com/2026/08/21/when-can-the-home-secretary-revive-an-argument-she-withdrew-below/",
-   "date": "2026-08-21",
-   "topics": [
-    "rights"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Notice & Comment",
-   "region": "us",
-   "title": "Untethered: How the Roberts Court is Rethinking the Law-Policy Relationship by Bennett Johnson and Daniel G. Aaron",
-   "summary": "The traditional conception of the judicial role in the U.S. government is to decide “cases” and “controversies” by “say[ing] what the law is.” Yet, an enduring question is to what extent consideration of policy may inform that task. Some might quickly dispose of this issue, as legal scholars have framed policy as a…",
-   "link": "https://www.yalejreg.com/untethered-how-the-roberts-court-is-rethinking-the-law-policy-relationship-by-bennett-johnson-and-daniel-g-aaron/",
-   "date": "2026-04-23",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   }
