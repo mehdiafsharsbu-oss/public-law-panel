@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:31:43Z",
+ "updated": "2026-12-29T12:54:15Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -68,6 +68,17 @@
  },
  "articles": [
   {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Top Staff Essays of 2026",
+   "summary": "The Regulatory Review highlights the top essays written by its staff in 2026. The post Top Staff Essays of 2026 first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/29/top-staff-essays-of-2026/",
+   "date": "2026-12-29",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "I·CONnect",
    "region": "intl",
    "title": "What’s New: Week of December 28",
@@ -77,6 +88,32 @@
    "topics": [
     "constitutional",
     "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba",
+   "summary": "The United States' Dec. 28 military attack on a Cuban naval installation outside Havana violates both international law and domestic law. The post Statement of ASIL President Oona A. Hathaway Regarding the Use of Force Against Cuba appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/180690/asil-president-statement-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=asil-president-statement-cuba",
+   "date": "2026-12-28",
+   "topics": [
+    "intl"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+   "summary": "Expert Q&A on why U.S. strikes against Cuba violate international law and the law governing what comes next. The post Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+   "date": "2026-12-28",
+   "topics": [
+    "intl"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -462,28 +499,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Congress Should Amend the Requirements to Be Secretary of Defense",
-   "summary": "A law professor and retired Army officer argues that Congress should add four prudent qualifications to the secretary of defense position. The post Congress Should Amend the Requirements to Be Secretary of Defense appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/166298/defense-secretary-statutory-qualifications-congress/?utm_source=rss&utm_medium=rss&utm_campaign=defense-secretary-statutory-qualifications-congress",
-   "date": "2026-12-22",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Early Edition: December 22, 2026",
-   "summary": "Editor’s Note: Just Security’s Early Edition newsletter will be on hiatus starting Dec. 23, 2026, returning on Monday, Jan. 4, 2027. We look forward to being back with you on our regular schedule in 2027. Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments…",
-   "link": "https://www.justsecurity.org/180354/early-edition-december-22-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-22-2026",
-   "date": "2026-12-22",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "Political Judges, Then and Now",
@@ -765,17 +780,6 @@
    "topics": [
     "constitutional"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Presidential Power and the Opinions Clause",
-   "summary": "Scholar argues that the Opinions Clause limits presidential power. The post Presidential Power and the Opinions Clause first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/17/champagne-presidential-power-and-the-opinions-clause/",
-   "date": "2026-12-17",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
