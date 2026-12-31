@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:04:42Z",
+ "updated": "2026-12-31T12:34:29Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -70,10 +70,32 @@
   {
    "source": "The Regulatory Review",
    "region": "us",
+   "title": "Featured Sunday Spotlights of 2026",
+   "summary": "The Regulatory Review celebrates its Sunday Spotlight interviews of 2026. The post Featured Sunday Spotlights of 2026 first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2026/12/31/featured-sunday-spotlights-of-2026/",
+   "date": "2026-12-31",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
    "title": "Featured Series of 2026",
    "summary": "The Regulatory Review revisits its ten multi-part series published over the past year. The post Featured Series of 2026 first appeared on The Regulatory Review .",
    "link": "https://www.theregreview.org/2026/12/30/featured-series-of-2026/",
    "date": "2026-12-30",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "Just Security",
+   "region": "us",
+   "title": "The Irrelevant 1962 Cuba Resolution",
+   "summary": "The 1962 Cuba Resolution (Public Law 87-733) is no authorization for use of military force. The post The Irrelevant 1962 Cuba Resolution appeared first on Just Security .",
+   "link": "https://www.justsecurity.org/180800/the-irrelevant-1962-cuba-resolution/?utm_source=rss&utm_medium=rss&utm_campaign=the-irrelevant-1962-cuba-resolution",
+   "date": "2026-12-29",
    "topics": [],
    "title_fa": "",
    "summary_fa": ""
@@ -494,20 +516,6 @@
    "summary_fa": ""
   },
   {
-   "source": "Just Security",
-   "region": "us",
-   "title": "Congress Should Define and Limit the Government’s Power to Block Dangerous AI Models",
-   "summary": "Congress should use emergency authority to enact narrow AI regulation while working toward agreement on a more comprehensive framework. The post Congress Should Define and Limit the Government’s Power to Block Dangerous AI Models appeared first on Just Security .",
-   "link": "https://www.justsecurity.org/180261/congress-limit-government-power-dangerous-ai-models/?utm_source=rss&utm_medium=rss&utm_campaign=congress-limit-government-power-dangerous-ai-models",
-   "date": "2026-12-22",
-   "topics": [
-    "administrative",
-    "ai"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Balkinization",
    "region": "us",
    "title": "Political Judges, Then and Now",
@@ -735,20 +743,6 @@
    "date": "2026-12-18",
    "topics": [
     "constitutional"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Holding AI Developers Accountable Through Negligence Law",
-   "summary": "Scholar argues that courts can adapt tort law to address AI malfunctions, but regulation is also needed. The post Holding AI Developers Accountable Through Negligence Law first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/18/hernandez-holding-ai-developers-accountable-through-negligence-law/",
-   "date": "2026-12-18",
-   "topics": [
-    "administrative",
-    "ai"
    ],
    "title_fa": "",
    "summary_fa": ""
@@ -1193,6 +1187,191 @@
  ],
  "laws": [
   {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Safety Standard for Multi-Purpose Lighters",
+   "summary": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Safety Standard for Multi-Purpose Lighters. The Office of Management and Budget (OMB) previously…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26632/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Procedures for the Export of Noncomplying Products",
+   "summary": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information relating to the procedures for the export of noncomplying products. The Office of Management and Budget (OMB)…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26631/agency-information-collection-activities-extension-of-collection-comment-request-procedures-for-the",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Standard for All-Terrain Vehicles",
+   "summary": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Standard for All- Terrain Vehicles. The Office of Management and Budget (OMB) previously…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26630/agency-information-collection-activities-extension-of-collection-comment-request-standard-for",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Safety Standard for Bicycle Helmets",
+   "summary": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Safety Standard for Bicycle Helmets. The Office of Management and Budget (OMB) previously…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26628/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Request for Information (RFI): Program Circular (PC)-7014, Report on 30 CFR Part 50",
+   "summary": "MSHA is requesting information from the public on its Program Circular (PC)--7014, Report on 30 CFR Part 50 (Part 50 Compliance Guide), also commonly known as the \"Yellow Jacket.\" MSHA is seeking input from miners, mine operators, miners' representatives, independent contractors, safety and health professionals, and…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26596/request-for-information-rfi-program-circular-pc-7014-report-on-30-cfr-part-50",
+   "date": "2026-12-31",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Strontium Chromate From France: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Soci[eacute]t[eacute] Nouvelle des Couleurs Zinciques (SNCZ) did not make sales of strontium chromate from France in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025.…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26658/strontium-chromate-from-france-preliminary-results-of-antidumping-duty-administrative-review",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Updating and Streamlining the Regulations Governing the Award of Attorneys' Fees and Other Expenses for Administrative Proceedings Under the Equal Access to Justice Act",
+   "summary": "By this rule, the Department updates its regulations governing the award of attorneys' fees and other expenses under the Equal Access to Justice Act to better reflect and align with underlying statutory text, removes regulatory language that is outdated, redundant, and/or otherwise unwarranted, streamlines certain…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Change in Control",
+   "summary": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice of receipt of a Statement of Change in Control (Statement) filed jointly on November 20, 2026, by the following entities: Cameron LNG, LLC; ECA Liquefaction, S. de R.L. de C.V.; Energ[iacute]a Costa Azul, S. de R.L. de…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control",
+   "date": "2026-12-31",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
+   "summary": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice (Notice) of receipt of an application (Application), filed on December 9, 2026, by Rio Grande LNG, LLC (RGLNG). RGLNG requests blanket authorization to export liquefied natural gas (LNG) previously imported into the…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied",
+   "date": "2026-12-31",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Limitation on Deduction for Business Interest Expense",
+   "summary": "This document contains final and temporary regulations regarding the limitation on the deduction for business interest expense. The temporary regulations provide guidance regarding add-back and subtraction adjustments with regard to depreciation, amortization, and depletion that are made to determine adjusted taxable…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Limitation on Deduction for Business Interest Expense",
+   "summary": "This notice of proposed rulemaking provides proposed rules addressing the limitation on the deduction for business interest expense to reflect recent legislative changes. This document also withdraws a portion of a notice of proposed rulemaking published in the Proposed Rules section of the Federal Register on…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation",
+   "summary": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
+   "date": "2026-12-31",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Countervailing Duty Administrative Review; 2024",
+   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to FUJIFILM Printing Plate (China) Co., Ltd (FFPS), a producer of aluminum lithographic printing plates (printing plates) from the People's Republic of China (China). The period of review (POR) is March 1,…",
+   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26590/aluminum-lithographic-printing-plates-from-the-peoples-republic-of-china-preliminary-results-of",
+   "date": "2026-12-31",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Airworthiness Directives; General Electric Company GE Aerospace Engines",
+   "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for all General Electric Company GE Aerospace (GE) Model GE Passport 20-17BB1A, GE Passport 20-18BB1A, GE Passport 20-19BB1A, and GE Passport 20-19BB1B engines. This proposed AD was prompted by a report of inadequate creep properties of the high-pressure…",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines",
+   "date": "2026-12-30",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Form 990 Fiscal Sponsorship Reporting",
+   "summary": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS. These…",
+   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
+   "date": "2026-12-30",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
    "source": "legislation.gov.uk (new)",
    "region": "uk",
    "title": "Correction Slip",
@@ -1242,89 +1421,6 @@
    "topics": [
     "administrative"
    ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Numbering Policies for Modern Communications",
-   "summary": "In this document, the Federal Communications Commission (Commission) adopts rules regarding direct access to numbers by providers of interconnected Voice over Internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission and the rules adopted in this Fourth Report and…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26473/numbering-policies-for-modern-communications",
-   "date": "2026-12-29",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Revising Central Nonprofit Agencies' Requirements To Charge Fees and Clarifying the Permissibility of Subcontracting Within the AbilityOne Program",
-   "summary": "This final rule amends the Committee regulations to formally codify the congressionally mandated requirements set forth in the Consolidated Appropriations Act of 2016, which requires the Committee and central nonprofit agencies to enter into a written agreement before the Committee can authorize the central nonprofit…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26472/revising-central-nonprofit-agencies-requirements-to-charge-fees-and-clarifying-the-permissibility-of",
-   "date": "2026-12-29",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Securing the United States Bulk-Power System",
-   "summary": "Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment,…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
-   "date": "2026-12-29",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Agency Information Collection Activity Under OMB Review: Foreign Air Carrier Application for Statement of Authorization, ICR-2106-0035",
-   "summary": "In compliance with the Paperwork Reduction Act of 1995, this notice announces that the Information Collection Request, abstracted below, is being forwarded to the Office of Management and Budget for extension of approval of currently approved ICR-2106-0036, Foreign Air Carrier Application for Statement of…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26450/agency-information-collection-activity-under-omb-review-foreign-air-carrier-application-for",
-   "date": "2026-12-29",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
-   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Bell Textron Canada Limited (Bell) Model 429 helicopters. This AD was prompted by a report of a main rotor blade (MRB) contacting the tail rotor driveshaft cover during hover maneuvers. This AD requires replacing an affected cyclic stick stop assembly…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26449/airworthiness-directives-bell-textron-canada-limited-helicopters",
-   "date": "2026-12-29",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
-   "summary": "This document contains final regulations that relate to the allocation of foreign taxes of foreign corporations affected by the repeal of the one-month deferral election and to the disallowance of foreign tax credits on certain distributions of previously taxed earnings and profits. The final regulations affect…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit",
-   "date": "2026-12-29",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Numbering Policies for Modern Communications",
-   "summary": "In this document, the Federal Communications Commission (Commission) proposes rules regarding direct access to numbers by providers of interconnected Voice over internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission. These proposals aim to strengthen our direct…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications",
-   "date": "2026-12-29",
-   "topics": [],
    "title_fa": "",
    "summary_fa": ""
   },
