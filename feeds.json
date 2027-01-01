@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:34:29Z",
+ "updated": "2027-01-01T13:01:34Z",
  "status": {
   "I·CONnect": {
    "ok": true,
@@ -10,8 +10,8 @@
    "error": "404 Client Error: Not Found for url: https://blog-iacl-aidc.org/feed/"
   },
   "EJIL: Talk!": {
-   "ok": false,
-   "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "items": 0
   },
   "Verfassungsblog": {
    "ok": true,
@@ -50,8 +50,8 @@
    "items": 1
   },
   "legislation.gov.uk (new)": {
-   "ok": true,
-   "items": 12
+   "ok": false,
+   "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.legislation.gov.uk/new/data.feed"
   },
   "Federal Register: artificial intelligence": {
    "ok": true,
@@ -67,6 +67,17 @@
   }
  },
  "articles": [
+  {
+   "source": "The Regulatory Review",
+   "region": "us",
+   "title": "Top Regulatory News of 2026",
+   "summary": "The Regulatory Review revisits the top regulatory news and scholarship from 2026. The post Top Regulatory News of 2026 first appeared on The Regulatory Review .",
+   "link": "https://www.theregreview.org/2027/01/01/top-regulatory-news-of-2026/",
+   "date": "2027-01-01",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
   {
    "source": "The Regulatory Review",
    "region": "us",
@@ -674,17 +685,6 @@
    "summary_fa": ""
   },
   {
-   "source": "The Regulatory Review",
-   "region": "us",
-   "title": "Proving Eligibility for Rental Assistance",
-   "summary": "Scholars examine how verification rules shape who receives rental assistance. The post Proving Eligibility for Rental Assistance first appeared on The Regulatory Review .",
-   "link": "https://www.theregreview.org/2026/12/19/seminar-proving-eligibility-for-rental-assistance/",
-   "date": "2026-12-19",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
    "source": "Strasbourg Observers",
    "region": "eu",
    "title": "L.Z. and D.Z. v. Italy – Children’s visibility and legal representation before the ECtHR",
@@ -1189,6 +1189,120 @@
   {
    "source": "US Federal Register",
    "region": "us",
+   "title": "Airworthiness Directives; Leonardo S.p.A. Helicopters",
+   "summary": "The FAA is adopting a new airworthiness directive (AD) for certain Leonardo S.p.A. Model AB139 and AW139 helicopters. This AD was prompted by reports of passenger cabin window seals found installed in a reversed orientation on certain fuselages during production which could result in detachment of the passenger cabin…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26710/airworthiness-directives-leonardo-spa-helicopters",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Airworthiness Directives; Bell Textron Canada Limited Helicopters",
+   "summary": "The FAA is superseding Airworthiness Directives (AD) 2022-23- 02 and AD 2022-27-08, which applied to certain Bell Textron Canada Limited (Bell) Model 407 helicopters. AD 2022-23-02 required incorporating into existing maintenance records requirements (airworthiness limitations) as specified in the airworthiness…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26709/airworthiness-directives-bell-textron-canada-limited-helicopters",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Agency Information Collection Activities: Request for Comments for a New Information Collection",
+   "summary": "The FHWA has forwarded the information collection request described in this notice to the Office of Management and Budget (OMB) to approve a new information collection. We are required to publish this notice in the Federal Register by the Paperwork Reduction Act of 1995.",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26665/agency-information-collection-activities-request-for-comments-for-a-new-information-collection",
+   "date": "2027-01-04",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "FY 2026 Annual Compliance Report",
+   "summary": "The Postal Service has filed an Annual Compliance Report on the costs, revenues, rates, and quality of service associated with its products in fiscal year 2026. Within 90 days, the Commission must evaluate that information and issue its determination as to whether rates were compliant and whether service standards in…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26703/fy-2026-annual-compliance-report",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Quick Disconnect Devices, Products Containing the Same, and Components Thereof; Notice of Institution of Investigation",
+   "summary": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 30, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Colder Products Company of Arden Hills, Minnesota. A supplement was filed on December 17, 2026. The complaint, as supplemented,…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26702/certain-quick-disconnect-devices-products-containing-the-same-and-components-thereof-notice-of",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Antidumping or Countervailing Duty Order, Finding, or Suspended Investigation; Opportunity To Request Administrative Review and Join Annual Inquiry Service List; Note Regarding Format of Review Requests",
+   "summary": "",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26696/antidumping-or-countervailing-duty-order-finding-or-suspended-investigation-opportunity-to-request",
+   "date": "2027-01-04",
+   "topics": [
+    "administrative"
+   ],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Carbon Steel Butt-Weld Pipe Fittings From Brazil, China, Japan, Taiwan, and Thailand; Institution of Five-Year Reviews",
+   "summary": "The Commission hereby gives notice that it has instituted reviews pursuant to the Tariff Act of 1930, as amended, to determine whether revocation of the antidumping duty orders on carbon steel butt- weld pipe fittings from Brazil, China, Japan, Taiwan, and Thailand would be likely to lead to continuation or recurrence…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26695/carbon-steel-butt-weld-pipe-fittings-from-brazil-china-japan-taiwan-and-thailand-institution-of",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Hydrofluorocarbon Blends From China; Institution of a Five-Year Review",
+   "summary": "The Commission hereby gives notice that it has instituted a review pursuant to the Tariff Act of 1930, as amended, to determine whether revocation of the antidumping duty order on hydrofluorocarbon blends from China would be likely to lead to continuation or recurrence of material injury. Pursuant to the Act,…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26694/hydrofluorocarbon-blends-from-china-institution-of-a-five-year-review",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Certain Uncoated Paper From Australia, Brazil, China, Indonesia, and Portugal; Institution of Five-Year Reviews",
+   "summary": "The Commission hereby gives notice that it has instituted reviews pursuant to the Tariff Act of 1930, as amended, to determine whether revocation of the countervailing duty orders on certain uncoated paper from China and Indonesia and the antidumping duty orders on certain uncoated paper from Australia, Brazil, China,…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26693/certain-uncoated-paper-from-australia-brazil-china-indonesia-and-portugal-institution-of-five-year",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
+   "title": "Stainless Steel Wire Rod From Japan, South Korea, and Taiwan; Institution of Five-Year Reviews",
+   "summary": "The Commission hereby gives notice that it has instituted reviews pursuant to the Tariff Act of 1930, as amended, to determine whether revocation of the antidumping duty orders on stainless steel wire rod from Japan, South Korea, and Taiwan would be likely to lead to continuation or recurrence of material injury.…",
+   "link": "https://www.federalregister.gov/documents/2027/01/04/2026-26692/stainless-steel-wire-rod-from-japan-south-korea-and-taiwan-institution-of-five-year-reviews",
+   "date": "2027-01-04",
+   "topics": [],
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "source": "US Federal Register",
+   "region": "us",
    "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Safety Standard for Multi-Purpose Lighters",
    "summary": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Safety Standard for Multi-Purpose Lighters. The Office of Management and Budget (OMB) previously…",
    "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26632/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
@@ -1252,141 +1366,6 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Strontium Chromate From France: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that Soci[eacute]t[eacute] Nouvelle des Couleurs Zinciques (SNCZ) did not make sales of strontium chromate from France in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025.…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26658/strontium-chromate-from-france-preliminary-results-of-antidumping-duty-administrative-review",
-   "date": "2026-12-31",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Updating and Streamlining the Regulations Governing the Award of Attorneys' Fees and Other Expenses for Administrative Proceedings Under the Equal Access to Justice Act",
-   "summary": "By this rule, the Department updates its regulations governing the award of attorneys' fees and other expenses under the Equal Access to Justice Act to better reflect and align with underlying statutory text, removes regulatory language that is outdated, redundant, and/or otherwise unwarranted, streamlines certain…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses",
-   "date": "2026-12-31",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Change in Control",
-   "summary": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice of receipt of a Statement of Change in Control (Statement) filed jointly on November 20, 2026, by the following entities: Cameron LNG, LLC; ECA Liquefaction, S. de R.L. de C.V.; Energ[iacute]a Costa Azul, S. de R.L. de…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control",
-   "date": "2026-12-31",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
-   "summary": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice (Notice) of receipt of an application (Application), filed on December 9, 2026, by Rio Grande LNG, LLC (RGLNG). RGLNG requests blanket authorization to export liquefied natural gas (LNG) previously imported into the…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied",
-   "date": "2026-12-31",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Limitation on Deduction for Business Interest Expense",
-   "summary": "This document contains final and temporary regulations regarding the limitation on the deduction for business interest expense. The temporary regulations provide guidance regarding add-back and subtraction adjustments with regard to depreciation, amortization, and depletion that are made to determine adjusted taxable…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
-   "date": "2026-12-31",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Limitation on Deduction for Business Interest Expense",
-   "summary": "This notice of proposed rulemaking provides proposed rules addressing the limitation on the deduction for business interest expense to reflect recent legislative changes. This document also withdraws a portion of a notice of proposed rulemaking published in the Proposed Rules section of the Federal Register on…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense",
-   "date": "2026-12-31",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation",
-   "summary": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
-   "date": "2026-12-31",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Aluminum Lithographic Printing Plates From the People's Republic of China: Preliminary Results of Countervailing Duty Administrative Review; 2024",
-   "summary": "The U.S. Department of Commerce (Commerce) preliminarily determines that countervailable subsidies were provided to FUJIFILM Printing Plate (China) Co., Ltd (FFPS), a producer of aluminum lithographic printing plates (printing plates) from the People's Republic of China (China). The period of review (POR) is March 1,…",
-   "link": "https://www.federalregister.gov/documents/2026/12/31/2026-26590/aluminum-lithographic-printing-plates-from-the-peoples-republic-of-china-preliminary-results-of",
-   "date": "2026-12-31",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Airworthiness Directives; General Electric Company GE Aerospace Engines",
-   "summary": "The FAA proposes to adopt a new airworthiness directive (AD) for all General Electric Company GE Aerospace (GE) Model GE Passport 20-17BB1A, GE Passport 20-18BB1A, GE Passport 20-19BB1A, and GE Passport 20-19BB1B engines. This proposed AD was prompted by a report of inadequate creep properties of the high-pressure…",
-   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines",
-   "date": "2026-12-30",
-   "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
-   "title": "Form 990 Fiscal Sponsorship Reporting",
-   "summary": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS. These…",
-   "link": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
-   "date": "2026-12-30",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "Correction Slip",
-   "summary": "These Regulations amend the Marine Licensing (Exempted Activities) Order 2011 (S.I. 2011/409) (“the 2011 Order”) and the Marine Licensing (Application Fees) Regulations 2014 (S.I. 2014/615) (“the Fees Regulations”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1180/pdfs/uksics_20261180_en_001.pdf",
-   "date": "2026-12-29",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
    "title": "Joint Employer Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
    "summary": "Since 2021, the Department of Labor (Department) has not provided generally-applicable regulations addressing joint employer status under the Fair Labor Standards Act (FLSA or Act). In this final rule, the Department advises how to determine joint employer status under the FLSA and codifies these regulations in Part…",
    "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26468/joint-employer-status-under-the-fair-labor-standards-act-family-and-medical-leave-act-and-migrant",
@@ -1414,65 +1393,11 @@
   {
    "source": "US Federal Register",
    "region": "us",
-   "title": "Assistance to States for the Education of Children With Disabilities",
-   "summary": "The Secretary of Education proposes to rescind the significant disproportionality regulations in a portion of title 34 of the Code of Federal Regulations (CFR). The Department proposes to rescind these regulations to remove the federal methodological mandate and related requirements adopted in 2016, reduce…",
-   "link": "https://www.federalregister.gov/documents/2026/12/29/2026-26490/assistance-to-states-for-the-education-of-children-with-disabilities",
-   "date": "2026-12-29",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Customs Tariff (Preferential Trade Arrangements) (Amendment) Regulations 2026",
-   "summary": "Regulation 2 amends the table in Schedule 1 to the Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020 (S.I. 2020/1457) to give effect to updated versions of the origin reference documents applicable in respect of preferential trade arrangements with the European Union and Turkey. The document…",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1379/made/data.htm",
-   "date": "2026-12-23",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "US Federal Register",
-   "region": "us",
    "title": "Whistleblower Incentives and Protections",
    "summary": "FinCEN is issuing this final rule to establish a whistleblower program that offers incentives and protections to encourage individuals who have information about potential violations of the Bank Secrecy Act, International Emergency Economic Powers Act, Trading With the Enemy Act of 1917, and Foreign Narcotics Kingpin…",
    "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections",
    "date": "2026-12-23",
    "topics": [],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Air Navigation (Restriction of Flying) (Spring Park) (EGR1U211) Regulations 2026",
-   "summary": "The Secretary of State for the Department for Transport has decided that it is necessary in the public interest to restrict the flying of unmanned aircraft in the vicinity of Corsham, Wiltshire for reasons of national defence.",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1374/made/data.htm",
-   "date": "2026-12-22",
-   "topics": [
-    "administrative"
-   ],
-   "title_fa": "",
-   "summary_fa": ""
-  },
-  {
-   "source": "legislation.gov.uk (new)",
-   "region": "uk",
-   "title": "The Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on Compensation) (Consequential Amendments) Regulations 2026",
-   "summary": "These Regulations make amendments to legislation in consequence of section 25(3) of the Employment Rights Act 2025, which removes the statutory limit on the compensatory award which may be awarded in a claim for unfair dismissal under section 98 of the Employment Rights Act 1996 (“the 1996 Act”).",
-   "link": "http://www.legislation.gov.uk/uksi/2026/1375/made/data.htm",
-   "date": "2026-12-22",
-   "topics": [
-    "administrative",
-    "labor"
-   ],
    "title_fa": "",
    "summary_fa": ""
   },
